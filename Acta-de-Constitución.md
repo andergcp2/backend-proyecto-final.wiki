@@ -22,12 +22,12 @@ Todo esto genera una deserción de los profesionales contratados del 30% durante
 
 | Objetivos                                               | Criterios de evaluación   |
 |---------------------------------------------------------|---------------------------|
-| El objetivo general del proyecto es desarrollar una plataforma de gestión de talento en tecnología, llamada "ABC Jobs", que mejore la calidad de la selección y retención de candidatos para los proyectos de las empresas clientes, con el propósito de apalancar el crecimiento de clientes de la compañía durante los próximos 2 años, incrementando la base de recursos técnicos a 30.000 y llegando a 500 empresas a nivel mundial. |  |
-| Los objetivos específicos incluyen: |                           |
-| Automatizar el proceso de registro y transcripción de datos de los candidatos en los sistemas de ABC. |                    |
-| Mejorar la calidad de la evaluación de conocimientos técnicos y habilidades blandas. |                    |
-| Implementar un sistema de emparejamiento eficiente y preciso.  |                    |
-| Ofrecer herramientas para evaluaciones técnicas y psicológicas.  |                    |
-| Garantizar la seguridad de los datos y evitar suplantaciones.  |                    |
-| Proporcionar una experiencia de usuario amigable e interactiva en el portal web y la aplicación móvil.  |                    |
-| Implementar dentro del cronograma los requisitos definidos en el alcance del proyecto |                    |
+| El objetivo general del proyecto es desarrollar una plataforma de gestión de talento en tecnología, llamada "ABC Jobs", que mejore la calidad de la selección y retención de candidatos para los proyectos de las empresas clientes, con el propósito de apalancar el crecimiento de clientes de la compañía durante los próximos 2 años, incrementando la base de recursos técnicos a 30.000 y llegando a 500 empresas a nivel mundial. Los objetivos específicos incluyen: | Implementación del 100% de requisitos definidos en el alcance |
+
+| Automatizar el proceso de registro y transcripción de datos de los candidatos en los sistemas de ABC. | Verificación del 100% de requisitos definidos en el alcance, a través de pruebas automatizadas (unitarias, de integración y end-to-end) |
+| Mejorar la calidad de la evaluación de conocimientos técnicos y habilidades blandas |   |
+| Implementar un sistema de emparejamiento eficiente y preciso  |    |
+| Ofrecer herramientas para evaluaciones técnicas y psicológicas  |     |
+| Garantizar la seguridad de los datos y evitar suplantaciones  |       |
+| Proporcionar una experiencia de usuario amigable e interactiva en el portal web y la aplicación móvil  |     |
+| Implementar dentro del cronograma los requisitos definidos en el alcance del proyecto | Índice de Desempeño del Cronograma. SPI >= 1 |
