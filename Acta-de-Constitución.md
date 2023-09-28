@@ -30,3 +30,18 @@ Todo esto genera una deserción de los profesionales contratados del 30% durante
 | Garantizar la seguridad de los datos y evitar suplantaciones  |       |
 | Proporcionar una experiencia de usuario amigable e interactiva en el portal web y la aplicación móvil  |     |
 | Implementar dentro del cronograma los requisitos definidos en el alcance del proyecto | Indice de Desempeño del Cronograma. SPI >= 1 |
+
+## Alcance
+
+| Dentro del Alcance   | Fuera del Alcance      |
+|----------------------|------------------------|
+| El proyecto abarca el desarrollo y despliegue de la plataforma "ABC Jobs", que incluye: 
+Registro de candidatos y empresas por web. 
+Registro de empresas por móvil. 
+Creación de proyectos y búsqueda de candidatos por empresas. 
+Sistema de emparejamiento eficiente y dinámico. 
+Experiencia de usuario mejorada en portal web y aplicación móvil. 
+Evaluaciones técnicas y psicológicas de candidatos. | Director ABC |
+| Gerente del proyecto | Implementar ajustes en las interfaces de integración de los sistemas ABC. 
+Estrategia de marketing dirigida a potenciales clientes (empresas y profesionales de TI) |
+
