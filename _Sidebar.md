@@ -2,7 +2,7 @@
 ---------
 #### Gestión de proyecto
 * [Acta de Constitución](https://github.com/andergcp2/backend-proyecto-final/wiki/Acta-de-Constituci%C3%B3n)
-* [EDT](https://github.com/andergcp2/backend-proyecto-final/wiki)
+* [EDT](https://github.com/andergcp2/backend-proyecto-final/wiki/EDT)
 ---------
 #### Requerimientos
 * [Velocidad](https://github.com/andergcp2/backend-proyecto-final/wiki)
@@ -11,15 +11,16 @@
 * [UI](https://github.com/andergcp2/backend-proyecto-final/wiki)
 ---------
 #### Arquitectura
-* [Requisitos de Calidad](https://github.com/andergcp2/backend-proyecto-final/wiki)
-* [Escenarios de calidad](https://github.com/andergcp2/backend-proyecto-final/wiki)
-* [Visión de Arquitectura](https://github.com/andergcp2/backend-proyecto-final/wiki)
-* [Arquitectura-Tácticas-Patrones](https://github.com/andergcp2/backend-proyecto-final/wiki)
-* [Estilos-Tácticas-Patrones](https://github.com/andergcp2/backend-proyecto-final/wiki)
-* [Experimentos](https://github.com/andergcp2/backend-proyecto-final/wiki)
-* [Resultados Experimentación](https://github.com/andergcp2/backend-proyecto-final/wiki)
+* [Requisitos de Calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Requisitos-de-Calidad)
+* [Escenarios de calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Escenarios-de-Calidad)
+* [Visión de Arquitectura](https://github.com/andergcp2/backend-proyecto-final/wiki/Vision-de-Arquitectura)
+* [Arquitectura Tácticas Patrones](https://github.com/andergcp2/backend-proyecto-final/wiki/Arquitectura-Tacticas-Patrones)
+* [Estilos Tácticas Patrones](https://github.com/andergcp2/backend-proyecto-final/wiki/Estilos-Tacticas-Patrones)
+* [Experimento1](https://github.com/andergcp2/backend-proyecto-final/wiki/Experimento1)
+* [Experimento2](https://github.com/andergcp2/backend-proyecto-final/wiki/Experimento2)
+* [Resultados Experimentación](https://github.com/andergcp2/backend-proyecto-final/wiki/Resultados-Experimentos)
 ---------
 #### Pruebas
-* [Estrategia de pruebas](https://github.com/andergcp2/backend-proyecto-final/wiki)
-* [Inventario Pruebas Exploratorias](https://github.com/andergcp2/backend-proyecto-final/wiki)
+* [Estrategia de pruebas](https://github.com/andergcp2/backend-proyecto-final/wiki/Estrategia-de-pruebas)
+* [Inventario Pruebas Exploratorias](https://github.com/andergcp2/backend-proyecto-final/wiki/Inventario-Pruebas-Exploratorias)
 
