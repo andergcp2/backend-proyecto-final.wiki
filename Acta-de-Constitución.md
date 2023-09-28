@@ -33,7 +33,7 @@ Todo esto genera una deserción de los profesionales contratados del 30% durante
 
 ## Alcance
 
-# Dentro del Alcance 
+### Dentro del Alcance 
 
 El proyecto abarca el desarrollo y despliegue de la plataforma "ABC Jobs", que incluye: 
 * Registro de candidatos y empresas por web. 
@@ -43,7 +43,7 @@ El proyecto abarca el desarrollo y despliegue de la plataforma "ABC Jobs", que i
 * Experiencia de usuario mejorada en portal web y aplicación móvil. 
 * Evaluaciones técnicas y psicológicas de candidatos. 
 
-# Fuera del Alcance
+### Fuera del Alcance
 * Implementar ajustes en las interfaces de integración de los sistemas ABC. 
 * Estrategia de marketing dirigida a potenciales clientes (empresas y profesionales de TI). 
 
