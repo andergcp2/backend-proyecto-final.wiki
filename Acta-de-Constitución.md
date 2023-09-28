@@ -33,15 +33,58 @@ Todo esto genera una deserción de los profesionales contratados del 30% durante
 
 ## Alcance
 
-| Dentro del Alcance   | Fuera del Alcance      |
-|----------------------|------------------------|
-| El proyecto abarca el desarrollo y despliegue de la plataforma "ABC Jobs", que incluye: 
-Registro de candidatos y empresas por web. 
-Registro de empresas por móvil. 
-Creación de proyectos y búsqueda de candidatos por empresas. 
-Sistema de emparejamiento eficiente y dinámico. 
-Experiencia de usuario mejorada en portal web y aplicación móvil. 
-Evaluaciones técnicas y psicológicas de candidatos. | Director ABC |
-| Gerente del proyecto | Implementar ajustes en las interfaces de integración de los sistemas ABC. 
-Estrategia de marketing dirigida a potenciales clientes (empresas y profesionales de TI) |
+# Dentro del Alcance 
+
+El proyecto abarca el desarrollo y despliegue de la plataforma "ABC Jobs", que incluye: 
+* Registro de candidatos y empresas por web. 
+* Registro de empresas por móvil. 
+* Creación de proyectos y búsqueda de candidatos por empresas. 
+* Sistema de emparejamiento eficiente y dinámico. 
+* Experiencia de usuario mejorada en portal web y aplicación móvil. 
+* Evaluaciones técnicas y psicológicas de candidatos. 
+
+# Fuera del Alcance
+* Implementar ajustes en las interfaces de integración de los sistemas ABC. 
+* Estrategia de marketing dirigida a potenciales clientes (empresas y profesionales de TI). 
+
+## Suposiciones
+* Los sistemas actuales de ABC permiten la integración con la nueva plataforma. 
+* Los integrantes del equipo conocen las tecnologías para la integración con los sistemas actuales de ABC. 
+ 
+## Restricciones
+* Tiempo: 2 semanas para experimentación de hipótesis de diseño, 7 semanas para implementación de la plataforma, entrega final a más tardar el 3/12/2023. 
+* Implementación Técnica: Aplicación web y Móvil, Infraestructura en la Nube. 
+* El equipo del proyecto está conformado por máximo 4 integrantes. 
+* Disponibilidad de 12h semanales por cada integrante del equipo de proyecto (48h en total a la semana). 
+* No existen restricciones de lenguajes de programación, bases de datos o servicios en la nube para implementar la plataforma. Estos serán definidos más adelante de acuerdo a la experiencia del equipo del proyecto. 
+
+## Factores generales de riesgo 
+* Cambio de alcance en la definición del proyecto y producto final. 
+* Aspectos legales y éticos relacionados con la implementación de tecnología para la realización de pruebas técnicas y psicológicas que puedan ir en contra de la privacidad o que puedan interpretarse como algún tipo de discriminación, de acuerdo a las normas vigentes de cada regulación. 
+* Resultados negativos en la validación de las hipótesis de diseño de los experimentos de arquitectura. 
+* Retiro de integrante(s) del equipo del proyecto. 
+
+## Interesados
+* Empresa ABC 
+* Director de ABC 
+* Directora de selección y contratación de ABC 
+* Candidatos clientes de ABC 
+* Empresas clientes de ABC 
+* Equipos de proyecto de las empresas clientes de ABC 
+* Entidades impositivas de los países de los clientes (empresas y profesionales TI) 
+* Proveedores de servicios de nube 
+* Proveedores de facturación electrónica de cada país de los clientes (si aplica) 
+* Universidad de los Andes 
+* Equipo del proyecto - Grupo 18 
+
+## Hitos principales 
+
+| Fecha      | Hito      |
+|------------|-----------|
+| 10/09/2023 | Presentar la arquitectura y diseño de la solución |
+| 24/09/2023 | Entregar prototipos funcionales y resultados de experimentos de arquitectura |
+| 22/10/2023 | Revisar incremento Sprint 1 |
+| 05/11/2023 | Revisar incremento Sprint 2 |
+| 26/11/2023 | Revisar incremento Sprint 3 |
+| 03/12/2023 | Entrega del Producto Final |
 
