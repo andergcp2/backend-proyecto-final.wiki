@@ -1,7 +1,7 @@
 #### [Home](https://github.com/andergcp2/backend-proyecto-final/wiki) 
 ---------
 #### Gestión de proyecto
-* [Acta de Constitución](https://github.com/andergcp2/backend-proyecto-final/wiki)
+* [Acta de Constitución](https://github.com/andergcp2/backend-proyecto-final/wiki/Acta-de-Constituci%C3%B3n)
 * [EDT](https://github.com/andergcp2/backend-proyecto-final/wiki)
 ---------
 #### Requerimientos
