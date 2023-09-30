@@ -14,7 +14,6 @@
 * [Requisitos de Calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Requisitos-de-Calidad)
 * [Escenarios de calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Escenarios-de-Calidad)
 * [Visión de Arquitectura](https://github.com/andergcp2/backend-proyecto-final/wiki/Vision-de-Arquitectura)
-* [Arquitectura Tácticas Patrones](https://github.com/andergcp2/backend-proyecto-final/wiki/Arquitectura-Tacticas-Patrones)
 * [Estilos Tácticas Patrones](https://github.com/andergcp2/backend-proyecto-final/wiki/Estilos-Tacticas-Patrones)
 * [Experimento1](https://github.com/andergcp2/backend-proyecto-final/wiki/Experimento1)
 * [Experimento2](https://github.com/andergcp2/backend-proyecto-final/wiki/Experimento2)
