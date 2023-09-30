@@ -1,13 +1,11 @@
 
-
-
 # Visión de Arquitectura 
 
-1. Problema a resolver: 
+## 1. Problema a resolver: 
 
 ABC se dedica a la intermediación entre empresas que necesitan talento en tecnología y a profesionales TI interesados en trabajar de forma remota, la cual requiere desarrollar e implementar una plataforma tecnológica que le permita gestionar el talento humano mejorando los procesos de selección y retención de candidatos en los proyectos para los cuales son asignados, dado a que se ha evidenciado una alta rotación de personal por deficiencias en los procesos internos que llevan a tomar malas decisiones con respecto a la selección de recursos y asignación a proyectos.  
 
-2. Objetivos del stakeholder 
+## 2. Objetivos del stakeholder 
 
   * Aumentar su presencia en más países para convertirse en uno de los 5 proveedores de recursos más importantes en Latino América en los próximos 5 años. 
 
@@ -15,7 +13,7 @@ ABC se dedica a la intermediación entre empresas que necesitan talento en tecno
 
   * Garantizar la seguridad en la aplicación a diferentes niveles, tales como que la información de los recursos de un proyecto solo sea gestionada por el cliente, los datos de las pruebas técnicas y psicológicas solo tengan acceso personal restringido de ABC y que se cuente con mecanismos de constante evaluación para evitar la suplantación y engaño en la presentación de pruebas de selección. 
 
-3. Riesgos identificados 
+## 3. Riesgos identificados 
 
   * Variedad de regulaciones laborales que requieren de estudio para su implementación en el sistema, para su adaptación y adopción en el sistema, sin que se incurran en posibles problemas legales. 
 
@@ -35,14 +33,14 @@ ABC se dedica a la intermediación entre empresas que necesitan talento en tecno
 
   * Sobredimensionamiento en los compromisos que lleven a no entregar de manera completa. 
 
-4. Restricciones de negocio: 
+## 4. Restricciones de negocio: 
 
   * Tamaño del equipo: 4 integrantes 
   * Diseño y arquitectura: 4 semanas 
   * Tiempo de desarrollo: 7 semanas 
 
 
-5. Restricciones de tecnología: 
+## 5. Restricciones de tecnología: 
 
 Teniendo en cuenta que la única restricción tecnológica indicada corresponde a que el producto final debe estar compuesto por una aplicación web y aplicación móvil bajo infraestructura en la nube, se decide trabajar con el siguiente stack tecnológico:  
 
