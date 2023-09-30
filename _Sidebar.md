@@ -5,7 +5,7 @@
 * [EDT](https://github.com/andergcp2/backend-proyecto-final/wiki/EDT)
 ---------
 #### Requerimientos
-* [Velocidad](https://github.com/andergcp2/backend-proyecto-final/wiki)
+* [Velocidad](https://github.com/andergcp2/backend-proyecto-final/wiki/velocidad)
 * [Backlog](https://github.com/andergcp2/backend-proyecto-final/wiki)
 * [Sprint1](https://github.com/andergcp2/backend-proyecto-final/wiki)
 * [UI](https://github.com/andergcp2/backend-proyecto-final/wiki)
