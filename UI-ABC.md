@@ -9,23 +9,22 @@
 * Vistas empresas
   * Registro
   * Dashboard inicial
-    * Vista con botones para ir a las vistas:
-* Ver proyectos
-  * Búsqueda candidatos
-  * Entrevistas programadas
-  * Asignación/selección de candidatos
-    * Vista Proyectos
-      * Creación de proyecto
-  * Botón en la vista de proyectos
-  * Formulario de creación de proyectos
-      * Resultados de entrevistas
-  * Botón en la vista de proyectos para ir a resultados
-  * La entrevista tiene un puntaje (visto en estrellas) y un comentario.
-  * Listado de personas que presentaron entrevistas para el proyecto
-  * Filtros: Fechas, Rol, Tipo y Candidato
-      * Sección Candidatos contratados
-  * Un listado de candidatos contratados con un botón al frente que diga calificar
-  * Al dar clic al botón calificar muestra un modal con estrellas y campo para dejar comentario
+  * Ver proyectos
+    * Búsqueda candidatos
+    * Entrevistas programadas
+    * Asignación/selección de candidatos
+      * Vista Proyectos
+        * Creación de proyecto
+    * Botón en la vista de proyectos
+    * Formulario de creación de proyectos
+        * Resultados de entrevistas
+    * Botón en la vista de proyectos para ir a resultados
+    * La entrevista tiene un puntaje (visto en estrellas) y un comentario.
+    * Listado de personas que presentaron entrevistas para el proyecto
+    * Filtros: Fechas, Rol, Tipo y Candidato
+        * Sección Candidatos contratados
+    * Un listado de candidatos contratados con un botón al frente que diga calificar
+    * Al dar clic al botón calificar muestra un modal con estrellas y campo para dejar comentario
   * Vista Búsqueda de candidatos
     * Listado de candidatos según filtros aplicados
     * Panel para escoger y aplicar filtros
