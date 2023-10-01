@@ -11,6 +11,10 @@
 * [Sprint1](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1)
 * [UI](https://github.com/andergcp2/backend-proyecto-final/wiki/UI-ABC)
 ---------
+#### UI
+* [Decisiones de diseño](https://github.com/andergcp2/backend-proyecto-final/wiki/UI-ABC)
+* [Mapa de navegación](https://github.com/andergcp2/backend-proyecto-final/wiki/nav-map)
+---------
 #### Arquitectura
 * [Requisitos de Calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Requisitos-de-Calidad)
 * [Escenarios de calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Escenarios-de-Calidad)
