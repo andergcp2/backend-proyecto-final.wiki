@@ -17,6 +17,12 @@
 | El equipo de arquitectura, diseño e implementación deberá ser máximo de 4 ingenieros | Directora de Selección y Contratación | El tamaño del equipo está restringido por el presupuesto de ABC | Acotando el tamaño del equipo se impacta el proceso de diseño e implementación para cada uno de los requisitos de calidad de la solución |
 
 
+## Restricciones de tecnología 
+
+| Restricción | Usuario | Justificación | Impacto a la arquitectura |
+|-------------|---------|---------------|---------------------------|
+| El sistema debe contar con un portal web dinámico y amigable, además de una aplicación móvil | Director de ABC | Al proveer servicios a empresas y candidatos de diferentes partes del mundo se espera que el sistema les permita interactuar de la mejor forma a los actores del proceso | Debe seleccionarse el stack tecnológico adecuado para soportar las implementaciones del cliente web y móvil sin afectar la calidad de respuesta esperada |
+| El backend del sistema, así como el frontend del portal web deberá desplegarse en la nube | Director de ABC | Al proveer servicios a empresas y candidatos de diferentes partes del mundo se espera que el sistema sea escalable, tenga alta disponibilidad y ejecute las operaciones críticas del negocio con buenos tiempos de respuesta | Facilita la selección e implementación de servicios que soporten requisitos de calidad como el desempeño, la disponibilidad y la escalabilidad |
 
 
 ## Requisitos de Calidad con Prioridad
