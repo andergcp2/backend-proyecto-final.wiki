@@ -77,8 +77,7 @@ desarrollar.
 
 ### 1.8  **Modelo de GUI:**
 
-Será definido en próximas iteraciones, cuando se definan componentes
-relacionados con la interfaz gráfica.
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/b642c4e6-8c26-49c3-a7dc-838ceea51779)
 
 ## 2.  **Contexto de la estrategia de pruebas**
 
