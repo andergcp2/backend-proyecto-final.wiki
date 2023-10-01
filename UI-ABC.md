@@ -1,36 +1,7 @@
 # UI ABC
-Vistas requeridas, tanto móvil como desktop:
-* Landing page inicial
-  * Incluye descripción de lo que hace ABC Jobs
-  * En el navbar tiene 3 botones:
-    * Registro candidatos
-    * Registro Empresa
-    * Iniciar sesión
-* [Registro de empresas](https://proyecto-final-miso-g18.atlassian.net/browse/HU-12)
-  * Vista de formulario
-    * Campos requeridos: email, nombre empresa, contraseña. 
-  * En el navbar tiene solo el logo de la empresa para ir landing
-* [Registro de candidatos](https://proyecto-final-miso-g18.atlassian.net/browse/HU-28)
-  * Vista de formulario
-    * Campos: 
-* [Registro ABC](https://proyecto-final-miso-g18.atlassian.net/browse/HU-10)
-* [Login usuario](https://proyecto-final-miso-g18.atlassian.net/browse/HU-11)
-  * Vista básico con usuario y contraseña
-* [Creación de proyecto](https://proyecto-final-miso-g18.atlassian.net/browse/HU-31)
-  * Formulario: 
-* [Búsqueda de candidatos con criterios](https://proyecto-final-miso-g18.atlassian.net/browse/HU-29)
-  * Lupa
-* [Consulta de resultado de entrevistas](https://proyecto-final-miso-g18.atlassian.net/browse/HU-27)
-  * Dentro de la vista del proyecto
-* [Consulta entrevistas programadas](https://proyecto-final-miso-g18.atlassian.net/browse/HU-26)
-* [Asignación de un candidato a un proyecto](https://proyecto-final-miso-g18.atlassian.net/browse/HU-32)
-* [Evaluación de desempeño de un candidato](https://proyecto-final-miso-g18.atlassian.net/browse/HU-33)
-* [Registro de prueba técnica](https://proyecto-final-miso-g18.atlassian.net/browse/HU-14)
-* [Presentar prueba técnica](https://proyecto-final-miso-g18.atlassian.net/browse/HU-87)
-* [Listar pruebas técnicas para presentar](https://proyecto-final-miso-g18.atlassian.net/browse/HU-88) (Esto es del candidato?)
-* [Cargue de Banco de preguntas](https://proyecto-final-miso-g18.atlassian.net/browse/HU-92)
-* [Asignación de pruebas a candidato](https://proyecto-final-miso-g18.atlassian.net/browse/HU-94) (Esto lo hace ABC?)
-Vistas por usuarios
+
+**Vistas por usuarios**
+
 * Vistas para todos los usuarios
   * Landing page
   * Login
