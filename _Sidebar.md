@@ -13,6 +13,7 @@
 #### UI
 * [Decisiones de diseño](https://github.com/andergcp2/backend-proyecto-final/wiki/UI-ABC)
 * [Mapa de navegación](https://github.com/andergcp2/backend-proyecto-final/wiki/nav-map)
+* [Mockups](https://github.com/andergcp2/backend-proyecto-final/wiki/mockups)
 ---------
 #### Arquitectura
 * [Objetivos, Restricciones y Requisitos](https://github.com/andergcp2/backend-proyecto-final/wiki/Requisitos-de-Calidad)
