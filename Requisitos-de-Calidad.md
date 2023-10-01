@@ -2,19 +2,10 @@
 
 ## Objetivos
 
-| Concepto                   | Descripción                      |
-|----------------------------|----------------------------------|
-| Descripción del objetivo   | Aumentar presencia en más países |
-| Tiempo de cumplimiento     | 5 años |
-| Mejora esperada al negocio | Convertirse en uno de los 5 proveedores más importantes de Latinoamérica |
-| Impacto a la arquitectura  | Para soportar este objetivo de negocio se deben tener en cuenta los siguientes atributos de calidad: desempeño, disponibilidad, escalabilidad, seguridad y modificabilidad |
-
-| Concepto                   | Descripción                      |
-|----------------------------|----------------------------------|
-| Descripción del objetivo   | Aumentar la participación y presencia mundial de la compañía |
-| Tiempo de cumplimiento     | 2 años |
-| Mejora esperada al negocio | Tener más de 30.000 recursos técnicos en su base de datos, así como 500 empresas |
-| Impacto a la arquitectura  | Al requerir presencia mundial va a requerir alta disponibilidad y tiempos de respuesta en sus servicios óptimos, dado que se tiene que implementar servicios de evaluaciones, registro, selección de candidatos |
+| Objetivo | Tiempo | Mejora esperada al negocio | Impacto a la arquitectura |
+|----------|--------|----------------------------|---------------------------|
+| Aumentar presencia en más países | 5 años | Convertirse en uno de los 5 proveedores más importantes de Latinoamérica | Para soportar este objetivo de negocio se deben tener en cuenta los siguientes atributos de calidad: desempeño, disponibilidad, escalabilidad, seguridad y modificabilidad |
+| Aumentar la participación y presencia mundial de la compañía | 2 años | Tener más de 30.000 recursos técnicos en su base de datos, así como 500 empresas | Al requerir presencia mundial va a requerir alta disponibilidad y tiempos de respuesta en sus servicios óptimos, dado que se tiene que implementar servicios de evaluaciones, registro, selección de candidatos |
 
 ## Requisitos de Calidad con Prioridad
 
