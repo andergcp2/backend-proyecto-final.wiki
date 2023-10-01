@@ -15,7 +15,7 @@
 * [Mapa de navegación](https://github.com/andergcp2/backend-proyecto-final/wiki/nav-map)
 ---------
 #### Arquitectura
-* [Requisitos de Calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Requisitos-de-Calidad)
+* [Objetivos, Restricciones y Requisitos de Calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Requisitos-de-Calidad)
 * [Escenarios de calidad](https://github.com/andergcp2/backend-proyecto-final/wiki/Escenarios-de-Calidad)
 * [Visión de Arquitectura](https://github.com/andergcp2/backend-proyecto-final/wiki/Vision-de-Arquitectura)
 * [Estilos Tácticas Patrones](https://github.com/andergcp2/backend-proyecto-final/wiki/Estilos-Tacticas-Patrones)
