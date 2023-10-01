@@ -3,6 +3,7 @@
 #### Gestión de proyecto
 * [Acta de Constitución](https://github.com/andergcp2/backend-proyecto-final/wiki/Acta-de-Constituci%C3%B3n)
 * [EDT](https://github.com/andergcp2/backend-proyecto-final/wiki/EDT)
+* [Lecciones Aprendidas](https://github.com/andergcp2/backend-proyecto-final/wiki/Lecciones-Aprendidas)
 ---------
 #### Requerimientos
 * [Velocidad](https://github.com/andergcp2/backend-proyecto-final/wiki/velocidad)
