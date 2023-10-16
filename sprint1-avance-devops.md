@@ -1,14 +1,18 @@
 # Sprint1 - Avance - Devops
 
-![CI/CD](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8fdcee28-2297-47e1-8d3c-47797135ea63)
+![CI/CD Init](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8fdcee28-2297-47e1-8d3c-47797135ea63)
+
+![CI/CD Done](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e41aaac-d2f1-4e4a-ac33-c360ce43b22a)
 
 ## Principos DevOps en el proyecto
 
 ### Sprint backlog
 
+Historias de la semana 1 del primer sprint en progreso, asignadas a cada integrante
+
 ![Sprint Backlog](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/7b4f1146-0ed3-4a25-905e-c5d6251e6372)
 
-https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog
+![Sprint Backlog](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog)
 
 ### Integración Continua
 
@@ -16,7 +20,7 @@ Ejecución de pruebas unitarias para cada microservicio
 
 ![Dev-Pipeline Unit Tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4e92d889-4488-411a-b6c9-3a25d388cab2)
 
-https://github.com/andergcp2/backend-proyecto-final/blob/develop/.github/workflows/ci_pipeline_dev.yml
+![CI/CD Dev-Pipeline](https://github.com/andergcp2/backend-proyecto-final/blob/develop/.github/workflows/ci_pipeline_dev.yml)
 
 ### Despliegue Continuo
 
