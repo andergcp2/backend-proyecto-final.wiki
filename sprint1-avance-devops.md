@@ -84,6 +84,8 @@ Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir ac
 
 ### Ejecución plan de pruebas
 
-PAra esta primera semana se ejecutan pruebas unitarias con un coverage superior al 80%: 
+Para esta primera semana se ejecutan dentro del pipeline CI/CD pruebas unitarias sobre los micros del backend, con un coverage superior al 80%: 
 
 ![Comapnies Unit Tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e8a2f02-87b5-491c-8a45-a7d44849ddf8)
+
+Para el cierre del sprint se plantea ejecutar pruebas de sistema E2E para verificar desde el frontend, el correcto funcionamiento de las funcionalidades implementadas.
