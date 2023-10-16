@@ -1,13 +1,5 @@
 # Sprint1 - Avance - Devops
 
-- Dev-Pipeline CI/CD inicio: 
-
-![CI/CD Init](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8fdcee28-2297-47e1-8d3c-47797135ea63)
-
-- Dev-Pipeline CI/CD listo:
-
-![CI/CD Done](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e41aaac-d2f1-4e4a-ac33-c360ce43b22a)
-
 ## Principos DevOps en el proyecto
 
 ### Sprint backlog
@@ -23,6 +15,10 @@ https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1
 
 ![Dev-Pipeline Unit Tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4e92d889-4488-411a-b6c9-3a25d388cab2)
 https://github.com/andergcp2/backend-proyecto-final/blob/develop/.github/workflows/ci_pipeline_dev.yml
+
+- Dev-Pipeline init: 
+
+![CI/CD Init](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8fdcee28-2297-47e1-8d3c-47797135ea63)
 
 ### Despliegue Continuo
 
@@ -45,3 +41,6 @@ https://github.com/andergcp2/backend-proyecto-final/blob/develop/.github/workflo
 
 - Servicio microservicio
 ![ECS service](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9ce4d2dc-2f0d-4e8b-8e81-667de2dc9dab)
+
+- Dev-Pipeline CI/CD OK:
+![CI/CD Done](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e41aaac-d2f1-4e4a-ac33-c360ce43b22a)
