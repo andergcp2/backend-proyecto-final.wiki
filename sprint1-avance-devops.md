@@ -81,3 +81,9 @@ Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir ac
 |Ejecutar los tests creados antes de mezclar de una rama feature a develop|Github Actions|Cuando se cree un PR para fusionar cambios de feature/* a develop|Rama develop |
 |Mezclar cambios de ramas feature/* a rama develop   |Todos los desarrolladores  |Cuando se tenga listo y probado el código de una nueva funcionalidad o HU y se quiera fusionar los cambios a develop |Rama develop   |
 |Crear ramas para trabajar en nuevas funcionalidades o HUs con el formato feature/<< nombre funcionalidad o HU >>   |Todos los desarrolladores  |Cuando se empiece a trabajar en una nueva funcionalidad o HU |Ramas feature/*   |
+
+### Ejecución plan de pruebas
+
+PAra esta primera semana se ejecutan pruebas unitarias con un coverage superior al 80%: 
+
+![Comapnies Unit Tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e8a2f02-87b5-491c-8a45-a7d44849ddf8)
