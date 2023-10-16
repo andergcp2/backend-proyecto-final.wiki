@@ -9,7 +9,7 @@ Historias de la semana 1 del primer sprint en progreso, asignadas a cada integra
 ![Sprint Backlog](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/7b4f1146-0ed3-4a25-905e-c5d6251e6372)
 https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog
 
-### Integración Continua
+### Integración Continua - Backend
 
 - Ejecución de pruebas unitarias para cada microservicio
 
@@ -20,7 +20,7 @@ https://github.com/andergcp2/backend-proyecto-final/blob/develop/.github/workflo
 
 ![CI/CD Init](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8fdcee28-2297-47e1-8d3c-47797135ea63)
 
-### Despliegue Continuo
+### Despliegue Continuo - Backend
 
 - Construcción de la imagen de cada microservicio y push al repositorio en Elastic Container Registry 
 
@@ -44,6 +44,31 @@ https://github.com/andergcp2/backend-proyecto-final/blob/develop/.github/workflo
 
 - Dev-Pipeline CI/CD OK:
 ![CI/CD Done](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e41aaac-d2f1-4e4a-ac33-c360ce43b22a)
+
+### Integración y Despliegue Continuo - Frontend
+
+- Se configura una aplicación para NextJs con SSR en Amplify de AWS, el cual es un servicio que administra la integración y despliegue continuo de aplicaciones.
+
+* Configuración del CI/Cd en Amplify
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/5f0351a2-ad4b-4c00-b4cb-f01157f65c7c)
+
+
+* Proceso de CI/CD corriendo luego de un commit a la rama develop del repo de Github 
+
+![CI-CD-Amplify](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/35988a3e-6a09-49ec-a8c7-fbdae51e2ce7)
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/9ff4a5a2-f5c0-4447-9e71-2ec8d70a4a98)
+
+* Configuración para integración continua:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/75f40c4f-8ae8-4c02-a414-1b4dcc3392e7)
+
+* Monitoreo como práctica de DevOps
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/950cfc2f-6d20-447a-b323-cb419218b056)
+
+
 
 ### Flujo de trabajo y estrategia de versionamiento
 
