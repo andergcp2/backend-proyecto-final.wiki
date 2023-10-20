@@ -40,9 +40,8 @@ https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
 - Flujo: GitFlow
 
-https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1274
-
-![Flujo de trabajo](https://user-images.githubusercontent.com/98893623/187086351-7b0d70fc-5a2b-43b6-8f8d-f5860e43b20f.jpg)
+![gitflow-workflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1274)
+![workflow](https://user-images.githubusercontent.com/98893623/187086351-7b0d70fc-5a2b-43b6-8f8d-f5860e43b20f.jpg)
 
 - Acuerdos
   
