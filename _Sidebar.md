@@ -1,11 +1,11 @@
 #### [Home](https://github.com/andergcp2/backend-proyecto-final/wiki) 
 ---------
 #### Sprint1
+* [Avance - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-avance)
+* [Avance - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-avance-devops)
 * [Cierre - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-cierre-charts)
 * [Cierre - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-cierre-devops)
 * [Cierre - Retrospectiva](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-retrospectiva)
-* [Avance - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-avance)
-* [Avance - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-avance-devops)
 ---------
 #### Gestión de proyecto
 * [Acta de Constitución](https://github.com/andergcp2/backend-proyecto-final/wiki/Acta-de-Constituci%C3%B3n)
