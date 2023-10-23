@@ -41,8 +41,6 @@ https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
 - Acuerdos
   
-Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir acciones como creación y clonación de repositorios, actualizaciones e integraciones (mezclas).
-
 | Acción   | Quién   | Cuándo   | Dónde   |
 |----------|---------|----------|---------|
 |Clonar los repositorios de Backend y Frontend en su máquina local   |Todos los desarrolladores  |Al empezar a trabajar en el proyecto  |Repositorios   |
@@ -52,6 +50,22 @@ Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir ac
 |Ejecutar los tests creados antes de mezclar de una rama feature a develop|Github Actions|Cuando se cree un PR para fusionar cambios de feature/* a develop|Rama develop |
 |Mezclar cambios de ramas feature a rama develop   |Todos los desarrolladores  |Cuando se tenga listo y probado el código de una nueva funcionalidad o HU y se quiera fusionar los cambios a develop |Rama develop   |
 |Crear ramas para trabajar en nuevas funcionalidades o HUs con el formato feature/<< nombre funcionalidad o HU >>   |Todos los desarrolladores  |Cuando se empiece a trabajar en una nueva funcionalidad o HU |Ramas feature/*   |
+
+- Estrategia de versionamiento
+
+El equipo decide manejar para el proyecto estrategia de versionamiento mediante 3 números: X.Y.Z: 
+
+El tercero (Z) se le conoce como revisión y nos indica que se hizo una revisión del código por algun fallo. Ejemplo: 1.2.2, 3.3.4
+Ahora que conocemos el significado de cada número, viene una pregunta importante: ¿cómo sabemos cuando cambiarlos y cuál cambiar?
+
+Versión menor o Y, cuando hacemos correcciones menores, cuando arreglamos un error y se agregan funcionalidades que no son cruciales para el proyecto.
+Revisión o Z, cada vez que entregamos el proyecto.
+
+| Número      | Definición |
+|-------------|------------|
+| Primero (X) | Indica la versión principal de la aplicación  |
+| Segundo (Y) | Indica la versión menor de la aplicación      |
+| Tercero (Z) | Indica las correcciones menores de la versión |
 
 ### Ejecución plan de pruebas
 
