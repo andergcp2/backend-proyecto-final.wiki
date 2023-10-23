@@ -16,6 +16,7 @@
 * [Velocidad](https://github.com/andergcp2/backend-proyecto-final/wiki/velocidad)
 * [Backlog](https://github.com/andergcp2/backend-proyecto-final/wiki/backlog)
 * [Sprint1](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1)
+* [Sprint2](https://github.com/andergcp2/backend-proyecto-final/wiki/Sprint-2)
 ---------
 #### UI
 * [Decisiones de diseño](https://github.com/andergcp2/backend-proyecto-final/wiki/UI-ABC)
