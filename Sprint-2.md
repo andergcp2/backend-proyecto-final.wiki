@@ -9,3 +9,6 @@ Para el segundo sprint se propone trabajar 5 HU, las cuales se establecen de la 
 
 Las historias de usuario se detallan a continuación en el tablero de Jira:
 
+| Código| HU|
+|--------------------------------------|------------------------------------|
+| HU-77               | [Crear proyecto](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-77)          |
