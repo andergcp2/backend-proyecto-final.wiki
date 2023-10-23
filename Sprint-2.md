@@ -5,3 +5,7 @@ Para el segundo sprint se propone trabajar 5 HU, las cuales se establecen de la 
 2. 4 HU definida por funcionalidad, para lo cual se contemplan mucho más extensas porque incluye la creación de los componentes back y front y sus pruenas integrales.
 3. Asignación de tareas de gestión e infraestructura. 
 
+![Sprint2](https://github.com/andergcp2/backend-proyecto-final/assets/98658496/99a1be26-2f59-49db-8e74-4a4481393cef)
+
+Las historias de usuario se detallan a continuación en el tablero de Jira:
+
