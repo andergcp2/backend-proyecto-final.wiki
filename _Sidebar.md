@@ -13,6 +13,7 @@
 * [Lecciones Aprendidas](https://github.com/andergcp2/backend-proyecto-final/wiki/Lecciones-Aprendidas)
 ---------
 #### Requerimientos
+* [Flujo de trabajo y versionamiento](https://github.com/andergcp2/backend-proyecto-final/wiki/ft-versionamiento)
 * [Velocidad](https://github.com/andergcp2/backend-proyecto-final/wiki/velocidad)
 * [Backlog](https://github.com/andergcp2/backend-proyecto-final/wiki/backlog)
 * [Sprint1](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1)
