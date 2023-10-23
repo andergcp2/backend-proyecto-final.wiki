@@ -40,7 +40,6 @@ https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
 - Flujo: GitFlow
 
-![gitflow-workflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1274)
 ![workflow](https://user-images.githubusercontent.com/98893623/187086351-7b0d70fc-5a2b-43b6-8f8d-f5860e43b20f.jpg)
 
 - Acuerdos
@@ -65,16 +64,15 @@ Durante el primer sprint ejecutan, dentro del pipeline CI/CD, pruebas unitarias 
 
 Adicionalmente se ejecutan pruebas de sistema E2E para verificar, desde el front, el correcto funcionamiento de las funcionalidades implementadas. 
 
-Se utiliza la herramienta Cypress y se implementan el patrón Given-When-Then:
+Se utiliza la herramienta Cypress, se implementa el patrón Given-When-Then:
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/615223e8-8a95-44b3-9d18-4c85562e866c)
 
-Y el patrón Command:
+y el patrón Command:
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/98b75d33-0534-4e5d-905c-709f91dfb9c9)
 
+y se ejecutan las pruebas E2E: 
 
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96)
 
-Finalmente se ejecutan pruebas funcionales manuales, positivas y negativas: 
-
-...
