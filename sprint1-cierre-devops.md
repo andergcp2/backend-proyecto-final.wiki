@@ -19,9 +19,6 @@ https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
 ### Flujo de trabajo y estrategia de versionamiento
 
-- todo1: add ramas hotfixes y releases
-- todo2: add estrategia de versionamiento conversada con Laura
-
 - Repositorios
 
 | Nombre            | URL                                                  | Propósito                                     |
