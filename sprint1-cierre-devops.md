@@ -14,7 +14,7 @@ https://github.com/andergcp2/backend-proyecto-final/commits/main
 
 https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c494de68-99a0-415d-9ea4-04ba2b3ddeae)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/235bf10a-0ac4-401c-92a1-991a145be1a2)
 
 
 ### Flujo de trabajo y estrategia de versionamiento
