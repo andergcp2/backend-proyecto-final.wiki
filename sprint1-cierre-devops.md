@@ -63,9 +63,17 @@ Durante el primer sprint ejecutan, dentro del pipeline CI/CD, pruebas unitarias 
 
 ![Companies Unit Tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e8a2f02-87b5-491c-8a45-a7d44849ddf8)
 
-Adicionalmente se ejecutan pruebas de sistema E2E para verificar, desde el front, el correcto funcionamiento de las funcionalidades implementadas:
+Adicionalmente se ejecutan pruebas de sistema E2E para verificar, desde el front, el correcto funcionamiento de las funcionalidades implementadas. 
 
-...
+Se utiliza la herramienta Cypress y se implementan el patrón Given-When-Then:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/615223e8-8a95-44b3-9d18-4c85562e866c)
+
+Y el patrón Command:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/98b75d33-0534-4e5d-905c-709f91dfb9c9)
+
+
 
 Finalmente se ejecutan pruebas funcionales manuales, positivas y negativas: 
 
