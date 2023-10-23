@@ -8,7 +8,7 @@
 
 https://github.com/andergcp2/backend-proyecto-final/commits/main
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a9b275e1-9c3f-48b8-803f-c448272275a8)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/10ef3734-d9bc-4c31-9e13-0670f06087e8)
 
 * Frontend
 
