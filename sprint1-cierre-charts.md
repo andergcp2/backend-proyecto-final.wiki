@@ -10,11 +10,11 @@
 
 ## Business Value Chart 
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/5fd3a645-3534-418a-9095-20cbb5a1a485)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/0c4edd33-143d-4f0a-8701-cd2a67641f40)
 
 ## Release Burndown Chart
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/39ff7dda-2982-4f16-aa1f-66f214130d86)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/111529da-791f-4875-8a43-c6ee812e4c9f)
 
 ## Code Coverage Chart
 
