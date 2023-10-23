@@ -34,3 +34,24 @@ Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir ac
 |Ejecutar los tests creados antes de mezclar de una rama feature a develop|Github Actions|Cuando se cree un PR para fusionar cambios de feature/* a develop|Rama develop |
 |Mezclar cambios de ramas feature/* a rama develop   |Todos los desarrolladores  |Cuando se tenga listo y probado el código de una nueva funcionalidad o HU y se quiera fusionar los cambios a develop |Rama develop   |
 |Crear ramas para trabajar en nuevas funcionalidades o HUs con el formato feature/<< nombre funcionalidad o HU >>   |Todos los desarrolladores  |Cuando se empiece a trabajar en una nueva funcionalidad o HU |Ramas feature/*   |
+
+## Estrategia de versionamiento
+
+La estrategia a usar es la propuesta en https://semver.org/lang/es/, donde:
+
+Dado un número de versión MAYOR.MENOR.PARCHE, se incrementa:
+
+* La versión MAYOR cuando realizas un cambio incompatible en el API.
+* La versión MENOR cuando añades funcionalidad compatible con versiones anteriores.
+* La versión PARCHE cuando reparas errores compatibles con versiones anteriores.
+
+Por tanto cuando se acepte un pull request en la rama main se incrementará el dígito de la mitad si se agregó una nueva funcionalidad, y el de la derecha si se corrigió un error. El dígito de la izquierda se mantendrá en la versión 1.
+
+La versión PARCHE debe reiniciarse cuando la versión MENOR se incrementa.
+
+Ejemplo: 1.5.1
+
+Esto indicará 2 funcionalides y un bug solucionado en la versión. La siguiente versión si se agrega una nueva funcionalidad compatible será 1.6.0
+
+
+
