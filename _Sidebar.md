@@ -5,7 +5,7 @@
 * [Avance - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-avance-devops)
 * [Cierre - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-cierre-charts)
 * [Cierre - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-cierre-devops)
-* [Cierre - Retrospectiva](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-retrospectiva)
+* [Cierre - Retrospectiva](https://github.com/andergcp2/backend-proyecto-final/wiki/Retrospectiva-%E2%80%90-S1)
 ---------
 #### Gestión de proyecto
 * [Acta de Constitución](https://github.com/andergcp2/backend-proyecto-final/wiki/Acta-de-Constituci%C3%B3n)
