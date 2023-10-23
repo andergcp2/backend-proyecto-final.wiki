@@ -1,3 +1,3 @@
 # Retrospectiva
 
-Tablero: https://miro.com/app/board/uXjVNX0bz0A=/
+Tablero: [Ver tablero](https://miro.com/app/board/uXjVNX0bz0A=/)
