@@ -2,7 +2,7 @@
 
 ## Sprint Burndown Chart
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/39ff7dda-2982-4f16-aa1f-66f214130d86)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/0c9e1741-d64f-4d05-8382-6f9d6e6cdded)
 
 ## Velocity Time Chart 
 
