@@ -55,12 +55,6 @@ https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
 El equipo decide manejar para el proyecto estrategia de versionamiento mediante 3 números: X.Y.Z: 
 
-El tercero (Z) se le conoce como revisión y nos indica que se hizo una revisión del código por algun fallo. Ejemplo: 1.2.2, 3.3.4
-Ahora que conocemos el significado de cada número, viene una pregunta importante: ¿cómo sabemos cuando cambiarlos y cuál cambiar?
-
-Versión menor o Y, cuando hacemos correcciones menores, cuando arreglamos un error y se agregan funcionalidades que no son cruciales para el proyecto.
-Revisión o Z, cada vez que entregamos el proyecto.
-
 | Número      | Definición |
 |-------------|------------|
 | Primero (X) | Indica la versión principal de la aplicación  |
