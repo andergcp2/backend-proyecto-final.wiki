@@ -2,9 +2,9 @@
 
 ## Principos DevOps en el proyecto
 
-Historias de la semana 1 del segundo sprint en progreso, asignadas a cada integrante:
+Historias en progreso para la semana 1 del sprint 2, asignadas a cada integrante, tanto a nivel de HU como de las respecitvas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
 
-...
+![HU-S2-W1](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/917d20ba-971d-4903-96d4-c5a01eb1e0e8)
 
 ### Integración Continua - Backend
 
