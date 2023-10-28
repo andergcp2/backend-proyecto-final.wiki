@@ -2,10 +2,6 @@
 
 ## Principos DevOps en el proyecto
 
-Historias en progreso para la semana 1 del sprint 2, asignadas a cada integrante, tanto a nivel de HU como de las respecitvas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
-
-![HU-S2-W1](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/917d20ba-971d-4903-96d4-c5a01eb1e0e8)
-
 ### Integración Continua - Backend
 
 Para mejorar el mantenimiento del pipeline, se implementa un workflow reutilizable que permite ejecutar la integración continua (pruebas unitarias) y el despliegue continuo (contruir la imagen del microservicio, desplegarla al repositorio ECR y actualizar el servicio ECS) dependiendo del microservicio con el que sea llamado el workflow: 
@@ -22,7 +18,6 @@ De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar c
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b2b25dad-2893-4642-9968-ae2848a2ce09)
 
-
 ### Integración y Despliegue Continuo - Frontend
 
 - Se configura una aplicación para NextJs con SSR en Amplify de AWS, el cual es un servicio que administra la integración y despliegue continuo de aplicaciones.
@@ -30,7 +25,6 @@ De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar c
 * Configuración del CI/Cd en Amplify
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/5f0351a2-ad4b-4c00-b4cb-f01157f65c7c)
-
 
 * Proceso de CI/CD corriendo luego de un commit a la rama develop del repo de Github 
 
@@ -45,6 +39,12 @@ De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar c
 * Monitoreo como práctica de DevOps
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/950cfc2f-6d20-447a-b323-cb419218b056)
+
+### Sprint Backlog y asignación por integrante
+
+Historias en progreso para la semana 1 del sprint 2, asignadas a cada integrante, tanto a nivel de HU como de las respecitvas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
+
+![HU-S2-W1](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/917d20ba-971d-4903-96d4-c5a01eb1e0e8)
 
 
 ### Ejecución plan de pruebas
