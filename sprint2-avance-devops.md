@@ -1,4 +1,4 @@
-# Sprint1 - Avance - Devops
+# Sprint2 - Avance - Devops
 
 ## Principos DevOps en el proyecto
 
