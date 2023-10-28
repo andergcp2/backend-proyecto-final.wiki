@@ -8,7 +8,21 @@ Historias de la semana 1 del segundo sprint en progreso, asignadas a cada integr
 
 ### Integración Continua - Backend
 
+Para mejorar el mantenimiento del pipeline, se implementa un workflow reutilizable para ejecutar las pruebas unitarias (integración continua), contruir la imagen, desplegarla al repositorio ECR y actualizar el servicio ECS, depndiendo del microservicio con el que sea llamado: 
+
+![reusable-workflow-1](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/ec88abc3-09ea-4c76-b274-060cc0355928)
+![reusable-workflow-2](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/27542dde-a3c8-44f8-a668-52d8b0688b02)
+![reusable-workflow-3](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/2313241e-e86a-4c8c-b44f-6ac425b9b573)
+
+
+Permitiendo de esta manera escribir el pipeline de una manera mas limpia y fácil de ajustar y evolucionar con cada micro, pasando los parámetros requeridos por el reusable workflow (nombre y ruta del microservicio):
+
+![reusable-workflow-3](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c2564883-b7f3-413f-b69e-337914b5af4b)
+
+
 - Ejecución de pruebas unitarias para cada microservicio
+
+
 
 - Dev-Pipeline init: 
 
