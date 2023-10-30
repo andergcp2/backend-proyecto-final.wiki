@@ -12,15 +12,15 @@ Para mejorar el mantenimiento del pipeline, se implementa un workflow reutilizab
 
 De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar con cada micro, pasando los parámetros requeridos por el reusable workflow (nombre y ruta del microservicio):
 
-![reusable-workflow-4](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6f25fb00-ad8d-4c0d-821d-ff61eae5ea32)
+![pipeline-dev](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/905ed8af-417b-45c0-a809-0d4abfa8c4f2)
 
 - Ejecución del pipeline CI/CD para cada microservicio
 
-![pipeline-micros](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bf618e11-29a7-4182-85a6-c56b33cbd675)
+![pipeline-micros](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/404e5410-51d5-4531-b553-0ddb69f1a220)
 
 - Despliegue de cada micro en su respectivo servicio del cluster ECS
 
-![services-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9e9c87be-e4dc-40de-b142-89676ca656d8)
+![services-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/25228151-36e1-4a83-87b8-a1fd7f1c66ea)
 
 ### Integración y Despliegue Continuo - Frontend
 
@@ -54,7 +54,7 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ![S2-W1-HU-77](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a9a5d6e9-89b7-4878-b205-b93bccb2198f)
 
 - HU-28 Registro de candidatos
-![S2-W1-HU-28](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bb9936bd-a388-447b-a8af-5785c98b2a8b)
+![S2-W1-HU-28](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/879167b9-82ef-4b7a-988f-15b6fc95fdb9)
 
 - HU-10 Registro de usuarios ABC
 ![S2-W1-HU-10](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/f06e9f1b-e7b4-4f25-8aa6-54cd6553445d)
@@ -62,18 +62,15 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ### Commits / PullRequests
 
 - Backend Commits
-![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/62d67a44-d031-4680-9c87-ac8cb80c91ae)
+![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c3d74473-58f6-40d7-b246-442ba9acea3c)
 
 - Backend PRs
-![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d0a23863-429b-43de-9712-8782866d4d18)
+![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/191f75b4-ceca-4ef4-bc4e-f7d95cec2162)
 
 - Frontend Commits
-
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c6696ac6-be12-449d-9648-7b3516488212)
 
-
 - Frontend PRs
-
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/1e500521-2789-40b8-9c82-7bab24ce130a)
 
 
@@ -86,6 +83,9 @@ Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitari
 
 - Collaborators
 ![collaborators-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8b9a31ed-3f63-4a85-a05d-6554677994d4)
+
+- Candidatos-cmd
+![candidatos-cmd-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e4f41dd-ab31-46a6-8204-7651496dc12d)
 
 - Companies
 ![companies-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/63556ca9-eb7e-4c85-8651-0cb938410be8)
