@@ -12,11 +12,13 @@ Para mejorar el mantenimiento del pipeline, se implementa un workflow reutilizab
 
 De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar con cada micro, pasando los parámetros requeridos por el reusable workflow (nombre y ruta del microservicio):
 
-![reusable-workflow-3](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c2564883-b7f3-413f-b69e-337914b5af4b)
+![reusable-workflow-3](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/e80430ab-eab4-4f6d-87df-b726b05ed4d9)
 
 - Ejecución del pipeline CI/CD para cada microservicio
 
 ![pipeline](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b2b25dad-2893-4642-9968-ae2848a2ce09)
+![pipeline-micros](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/baba05da-9a02-4b2f-9017-a56f00285bef)
+
 
 - Despliegue de cada micro en su respectivo servicio del cluster ECS
 
