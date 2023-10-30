@@ -62,10 +62,14 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d0a23863-429b-43de-9712-8782866d4d18)
 
 - Frontend Commits
-![frontend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a8b1c78b-69d7-4970-b9ac-903c0313837c)
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c6696ac6-be12-449d-9648-7b3516488212)
+
 
 - Frontend PRs
-![frontend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/2b20a050-f85d-478b-bdb9-e6a6458aefee)
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/1e500521-2789-40b8-9c82-7bab24ce130a)
+
 
 ### Ejecución plan de pruebas
 
