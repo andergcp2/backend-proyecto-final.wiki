@@ -50,8 +50,14 @@ Historias en progreso para la semana 1 del sprint 2, asignadas a cada integrante
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/09c1c2df-2ff8-46dc-9129-7330f282a90c)
 
 Tanto a nivel de HU como de las respectivas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
+- HU-77 Crear proyecto
 ![S2-W1-HU-77](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a9a5d6e9-89b7-4878-b205-b93bccb2198f)
-![S2-W1-HU-10](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/79a32e60-1048-434f-a8a7-da75b8052183)
+
+- HU-28 Registro de candidatos
+![S2-W1-HU-28](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bb9936bd-a388-447b-a8af-5785c98b2a8b)
+
+- HU-10 Registro de usuarios ABC
+![S2-W1-HU-10](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/f06e9f1b-e7b4-4f25-8aa6-54cd6553445d)
 
 ### Commits / PullRequests
 
