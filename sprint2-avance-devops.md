@@ -42,10 +42,22 @@ De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar c
 
 ### Sprint Backlog y asignación por integrante
 
-Historias en progreso para la semana 1 del sprint 2, asignadas a cada integrante, tanto a nivel de HU como de las respecitvas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
+Historias en progreso para la semana 1 del sprint 2, asignadas a cada integrante:
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/09c1c2df-2ff8-46dc-9129-7330f282a90c)
 
-![HU-S2-W1](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/917d20ba-971d-4903-96d4-c5a01eb1e0e8)
+Tanto a nivel de HU como de las respectivas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
+![S2-W1-HU-77](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a9a5d6e9-89b7-4878-b205-b93bccb2198f)
+![S2-W1-HU-10](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/79a32e60-1048-434f-a8a7-da75b8052183)
 
+### Commits / PullRequests
+
+- Backend
+![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/029a175e-0050-4cfc-b083-129081a3e211)
+![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d0a23863-429b-43de-9712-8782866d4d18)
+
+- Frontend
+![frontend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a8b1c78b-69d7-4970-b9ac-903c0313837c)
+![frontend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/2b20a050-f85d-478b-bdb9-e6a6458aefee)
 
 ### Ejecución plan de pruebas
 
