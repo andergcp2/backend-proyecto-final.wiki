@@ -16,14 +16,11 @@ De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar c
 
 - Ejecución del pipeline CI/CD para cada microservicio
 
-![pipeline](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b2b25dad-2893-4642-9968-ae2848a2ce09)
-![pipeline-micros](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/baba05da-9a02-4b2f-9017-a56f00285bef)
-
+![pipeline-micros](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bf618e11-29a7-4182-85a6-c56b33cbd675)
 
 - Despliegue de cada micro en su respectivo servicio del cluster ECS
 
-![cluster-services](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6d7efac5-bd86-4ecc-b0ed-abf1f58ebc57)
-
+![services-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9e9c87be-e4dc-40de-b142-89676ca656d8)
 
 ### Integración y Despliegue Continuo - Frontend
 
@@ -59,7 +56,7 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ### Commits / PullRequests
 
 - Backend Commits
-![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/029a175e-0050-4cfc-b083-129081a3e211)
+![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/62d67a44-d031-4680-9c87-ac8cb80c91ae)
 
 - Backend PRs
 ![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d0a23863-429b-43de-9712-8782866d4d18)
@@ -72,12 +69,15 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 ### Ejecución plan de pruebas
 
-Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias sobre los micros del backend, con un coverage superior al 80%: 
+Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias sobre los micros projects y collaborators, con un coverage superior al 80%: 
 
-![Comapnies Unit Tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e8a2f02-87b5-491c-8a45-a7d44849ddf8)
+- Projects
+![projects-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/3bfe3335-1b5e-476b-96fb-928d21c3b268)
 
-Adicionalmente se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas: 
+- Collaborators
+![collaborators-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8b9a31ed-3f63-4a85-a05d-6554677994d4)
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96)
+- Companies
+![companies-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/63556ca9-eb7e-4c85-8651-0cb938410be8)
 
- 
+Se planea la ejecución de pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la semana del cierre del segundo sprint, asi como también pruebas manuales funcionales.
