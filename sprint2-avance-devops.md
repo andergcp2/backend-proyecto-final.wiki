@@ -16,7 +16,12 @@ De esta manera se puede implementar un pipeline mas limpio y fácil de ajustar c
 
 - Ejecución del pipeline CI/CD para cada microservicio
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b2b25dad-2893-4642-9968-ae2848a2ce09)
+![pipeline](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b2b25dad-2893-4642-9968-ae2848a2ce09)
+
+- Despliegue de cada micro en su respectivo servicio del cluster ECS
+
+![cluster-services](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6d7efac5-bd86-4ecc-b0ed-abf1f58ebc57)
+
 
 ### Integración y Despliegue Continuo - Frontend
 
@@ -51,12 +56,16 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 ### Commits / PullRequests
 
-- Backend
+- Backend Commits
 ![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/029a175e-0050-4cfc-b083-129081a3e211)
+
+- Backend PRs
 ![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d0a23863-429b-43de-9712-8782866d4d18)
 
-- Frontend
+- Frontend Commits
 ![frontend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a8b1c78b-69d7-4970-b9ac-903c0313837c)
+
+- Frontend PRs
 ![frontend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/2b20a050-f85d-478b-bdb9-e6a6458aefee)
 
 ### Ejecución plan de pruebas
