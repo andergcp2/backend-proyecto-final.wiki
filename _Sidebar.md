@@ -3,6 +3,9 @@
 #### Sprint2
 * [Avance - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint2-avance-charts)
 * [Avance - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint2-avance-devops)
+* [Cierre - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint2-cierre-charts)
+* [Cierre - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint2-cierre-devops)
+* [Cierre - Retrospectiva](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint2-retrospectiva)
 ---------
 #### Sprint1
 * [Avance - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint1-avance)
