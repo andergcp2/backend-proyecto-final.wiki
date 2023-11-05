@@ -69,6 +69,13 @@ Se ejecutan pruebas unitarias, dentro del pipeline de integración y despliegue 
 
 Se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de las historias de usuario implementadas, utilizando Cypress e implementando los patrones Given-When-Then y Command para la facilidad de mantenimiento de los casos de prueba:
 
+| Service        |
+|----------------|
+| ![login-e2e](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/95f7273d-1361-4baf-829d-95f31034c7cf)         |
+| ![companies-e2e-run](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96) |
+
+...
+
 ![companies-e2e-file](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/615223e8-8a95-44b3-9d18-4c85562e866c)
-![companies-e2e-run](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96)
+
 
