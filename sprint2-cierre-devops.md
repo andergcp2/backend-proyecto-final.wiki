@@ -34,10 +34,13 @@ Se ejecutan pruebas unitarias, dentro del pipeline de integración y despliegue 
 
 | Service        |
 |----------------|
-| ![candidatos-cmd](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/f8540e2b-7404-4117-99c7-3b24d0a3c7b8) |
-| ![collaborators](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/0e664735-e5e4-4d61-86e3-5d9643ea1a7b)  |
+| ![candidatos-cmd](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b7a584f7-9556-4617-b023-23d6d7115387) |
+| ![collaborators](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/da54e6de-374d-4fe4-a34e-85135a3ee2be)  |
 | ![projects](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/07a0ec5c-ddd7-42b1-b349-8c7f146ddd1e)       |
 | ![companies](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/68af75af-38ed-4448-9772-ad45bda80172)      |
+| ![pruebas-qry](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c319cb2c-e332-4d4c-b963-5fe70573534b)    | 
+| ![preguntas-qry](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b7daf11e-c7c0-4af7-aebd-dfb87c7168b9)  |
+| ![candidatos-qry](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8271c39e-bcf6-4bd7-8350-47fc80ed9943) | 
 
 - Pruebas end-to-end
 
