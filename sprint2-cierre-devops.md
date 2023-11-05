@@ -2,6 +2,30 @@
 
 ## Principos DevOps en el proyecto
 
+### Automatización - Infraestructura as code
+
+En el proceso de mejora continua del proyecto, se logra implementar en AWS los componentes de infraestructura genéricos para el proyecto (vpc, private subnets, public subnets, roles, security groups, application load balancer, elastic container cluster) y los componentes de infraestructura relacionados a cada uno de los microservicios (repositories, task definitions, services, policies, target groups, rules, etc) utilizando Terraform.
+
+https://github.com/andergcp2/backend-proyecto-final/tree/main/aws-tf
+![terraform](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8c39cdba-a57a-48af-b713-fa7ff59c431a)
+
+Se implementan módulos de cada componente de infraestructura para ser llamados desde el script principal: 
+![terraform-main](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/05f2c249-7b77-4f09-b61a-7e5d25f97361)
+
+Terraform se encarga de aprovisionar y administrar la infraestrucutra definida en los scripts, a partir del archivo de variables donde se definen los microservicios y sus características técnicas: 
+
+![tfvars](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bc83f53d-e468-4c98-bb1f-e3c866b556e1)
+
+- repositorios ECR 
+![aws-ecr](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6b0c9a16-c9b6-45a4-90ea-cd227204300b)
+
+- definición de tareas
+![aws-tasks](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cfde90b6-eb0b-475a-8404-8709ae82d657)
+
+- servicios ECS
+![aws-services](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/7f6d0438-a742-4994-985f-a4d3340083ea)
+
+
 ### Commits / Pull Requests
 
 - Backend Commits 
