@@ -71,11 +71,11 @@ Se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de 
 
 | Service        |
 |----------------|
-| ![login-e2e](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/95f7273d-1361-4baf-829d-95f31034c7cf)         |
+| ![login-e2e](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/58efbe37-0279-4b9b-9d01-27f79577349b)         |
 | ![companies-e2e-run](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96) |
 
-...
+- Patrón Command
+![command-pattern](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9bbf8d70-a9ef-4eff-81f9-bd4687c2e21b)
 
-![companies-e2e-file](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/615223e8-8a95-44b3-9d18-4c85562e866c)
-
-
+- Patrón Given-When-Then
+![given-when-then-pattern](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/e9a09e90-32a7-47a7-9b29-fc1455682a35)
