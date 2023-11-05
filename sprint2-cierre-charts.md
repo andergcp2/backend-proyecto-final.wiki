@@ -26,5 +26,6 @@
 | ![collaborators](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/0e664735-e5e4-4d61-86e3-5d9643ea1a7b)  |
 | ![projects](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/77b77e83-94f6-4503-9e96-1169febd373a)       |
 | ![companies](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/168a59b7-acfd-44bc-a98e-c6dff0f14d70)      |
-
-
+| ![pruebas-qry](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/ae0a54a0-fd74-44e5-ab8b-2a7c87316a39)    | 
+| ![preguntas-qry](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6c9ab5b7-a9f9-4112-ae72-8a83f24fc733)  |
+| ![candidatos-qry](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/00550815-1b25-43b3-a84a-0a5b6c5d726d) |
