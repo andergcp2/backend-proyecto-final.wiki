@@ -4,7 +4,7 @@
 
 ### Automatización - Infraestructura as code
 
-En el proceso de mejora continua del proyecto, se logra implementar en AWS los componentes de infraestructura genéricos para el proyecto (vpc, private subnets, public subnets, roles, security groups, application load balancer, elastic container cluster) y los componentes de infraestructura relacionados a cada uno de los microservicios (repositories, task definitions, services, cpu profile, memory profile, target groups, rules, etc) utilizando la herramienta de infraestructura como código Terraform.
+En el proceso de mejora continua del proyecto, se logra implementar en AWS los componentes de infraestructura genéricos para el proyecto (vpc, private subnets, public subnets, roles, security groups, application load balancer, elastic container cluster) y los componentes de infraestructura relacionados a cada uno de los microservicios (repositories, task definitions, services, cloud watch logs, cpu profile, memory profile, target groups, rules, etc) utilizando la herramienta de infraestructura como código Terraform.
 
 https://github.com/andergcp2/backend-proyecto-final/tree/main/aws-tf
 ![terraform](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8c39cdba-a57a-48af-b713-fa7ff59c431a)
