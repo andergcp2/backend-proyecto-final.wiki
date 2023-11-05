@@ -9,7 +9,7 @@ Las historias de usuario se detallan a continuación en el tablero de Jira:
 | Código| HU|
 |--------------------------------------|------------------------------------|
 | HU-14               | [Registro de prueba técnica](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-14)|
-| HU-28               | [Registro de candidatos](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-28)|
+| HU-94               | [Asignación de pruebas a candidato](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-94)|
 | HU-10               | [Registro de usuarios ABC](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-10)|
 | HU-29               | [Búsqueda de candidatos dados unos criterios](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-29)|
 | HU-93               | [Cargue de banco de preguntas](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-93)|
