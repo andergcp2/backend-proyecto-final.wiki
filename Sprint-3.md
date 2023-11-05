@@ -12,4 +12,4 @@ Las historias de usuario se detallan a continuación en el tablero de Jira:
 | HU-94               | [Asignación de pruebas a candidato](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-94)|
 | HU-88               | [Listar pruebas técnicas para presentar](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-88)|
 | HU-87               | [Presentar prueba técnica](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-87)|
-| HU-93               | [Cargue de banco de preguntas](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-93)|
+| HU-13               | [Registro de resultado de prueba técnica](https://proyecto-final-miso-g18.atlassian.net/jira/software/projects/HU/boards/1/backlog?selectedIssue=HU-13)|
