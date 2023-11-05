@@ -4,7 +4,7 @@
 
 ### Automatización - Infraestructura as code
 
-En el proceso de mejora continua del proyecto, se logra implementar en AWS los componentes de infraestructura genéricos para el proyecto (vpc, private subnets, public subnets, roles, security groups, application load balancer, elastic container cluster) y los componentes de infraestructura relacionados a cada uno de los microservicios (repositories, task definitions, services, policies, target groups, rules, etc) utilizando Terraform.
+En el proceso de mejora continua del proyecto, se logra implementar en AWS los componentes de infraestructura genéricos para el proyecto (vpc, private subnets, public subnets, roles, security groups, application load balancer, elastic container cluster) y los componentes de infraestructura relacionados a cada uno de los microservicios (repositories, task definitions, services, cpu profile, memory profile, target groups, rules, etc) utilizando la herramienta de infraestructura como código Terraform.
 
 https://github.com/andergcp2/backend-proyecto-final/tree/main/aws-tf
 ![terraform](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8c39cdba-a57a-48af-b713-fa7ff59c431a)
@@ -12,7 +12,7 @@ https://github.com/andergcp2/backend-proyecto-final/tree/main/aws-tf
 Se implementan módulos de cada componente de infraestructura para ser llamados desde el script principal: 
 ![terraform-main](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/05f2c249-7b77-4f09-b61a-7e5d25f97361)
 
-Terraform se encarga de aprovisionar y administrar la infraestrucutra definida en los scripts, a partir del archivo de variables donde se definen los microservicios y sus características técnicas: 
+Terraform se encarga de aprovisionar y administrar la infraestructura definida en los scripts para la nube que se requiera, AWS para el caso de nuestro proyecto, a partir del archivo de variables donde se definen los microservicios y sus características técnicas: 
 
 ![tfvars](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bc83f53d-e468-4c98-bb1f-e3c866b556e1)
 
@@ -24,7 +24,6 @@ Terraform se encarga de aprovisionar y administrar la infraestrucutra definida e
 
 - servicios ECS
 ![aws-services](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/7f6d0438-a742-4994-985f-a4d3340083ea)
-
 
 ### Commits / Pull Requests
 
