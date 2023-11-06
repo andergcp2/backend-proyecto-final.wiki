@@ -71,6 +71,7 @@ Se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de 
 
 | Service        |
 |----------------|
+| ![projects-e2e](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b6c9f73f-0f36-407d-bdf6-ea61e360d699)      |
 | ![login-e2e](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/58efbe37-0279-4b9b-9d01-27f79577349b)         |
 | ![companies-e2e-run](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96) |
 
