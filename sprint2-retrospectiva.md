@@ -17,9 +17,8 @@
 
 |  Que                               |  Por qué                           | Acciones / compromisos                                           |
 | ---------------------------------- | ---------------------------------- | -----------------------------------------------------------------|
-| Trabajar de manera más temprana en las actividades asignadas.|                                    |                                                                  |
 | ¿Qué debo dejar de hacer? (DROP)   | ¿Por qué quiero dejar de hacerlo?  | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?     |
-| ...                                |                                    |                                                                  |
+| Trabajar de manera más temprana en las actividades asignadas. |Porque el empezar junto en el tiempo no permite tener la posibilidad de contar con tiempo adicional para ayudar en otras actividades y/o adelantar tareas | Respetar los tiempos asignados para el estudio, desconexión laboral |
 | ¿Qué debo empezar hacer? (ADD)     | ¿Por qué debo empezar hacer esto?  | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto? |
 | Ajustar y afinar la configuración de infraestructura en la nube de manera anticipada |Permite reaccionar de manera más oportuna a los posibles problemas que se puedan presentar | Distribuir los ajustes en el equipo, asignar tareas en el cronograma y backlog                           |
 | ¿Qué debo seguir haciendo? (KEEP)  | ¿Por qué quiero seguir haciéndolo? | ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?    |
