@@ -13,5 +13,6 @@
 | <b> ¿Qué debo seguir haciendo? (KEEP) </b> | <b> ¿Por qué quiero seguir haciéndolo? </b> | <b> ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo? </b>  |
 | Trabajar en equipo, aportando y apoyando a los compañeros en los bloqueantes | El trabajo colaborativo permite lograr buenos resultados | Aportando en lo que se requiera |
 | <b> ¿Qué debo hacer mejor? (IMPROVE) </b> | <b> ¿Por qué debo hacer más de esto? </b> | <b> ¿Qué acciones o compromisos me ayudarían a hacer más de esto? </b>  |
-| No dejar de lado las pruebas integrales | Permite conocer el comportamiento general del sistema que se está elaborando, lo que permite identificar oportunamente posibles mejoras o incidencias | Asignar en el cronograma tiempo para pruebas integrales. |
 | Validar semanalmente temas de arquitectura | Para coordinar esfuerzos y resolver bloqueantes | Reunión semanal de arquitectura |
+| No dejar de lado las pruebas integrales | Permite conocer el comportamiento general del sistema que se está elaborando, lo que permite identificar oportunamente posibles mejoras o incidencias | Asignar en el cronograma tiempo para pruebas integrales. |
+| Priorizar la entrega de valor al cliente | Es fundamental en cada iteración generar entregas incrementales con valor para el cliente  | Enfocar los esfuerzos del equipo en el cierre de historias de usuario para generar valor |
