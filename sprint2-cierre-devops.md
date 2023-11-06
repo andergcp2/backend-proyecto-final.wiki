@@ -44,6 +44,9 @@ https://github.com/andergcp2/backend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
 https://github.com/andergcp2/frontend-proyecto-final/commits/main
 ![frontend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4fa7e85d-50af-413a-a970-f921a727ac6c)
 
+<img width="1234" alt="image" src="https://github.com/andergcp2/backend-proyecto-final/assets/98893623/91cffdd7-2fd4-42b0-908e-a73c3bbf4520">
+
+
 - Frontend PRs
 
 https://github.com/andergcp2/frontend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
