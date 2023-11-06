@@ -27,25 +27,27 @@ Terraform se encarga de aprovisionar y administrar la infraestructura definida e
 
 ### Commits / Pull Requests
 
+![network-graph](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/f7692340-aff3-4f81-83ee-bbab5de96049)
+
 - Backend Commits 
 
 https://github.com/andergcp2/backend-proyecto-final/commits/main
-![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4199899d-3afd-42da-8f55-b45061bbd1e7)
+![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cb755114-e027-48bd-bdfa-132090ae411b)
 
 - Backend PRs
 
 https://github.com/andergcp2/backend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
-![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/2329f17c-b572-4ea0-9aaf-223ef283c9bc)
+![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/47c568af-7fbf-43ad-b5e6-e7ecf2e31032)
 
 - Frontend Commits 
 
 https://github.com/andergcp2/frontend-proyecto-final/commits/main
-![frontend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/48658cd5-25bb-4816-84e8-4c6ba2115505)
+![frontend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4fa7e85d-50af-413a-a970-f921a727ac6c)
 
 - Frontend PRs
 
 https://github.com/andergcp2/frontend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
-![frontend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d3d21647-37b8-4f93-8a46-a01be4b1e301)
+![frontend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d27c792b-0967-4754-8fae-9b982519bbf4)
 
 ### Ejecución plan de pruebas
 
