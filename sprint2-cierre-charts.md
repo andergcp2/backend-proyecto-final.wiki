@@ -18,7 +18,9 @@
 
 ## Code Coverage Chart
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/19926627-9eea-4e99-b5be-d9b9d812ba53)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/c227bc11-73c1-4d78-add3-92bf47e630e0)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/0825f52e-8f62-4c6d-9203-2e0dff652ed2)
+
 
 | Service        |
 |----------------|
