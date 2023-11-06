@@ -46,11 +46,17 @@ https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
 <img width="1234" alt="image" src="https://github.com/andergcp2/backend-proyecto-final/assets/98893623/91cffdd7-2fd4-42b0-908e-a73c3bbf4520">
 
+Rama Main
+
+<img width="1234" alt="image" src="https://github.com/andergcp2/backend-proyecto-final/assets/98893623/9d12c9c4-30b2-4e15-bbdd-253412058f2c">
+
 
 - Frontend PRs
 
 https://github.com/andergcp2/frontend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
-![frontend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d27c792b-0967-4754-8fae-9b982519bbf4)
+
+<img width="1234" alt="image" src="https://github.com/andergcp2/backend-proyecto-final/assets/98893623/20e5bad4-37de-497e-b9c1-df7cb227baa9">
+
 
 ### Ejecución plan de pruebas
 
