@@ -4,13 +4,22 @@
 
 ### Integración Continua - Backend
 
-- Ejecución del pipeline CI/CD para cada microservicio
+- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios pruebas-cmd y pruebas-qry, además de los ajuestes a los micros candidates-cmd y candidates-qry: 
 
-![pipeline-micros](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/404e5410-51d5-4531-b553-0ddb69f1a220)
+![pipeline-ms](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5b84db3e-5f96-4c18-8553-f501886b7fe7)
 
-- Despliegue de cada micro en su respectivo servicio del cluster ECS
+- Se actualiza el servicio ECS de cada micro en el cluster ECS (infraestructura previamente creada con terraform): 
 
-![services-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/25228151-36e1-4a83-87b8-a1fd7f1c66ea)
+![servicios-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4861f437-7828-4e2d-a83f-1af902603d8c)
+
+- Se habilita el servicio de logs CloudWatch para cada micro en el cluster ECS: 
+
+![cloudwatch-logs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6a6c4b89-329f-434c-9623-b5020d14ae30)
+
+Para facilitar el monitoreo de eventos: 
+
+![pruebas-cmd-logs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9950ed4b-32d8-4ad3-bf31-bdba37246be5)
+
 
 ### Integración y Despliegue Continuo - Frontend
 
@@ -36,18 +45,23 @@
 
 ### Sprint Backlog y asignación por integrante
 
-Historias en progreso para la semana 1 del sprint 3, asignadas a cada integrante:
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/09c1c2df-2ff8-46dc-9129-7330f282a90c)
+Historias en progreso para la semana 1 del tercer sprint, asignadas a cada integrante:
+![sprint3-historias](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/03d47326-6336-445f-bed5-e875b1e24ae9)
 
 Tanto a nivel de HU como de las respectivas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
-- HU-77 Crear proyecto
-![S2-W1-HU-77](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a9a5d6e9-89b7-4878-b205-b93bccb2198f)
 
-- HU-28 Registro de candidatos
-![S2-W1-HU-28](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/879167b9-82ef-4b7a-988f-15b6fc95fdb9)
+- HU-29 Búsqueda de candidatos dados unos criterios
+![S3-W1-HU-29](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/1803ddd1-73e4-45aa-a2ab-a7c077a8f8fc)
 
-- HU-10 Registro de usuarios ABC
-![S2-W1-HU-10](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/f06e9f1b-e7b4-4f25-8aa6-54cd6553445d)
+- HU-93 Cargue de Banco de preguntas
+![S3-W1-HU-93](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/77378af1-33eb-44d1-a02d-aeb3c571ca3d)
+
+- HU-94 Asignación de pruebas a candidato
+![S3-W1-HU-94](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/1b9d1833-59f9-4f92-9abf-ec13a9401276)
+
+- HU-13 Registro de resultado de prueba técnica
+![S3-W1-HU-13](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d4a82809-34ad-4422-b0b2-46e1cd0d6ea4)
+
 
 ### Commits / PullRequests
 
