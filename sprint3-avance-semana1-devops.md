@@ -80,7 +80,7 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 ### Ejecución plan de pruebas
 
-Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias sobre los micros projects y collaborators, con un coverage superior al 80%: 
+Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias, con un coverage superior al 90%, sobre los micros pruebas-cmd y pruebas-qry, encargados del cargue de un archivo con el banco de preguntas de una prueba: 
 
 - Pruebas-cmd
 ![pruebas-cmd-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8081f762-77b8-463f-824b-c96ce6d86a11)
@@ -100,4 +100,4 @@ Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitari
 - Companies
 ![companies-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/63556ca9-eb7e-4c85-8651-0cb938410be8)
 
-Se planea la ejecución de pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la semana del cierre del segundo sprint, asi como también pruebas manuales funcionales.
+Se planea la ejecución de pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la semana del cierre del segundo sprint.
