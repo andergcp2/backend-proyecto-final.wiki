@@ -82,6 +82,12 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias sobre los micros projects y collaborators, con un coverage superior al 80%: 
 
+- Pruebas-cmd
+![pruebas-cmd-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a2e074b1-d0a1-47b1-ac48-8d50bfd287d9)
+
+- Pruebas-qry
+![pruebas-qry-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/7e2dece8-78cf-47d2-83e2-9d18b5be9bf8)
+
 - Projects
 ![projects-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/3bfe3335-1b5e-476b-96fb-928d21c3b268)
 
