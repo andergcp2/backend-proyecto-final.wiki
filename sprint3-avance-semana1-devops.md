@@ -74,6 +74,7 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 <img width="949" alt="pr " src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/d96bd754-f908-467f-9e41-ede0b6358a81">
 
 - Frontend Commits
+<img width="929" alt="cmfront" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/021b42d1-928e-4db5-9055-23dd68a7a7ad">
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c6696ac6-be12-449d-9648-7b3516488212)
 
 - Frontend PRs
