@@ -66,11 +66,9 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ### Commits / PullRequests
 
 - Backend Commits
-<!--![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c3d74473-58f6-40d7-b246-442ba9acea3c)-->
 <img width="955" alt="commits" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/c9f3468a-2a95-4bd1-b078-c85ffa2d6d0e">
 
 - Backend PRs
-<!--![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/191f75b4-ceca-4ef4-bc4e-f7d95cec2162)-->
 <img width="949" alt="pr " src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/d96bd754-f908-467f-9e41-ede0b6358a81">
 
 - Frontend Commits
@@ -85,7 +83,7 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias, con un coverage superior al 90%, sobre los micros pruebas-cmd y pruebas-qry, encargados del cargue de un archivo con el banco de preguntas de una prueba: 
 
-- Candidatatos-tests
+- Candidatos-tests
 ![candidatos-test-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/aa7b8c06-992d-432a-9d1c-050e10c1066c)
 
 - Pruebas-cmd
