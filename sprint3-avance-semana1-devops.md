@@ -22,7 +22,11 @@ Se configuran los nuevos microservicios candidatos-tests, pruebas-cmd y pruebas-
 
 ![cloudwatch-logs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6a6c4b89-329f-434c-9623-b5020d14ae30)
 
-Para facilitar el monitoreo de eventos: 
+Para facilitar el monitoreo de errores: 
+
+![error-log](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bb6257dd-6622-4356-a8e4-563d628e9649)
+
+y el monitoreo de eventos:
 
 ![pruebas-cmd-logs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9950ed4b-32d8-4ad3-bf31-bdba37246be5)
 
