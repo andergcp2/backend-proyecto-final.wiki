@@ -2,9 +2,15 @@
 
 ## Principos DevOps en el proyecto
 
+### Infraestuctura como código
+
+Se configuran los nuevos microservicios candidatos-tests, pruebas-cmd y pruebas-qry en terraform para crear los respectivos recursos de infraestructura de manera automatizada (repositories, tasks, memory-policy, cpu-policy, autoscaling, services, target-groups, rules, etc): 
+
+![terraform](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/28a9b7af-f49a-4ea4-9b7f-73c8ed1a3852)
+
 ### Integración Continua - Backend
 
-- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios candidatos_pruebas, pruebas-cmd y pruebas-qry, además de los ajustes a los micros candidates-cmd y candidates-qry: 
+- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios candidatos-tests, pruebas-cmd y pruebas-qry, además de los ajustes a los micros candidates-cmd y candidates-qry: 
 
 <img width="809" alt="devops1" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/6d9970b2-f234-45c0-882c-8c294990562d">
 
