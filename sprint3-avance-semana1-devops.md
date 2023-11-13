@@ -4,9 +4,11 @@
 
 ### Integración Continua - Backend
 
-- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios pruebas-cmd y pruebas-qry, además de los ajuestes a los micros candidates-cmd y candidates-qry: 
+- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios candidatos_pruebas, pruebas-cmd y pruebas-qry, además de los ajuestes a los micros candidates-cmd y candidates-qry: 
 
-![pipeline-ms](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5b84db3e-5f96-4c18-8553-f501886b7fe7)
+<!--![pipeline-ms](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5b84db3e-5f96-4c18-8553-f501886b7fe7)-->
+<img width="809" alt="devops1" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/6d9970b2-f234-45c0-882c-8c294990562d">
+
 
 - Se actualiza el servicio ECS de cada micro en el cluster ECS (infraestructura previamente creada con terraform): 
 
