@@ -8,10 +8,9 @@
 
 <img width="809" alt="devops1" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/6d9970b2-f234-45c0-882c-8c294990562d">
 
-
 - Se actualiza el servicio ECS de cada micro en el cluster ECS (infraestructura previamente creada con terraform): 
 
-![servicios-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4861f437-7828-4e2d-a83f-1af902603d8c)
+![servicios-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cec1bbf4-075c-48ec-9729-156cdf32a091)
 
 - Se habilita el servicio de logs CloudWatch para cada micro en el cluster ECS: 
 
