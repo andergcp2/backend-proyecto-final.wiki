@@ -94,13 +94,19 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias, con un coverage superior al 90%, sobre los micros pruebas-cmd y pruebas-qry, encargados del cargue de un archivo con el banco de preguntas de una prueba: 
 
 - Candidatos-tests
-![candidatos-test-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/aa7b8c06-992d-432a-9d1c-050e10c1066c)
+![candidatos-tests-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/aa7b8c06-992d-432a-9d1c-050e10c1066c)
 
 - Pruebas-cmd
 ![pruebas-cmd-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8081f762-77b8-463f-824b-c96ce6d86a11)
 
 - Pruebas-qry
 ![pruebas-qry-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4c9593c7-01ae-46b2-8b2f-2c1336ed9a04)
+
+- Candidatos-cmd
+![candidatos-cmd-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d87fcd20-0acc-4f45-9bbd-0fdad56b8124)
+
+- Candidatos-qry
+![candidatos-qry-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c1926acb-9d8d-4891-97b9-4f4f7ff3e3d0)
 
 Adicionalmente se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la primera semana del tercer sprint.
 
