@@ -102,18 +102,6 @@ Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitari
 - Pruebas-qry
 ![pruebas-qry-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4c9593c7-01ae-46b2-8b2f-2c1336ed9a04)
 
-- Projects
-![projects-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/3bfe3335-1b5e-476b-96fb-928d21c3b268)
-
-- Collaborators
-![collaborators-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8b9a31ed-3f63-4a85-a05d-6554677994d4)
-
-- Candidatos-cmd
-![candidatos-cmd-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6e4f41dd-ab31-46a6-8204-7651496dc12d)
-
-- Companies
-![companies-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/63556ca9-eb7e-4c85-8651-0cb938410be8)
-
 Adicionalmente se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la primera semana del tercer sprint.
 
 - Búsqueda de candidatos dados unos criterios
