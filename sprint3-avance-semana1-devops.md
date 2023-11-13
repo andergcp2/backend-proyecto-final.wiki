@@ -88,7 +88,6 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 <img width="935" alt="prFront" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/c4a2c83b-2669-4514-b26d-db1681e46a9d">
 
 
-
 ### Ejecución plan de pruebas
 
 Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias, con un coverage superior al 90%, sobre los micros pruebas-cmd y pruebas-qry, encargados del cargue de un archivo con el banco de preguntas de una prueba: 
@@ -113,3 +112,5 @@ Adicionalmente se ejecutan pruebas de sistema E2E para verificar el correcto fun
 - Búsqueda de candidatos dados unos criterios
 ![e2e-search-candidates](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5bb6ca12-b041-4019-9116-fa40f7bcf1e4)
 
+- Cargue de Banco de preguntas
+![e2e-questions-bank](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d6018696-c419-43ef-a951-365faae44e7e)
