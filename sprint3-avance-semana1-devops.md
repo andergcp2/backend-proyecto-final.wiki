@@ -85,6 +85,9 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias, con un coverage superior al 90%, sobre los micros pruebas-cmd y pruebas-qry, encargados del cargue de un archivo con el banco de preguntas de una prueba: 
 
+- Candidatatos-tests
+![candidatos-test-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/aa7b8c06-992d-432a-9d1c-050e10c1066c)
+
 - Pruebas-cmd
 ![pruebas-cmd-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8081f762-77b8-463f-824b-c96ce6d86a11)
 
