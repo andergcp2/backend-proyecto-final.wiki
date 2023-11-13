@@ -103,4 +103,8 @@ Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitari
 - Companies
 ![companies-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/63556ca9-eb7e-4c85-8651-0cb938410be8)
 
-Se planea la ejecución de pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la semana del cierre del segundo sprint.
+Adicionalmente se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la primera semana del tercer sprint.
+
+- Búsqueda de candidatos dados unos criterios
+![e2e-search-candidates](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5bb6ca12-b041-4019-9116-fa40f7bcf1e4)
+
