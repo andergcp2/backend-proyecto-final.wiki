@@ -4,9 +4,8 @@
 
 ### Integración Continua - Backend
 
-- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios candidatos_pruebas, pruebas-cmd y pruebas-qry, además de los ajuestes a los micros candidates-cmd y candidates-qry: 
+- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios candidatos_pruebas, pruebas-cmd y pruebas-qry, además de los ajustes a los micros candidates-cmd y candidates-qry: 
 
-<!--![pipeline-ms](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5b84db3e-5f96-4c18-8553-f501886b7fe7)-->
 <img width="809" alt="devops1" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/6d9970b2-f234-45c0-882c-8c294990562d">
 
 
@@ -68,10 +67,12 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ### Commits / PullRequests
 
 - Backend Commits
-![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c3d74473-58f6-40d7-b246-442ba9acea3c)
+<!--![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c3d74473-58f6-40d7-b246-442ba9acea3c)-->
 
 - Backend PRs
 ![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/191f75b4-ceca-4ef4-bc4e-f7d95cec2162)
+<img width="955" alt="commits" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/c9f3468a-2a95-4bd1-b078-c85ffa2d6d0e">
+
 
 - Frontend Commits
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c6696ac6-be12-449d-9648-7b3516488212)
