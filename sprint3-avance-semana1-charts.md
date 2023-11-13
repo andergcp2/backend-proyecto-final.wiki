@@ -2,12 +2,12 @@
 
 ## Sprint Burndown Chart
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/65a55f37-6236-49ce-a549-32903be24c01)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/93bf47f8-5fb2-44f5-8b01-abd76be1850e)
 
 ## Velocity Time Chart 
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/a444efd9-33e5-42ec-940e-3c7bc9a99b05)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/a0b4e417-7b1b-4a91-bb24-bc7ea294ce27)
 
 ## Business Value Chart 
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/1035a184-d9de-44a0-a6a2-3214287ddacc)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/ca3a3718-75f3-47d8-8b67-12e02ac57745)
