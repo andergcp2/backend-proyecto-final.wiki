@@ -3,6 +3,8 @@
 #### Sprint3
 * [Avance-1 - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-avance-semana1-charts)
 * [Avance-1 - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-avance-semana1-devops)
+* [Avance-2 - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-avance-semana2-charts)
+* [Avance-2 - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-avance-semana2-devops)
 ---------
 #### Sprint2
 * [Avance - Charts](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint2-avance-charts)
