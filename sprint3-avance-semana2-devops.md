@@ -4,31 +4,23 @@
 
 ### Infraestuctura como código
 
-Se configuran los nuevos microservicios candidatos-tests, pruebas-cmd y pruebas-qry en terraform para crear los respectivos recursos de infraestructura de manera automatizada (repositories, tasks, memory-policy, cpu-policy, autoscaling, services, target-groups, rules, etc): 
+Se configuran el nuevo microservicio pruebas-taker en terraform para crear los respectivos recursos de infraestructura de manera automatizada (repositories, tasks, memory-policy, cpu-policy, autoscaling, services, target-groups, rules, etc), además del cluster ElastiCache Redis: 
 
-![terraform](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/28a9b7af-f49a-4ea4-9b7f-73c8ed1a3852)
+![terraform](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d0681cb7-fcf2-4de0-8a32-cb9d83ba8e72)
 
 ### Integración Continua - Backend
 
-- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen los nuevos servicios candidatos-tests, pruebas-cmd y pruebas-qry, además de los ajustes a los micros candidates-cmd y candidates-qry: 
+- Ejecución del pipeline CI/CD para cada microservicio. Se incluye el nuevo servicio pruebas-taker: 
 
-<img width="809" alt="devops1" src="https://github.com/andergcp2/backend-proyecto-final/assets/98658496/6d9970b2-f234-45c0-882c-8c294990562d">
+![cicd](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c4aca897-4018-41cc-ae76-cfa3889f1741)
 
 - Se actualiza el servicio ECS de cada micro en el cluster ECS (infraestructura previamente creada con terraform): 
 
-![servicios-ECS](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cec1bbf4-075c-48ec-9729-156cdf32a091)
+![ecs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9f92427b-52d3-4ffb-9f16-98fd043c6393)
 
 - Se habilita el servicio de logs CloudWatch para cada micro en el cluster ECS: 
 
-![cloudwatch-logs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6a6c4b89-329f-434c-9623-b5020d14ae30)
-
-Para facilitar el monitoreo de errores: 
-
-![error-log](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bb6257dd-6622-4356-a8e4-563d628e9649)
-
-y el monitoreo de eventos:
-
-![pruebas-cmd-logs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9950ed4b-32d8-4ad3-bf31-bdba37246be5)
+![cloudwatch-logs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d91a8519-99ed-4976-be01-90c2b3c847b1)
 
 
 ### Integración y Despliegue Continuo - Frontend
