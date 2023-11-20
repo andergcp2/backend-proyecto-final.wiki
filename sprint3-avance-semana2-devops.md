@@ -86,7 +86,10 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 ### Ejecución plan de pruebas
 
-Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias, con un coverage superior al 90%, sobre los micros pruebas-cmd y pruebas-qry, encargados del cargue de un archivo con el banco de preguntas de una prueba: 
+Para la segunda semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias, con un coverage superior al 90%, sobre los micros pruebas-taker, pruebas-cmd y pruebas-qry, encargados del cargue de un archivo con el banco de preguntas de una prueba para su posterior presentación por parte de un canidato: 
+
+- Pruebas-taker
+![pruebas-taker-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8bf3db9d-eb77-421e-b94f-97fee07867f9)
 
 - Candidatos-tests
 ![candidatos-tests-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/aa7b8c06-992d-432a-9d1c-050e10c1066c)
