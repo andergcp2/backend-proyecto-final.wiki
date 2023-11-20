@@ -41,6 +41,8 @@ y el monitoreo de eventos:
 
 * Proceso de CI/CD corriendo luego de un commit a la rama develop del repo de Github 
 
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c067cf6b-2e4b-4e22-a73e-5edfdc697b29)
+
 ![CI-CD-Amplify](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/35988a3e-6a09-49ec-a8c7-fbdae51e2ce7)
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/9ff4a5a2-f5c0-4447-9e71-2ec8d70a4a98)
