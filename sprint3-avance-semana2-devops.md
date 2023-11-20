@@ -53,12 +53,6 @@ Historias en progreso para la semana 2 del tercer sprint, asignadas a cada integ
 
 Tanto a nivel de HU como de las respectivas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
 
-- HU-29 Búsqueda de candidatos dados unos criterios
-![S3-W1-HU-29](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/28eeb078-f2ae-4855-8f8d-452e185ae8ff)
-
-- HU-93 Cargue de Banco de preguntas
-![S3-W1-HU-93](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/e0146bc3-06fe-429e-b920-8d0a57f05851)
-
 - HU-94 Asignación de pruebas a candidato
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c3811b7f-d06e-4920-80ac-9c4b23a12027)
 
@@ -67,6 +61,10 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 
 - HU-13 Registro de resultado de prueba técnica
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/f0c8d4be-568d-45ef-8772-7d380eb9fa66)
+
+- HU-87 Presentar prueba técnica
+<img width="1383" alt="image" src="https://github.com/andergcp2/backend-proyecto-final/assets/98893623/8079bfb2-d3a2-4996-8470-d615574f4a5f">
+
 
 - HU-27 Consulta de resultado de entrevistas
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/bc6e5de0-627e-423f-ac3a-8b92ab7f53cf)
@@ -104,11 +102,3 @@ Para esta primera semana se ejecutan, dentro del pipeline CI/CD, pruebas unitari
 
 - Candidatos-qry
 ![candidatos-qry-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c1926acb-9d8d-4891-97b9-4f4f7ff3e3d0)
-
-Adicionalmente se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de las funcionalidades implementadas durante la primera semana del tercer sprint.
-
-- Búsqueda de candidatos dados unos criterios
-![e2e-search-candidates](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5bb6ca12-b041-4019-9116-fa40f7bcf1e4)
-
-- Cargue de Banco de preguntas
-![e2e-questions-bank](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d6018696-c419-43ef-a951-365faae44e7e)
