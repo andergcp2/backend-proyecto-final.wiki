@@ -83,10 +83,10 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ### Commits / PullRequests
 
 - Backend Commits
-![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/3460b154-e7a9-48e2-93c7-bdec5ac271c1)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/24d0c23b-15b3-4734-8e8c-87f955c39cc1)
 
 - Backend PRs
-![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/67603c6d-6e2a-42aa-a147-299fd8dfe15f)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/116f9d6d-9fce-4018-b092-ec72b88e9c2f)
 
 - Frontend Commits
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/d6b39722-8079-4ab8-b150-5987b8d54b6e)
