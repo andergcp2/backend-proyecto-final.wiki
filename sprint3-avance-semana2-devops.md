@@ -55,8 +55,9 @@ y el monitoreo de eventos:
 
 ### Sprint Backlog y asignación por integrante
 
-Historias en progreso para la semana 1 del tercer sprint, asignadas a cada integrante:
-![sprint3-historias](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/2260d9dd-2475-4b80-8ab1-0ae63cd475c8)
+Historias en progreso para la semana 2 del tercer sprint, asignadas a cada integrante:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/e7bb53cb-a5a6-4472-a1ba-b49294def2ad)
 
 Tanto a nivel de HU como de las respectivas tareas de la misma (implementación del backend, frontend, pruebas unitarias, pruebas end-to-end, configuración de la infraestructura y del pipeline CI/CD):
 
@@ -67,10 +68,16 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ![S3-W1-HU-93](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/e0146bc3-06fe-429e-b920-8d0a57f05851)
 
 - HU-94 Asignación de pruebas a candidato
-![S3-W1-HU-94](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/11bfd4f9-00e2-4ef1-b44a-cd4fae8a8c8a)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c3811b7f-d06e-4920-80ac-9c4b23a12027)
+
+- HU-88 Listar pruebas técnicas para presentar
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/73120e9f-bc97-482a-a48c-9539aeb2868d)
 
 - HU-13 Registro de resultado de prueba técnica
-![S3-W1-HU-13](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cbf16393-6c23-48e9-8218-ea00f07a8684)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/f0c8d4be-568d-45ef-8772-7d380eb9fa66)
+
+- HU-27 Consulta de resultado de entrevistas
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/bc6e5de0-627e-423f-ac3a-8b92ab7f53cf)
 
 
 ### Commits / PullRequests
@@ -82,10 +89,10 @@ Tanto a nivel de HU como de las respectivas tareas de la misma (implementación 
 ![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/67603c6d-6e2a-42aa-a147-299fd8dfe15f)
 
 - Frontend Commits
-![frontend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/538deca3-3fad-4a27-a3af-d57d0625d003)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/d6b39722-8079-4ab8-b150-5987b8d54b6e)
 
 - Frontend PRs
-![frontend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5d43da82-e78b-4147-a3b1-0b6e1b79c11f)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/e247b7d6-ad6e-43de-a0c1-027533875603)
 
 ### Ejecución plan de pruebas
 
