@@ -105,3 +105,5 @@ Para la segunda semana se ejecutan, dentro del pipeline CI/CD, pruebas unitarias
 
 - Candidatos-qry
 ![candidatos-qry-unit-tests](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/c1926acb-9d8d-4891-97b9-4f4f7ff3e3d0)
+
+Para la siguiente semana se planifica la ejecución de pruebas de carga que nos permitan validar los ASR's de escalabilidad y latencia planteados para el proyecto ABCJobs.
