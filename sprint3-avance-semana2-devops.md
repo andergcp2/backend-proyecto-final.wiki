@@ -37,19 +37,17 @@ y el monitoreo de eventos:
 
 * Configuración del CI/Cd en Amplify
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/5f0351a2-ad4b-4c00-b4cb-f01157f65c7c)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/bebcb319-1ad3-4952-b4d7-2796b60b310c)
+
 
 * Proceso de CI/CD corriendo luego de un commit a la rama develop del repo de Github 
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c067cf6b-2e4b-4e22-a73e-5edfdc697b29)
 
-![CI-CD-Amplify](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/35988a3e-6a09-49ec-a8c7-fbdae51e2ce7)
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/9ff4a5a2-f5c0-4447-9e71-2ec8d70a4a98)
-
 * Configuración para integración continua:
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/75f40c4f-8ae8-4c02-a414-1b4dcc3392e7)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/499cf8b2-4bda-4645-804c-d4b4c7be3237)
+
 
 * Monitoreo como práctica de DevOps
 
