@@ -29,7 +29,7 @@ Para favorecer el atributo de disponibilidad se toma la decisión de implementar
 - Manejo de recursos compartidos - múltiples copias de computación
 - Manejo de recursos compartidos - múltiples copias de datos
 
-Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de ls diferentes servicios.
+Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de los diferentes servicios.
 
 Para múltiples copias de computación, se definen para su respectivo aprovisionamiento en AWS, dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, dos zonas de disponibilidad dentro de la región `us-east-1`
 
@@ -81,7 +81,149 @@ además de los parámetros de auto-scaling (capacidad mínima y máxima, además
 ```
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/1c0fd04d-b6bf-4ea0-8318-ad427d575b26)
 
+Para múltiples copias de datos, se define para su respectivo aprovisionamiento en AWS, dentro del archivo principal de terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/main.tf, un Cluster ElastiCache for Redis: 
 
+```
+resource "aws_elasticache_cluster" "redis" {
+  cluster_id              = "abcjobs-redis-cluster"
+  engine                  = "redis"
+  node_type               = "cache.t3.micro"
+  num_cache_nodes         = 1
+  port                    = 6379
+  subnet_group_name       = aws_elasticache_subnet_group.default.name
+  security_group_ids      = [aws_security_group.redis.id]
+  #security_group_ids     = ["${aws_security_group.redis.id}"]
+  #parameter_group_name   = "default.redis3.2"
+  tags = {
+    Name = "redis-cluster"
+  }
+}
+```
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/8fcb926d-3bbf-4db8-9100-ea95f6e33565)
+
+El almacén de datos en memoria ElastiCache for Redis brinda latencias inferior a un milisegundo para aplicaciones en tiempo real, útil para favorecer los ASRs de disponibilidad y latencia relacionados con la presentación de las pruebas técnicas, implementadas en el micro pruebas-taker, el cual recibe los parámetros de la cache como variable de ambiente, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_taker/app.py, 
+
+```
+    app.config['CACHE_HOST']  = str(os.environ.get("CACHE_PATH"))
+    app.config['CACHE_PORT']  = str(os.environ.get("CACHE_PORT"))
+    app.config['CANDIDATOS_QUERY'] = str(os.environ.get("CANDIDATOS_PATH"))
+    app.config['PRUEBAS_QUERY'] = str(os.environ.get("PRUEBAS_PATH"))
+    app.config['CANDIDATOS_PRUEBAS'] = str(os.environ.get("CANDIDATOS_PRUEBAS_PATH"))
+```
+
+Nota: el paso de las variables de ambiente se realiza en el archivo principal del módulo ECS de los scripts terraform del proyecto, las cuales se configuran previamente en AWS Secrets Manager:
+
+```
+aws secretsmanager create-secret --name redis_host --secret-string abcjobs-redis-cluster.kneypx.0001.use1.cache.amazonaws.com
+aws secretsmanager create-secret --name redis_port --secret-string 6379
+```
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/64a18fe7-c45c-42eb-998f-02c47b09ba0d)
+
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/modules/ecs/main.tf
+
+```
+  container_definitions = jsonencode([
+    {
+      name         = each.value.name
+      #image        = "${var.account}.dkr.ecr.${var.region}.amazonaws.com/${lower(var.app_name)}-${lower(each.value.name)}:latest"
+      image        = "${var.account}.dkr.ecr.${var.region}.amazonaws.com/${lower(each.value.name)}:latest"
+      cpu          = each.value.cpu
+      memory       = each.value.memory
+      essential    = true
+      secrets = [
+        {
+          name      = "CACHE_PATH"
+          valueFrom = "arn:aws:secretsmanager:us-east-1:101526122836:secret:redis_host-bDx9aw"
+        },
+        {
+          name      = "CACHE_PORT"
+          valueFrom = "arn:aws:secretsmanager:us-east-1:101526122836:secret:redis_port-xRwupn"
+        },
+        {
+          name      = "CANDIDATOS_PATH"
+          valueFrom = "arn:aws:secretsmanager:us-east-1:101526122836:secret:candidatos_qry_path-UqZKuK"
+        },
+        {
+          name      = "PRUEBAS_PATH"
+          valueFrom = "arn:aws:secretsmanager:us-east-1:101526122836:secret:pruebas_qry_path-Mcg4ke"
+        },
+        ...
+``` 
+Durante la presentación de la prueba, se consulta inicialmente el banco de preguntas y respiuesta de la prueba para su almacenamiento y uso a partir del caché, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_taker/view.py, utilizando como llave el id de la prueba y el id del candidato: 
+
+``` 
+def deleteCache(self, key):
+    self.redis.delete(key)
+    print("delete-cache")
+
+def setCache(self, key, data):
+    self.redis.set(key, json.dumps(data))
+
+def getCache(self, key):
+    return json.loads(self.redis.get(key))
+def setupCache(self, fase):
+    print("setup-cache")
+    print(fase, current_app.config['CACHE_HOST'], current_app.config['CACHE_PORT'] )
+    #self.redis = redis.Redis(host=current_app.config['CACHE_HOST'], port=current_app.config['CACHE_PORT'], decode_responses=True, ssl=True) #encoding="utf-8"
+    pool = redis.ConnectionPool(host=current_app.config['CACHE_HOST'], port=current_app.config['CACHE_PORT'], db=0)
+    self.redis = redis.Redis(connection_pool=pool)
+    try:
+        cache_is_working = self.redis.ping()    
+        print(fase, "connected to redis")
+    except Exception as ex:
+        print(fase, 'exception: host could not be accessed: {}'.format(ex))
+...
+        data = {
+            'pruebaId': prueba['id'],
+            'candidatoId': candidato['id'],
+            "totalQuestions": prueba['numQuestions'],
+            "numQuestion": 1, 
+            "answersOK": 0, 
+            "prueba": prueba,
+            "candidato": candidato,
+        }
+
+        idcache = pruebaId+"-"+candidatoId
+        deleteCache(self, idcache)
+        setCache(self, idcache, data)
+        test = getCache(self, idcache)
+...
+        idcache = pruebaId+"-"+candidatoId
+        test = getCache(self, idcache)
+        # 404 si no existen los parametros como llave en la cache
+        if(test is None):
+            return "this test was not started by candidate", 404
+
+        # 412 no debe ser la ultima pregunta
+        if (numQuestion == totalQuestions):
+            return "this question should not be the last question {}/{}".format(numQuestion, totalQuestions), 412
+
+        idx = numQuestion
+        numQuestion +=1
+
+        respuestas = test['prueba']['questions'][idx-1]['answers']
+        for x in range(len(respuestas)):
+            if(respuestas[x]['id'] == answerId and respuestas[x]['correct']):
+                test['answersOK'] = test['answersOK'] +1
+                setCache(self, idcache, test)
+                #print("next-question ok ", idx, test['answersOK'])
+
+        answers = []
+        respuestas = test['prueba']['questions'][idx]['answers']
+        for x in range(len(respuestas)):
+            answers.append({"id": respuestas[x]['id'], "answer": respuestas[x]['answer']})
+
+        resp_next = {
+            'pruebaId': test['prueba']['id'],
+            'candidatoId': test['candidato']['id'],
+            'question': {'id': test['prueba']['questions'][idx]['id'], 'question': test['prueba']['questions'][idx]['question']},
+            'answers': answers,
+            'totalQuestions': test['prueba']['numQuestions'], 
+            'numQuestion': numQuestion, 
+        }
+``` 
 
 Patrón CQRS
 
