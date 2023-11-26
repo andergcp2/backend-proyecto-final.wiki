@@ -26,8 +26,8 @@
 
 | Service        |
 |----------------|
-| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/95651e7e-3463-45d7-a3b0-7fb4f83bd92c) |
-| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/513746b9-631c-4fc9-b140-b1bd97e607b0) |
-| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/2181724c-1d57-427b-b220-7f92ad07b077) |
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/24e28f4b-b199-4c5f-be8e-ea4ed49017db) |
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/e0a61685-5826-4f3b-8d1a-620a8f180083) |
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/456caae7-40ab-4925-8dae-5c4bbb26e365) |
 | ![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/d400fc4b-c597-44bd-ac8b-56967ce79c74) |
 | ![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/ff860dcb-92c2-47ba-a7a2-fa19d5b9b2e5) |
