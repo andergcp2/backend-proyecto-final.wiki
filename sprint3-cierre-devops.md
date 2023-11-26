@@ -7,12 +7,14 @@
 - Backend Commits 
 
 https://github.com/andergcp2/backend-proyecto-final/commits/main
-![backend-commits](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cb755114-e027-48bd-bdfa-132090ae411b)
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/0dea9d34-e392-49a2-b747-d3fb17ec7fe6)
 
 - Backend PRs
 
 https://github.com/andergcp2/backend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
-![backend-prs](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/47c568af-7fbf-43ad-b5e6-e7ecf2e31032)
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/25d7f1a1-5380-4c22-b098-628cf8356ab1)
 
 - Frontend Commits 
 
