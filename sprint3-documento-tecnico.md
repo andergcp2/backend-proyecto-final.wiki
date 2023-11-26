@@ -8,9 +8,110 @@ A partir del diagrama de despliegue de los servicios de negocio y de infraestruc
 
 - Mantener una alta cohesión
 - Mantener un bajo acoplamiento
-- Reducir el tamaño de los módulos - Dividir módulos.
+- Reducir el tamaño de los módulos - dividir módulos.
 
-Para favorecer el atributo de facilidad de modificación, se diseñaron e implementaros componentes tipo microservicios, aplicando tácticas de componentes de de bajo tamaño, con única responsabilidad, bajo acoplamiento y alta cohesión, permitiendo que a futuro los cambios solicitados a futuro impacten solo los servicios requeridos, sin genear impacto en el resto de servicios del sistema. 
+Para favorecer el atributo de facilidad de modificación, se diseñaron e implementaron componentes tipo microservicios, aplicando tácticas de componentes de de bajo tamaño, con única responsabilidad, bajo acoplamiento y alta cohesión, permitiendo que a futuro los cambios solicitados a futuro impacten solo los servicios requeridos, sin genear impacto en el resto de servicios del sistema. 
+
+Para la implementción de cada micro, inicialmente se define el modelo del dominio de negocio, por ejemplo para la prueba, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/model.py: 
+ 
+``` 
+class Test(db.Model):
+    __tablename__ = "tests"
+    id = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(50))
+    numQuestions = db.Column(db.Integer)
+    minLevel = db.Column(db.Integer)
+    profiles = db.relationship('Profile', cascade='all, delete, delete-orphan') #, back_populates="test"
+    techSkills = db.relationship("TechnicalSkill", cascade='all, delete, delete-orphan')
+    questions = db.relationship("Question", cascade='all, delete, delete-orphan')
+    createdAt = db.Column(db.DateTime, nullable=False, default=datetime.utcnow)
+...
+class Question(db.Model):
+    __tablename__ = "tests_questions"
+    id = db.Column(db.Integer, primary_key=True)
+    testId = db.Column(db.Integer, db.ForeignKey('tests.id'))
+    question = db.Column(db.String(512))
+    level = db.Column(db.Integer)
+    url = db.Column(db.String(256))
+    answers = db.relationship("Answer", cascade='all, delete, delete-orphan') # , back_populates="question"
+    # test = db.relationship("Test", back_populates="questions")
+    # def __repr__(self):
+    #     return f'<Question "{self.testId, self.level, self.question, self.answers}">'
+
+class Answer(db.Model):
+    __tablename__ = "tests_answers"
+    id = db.Column(db.Integer, primary_key=True)
+    questionId = db.Column(db.Integer, db.ForeignKey('tests_questions.id'))
+    answer = db.Column(db.String(240))
+    correct = db.Column(db.Boolean, default=False)
+    # question = db.relationship("Question", back_populates="answers")
+    # def __repr__(self):
+    #     return f'<Answer "{self.questionId, self.answer, self.correct}">'
+``` 
+
+Luego se implementan los métodos de cada servicio a exponer, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/view.py
+
+```
+class CreateTest(Resource):
+
+    def post(self):
+        
+        filename = None
+        if 'file' not in request.files:
+            return "Test was not created - file missing", 400
+
+        file = request.files['file']
+        if file.filename == '':
+            return "Test was not created - no selected file", 400
+        ...
+
+        #data = request.get_json()
+        data = json.load(file)
+        name = type = numQuestions = minLEvel = profiles = techSkills = questions = None
+
+        ...
+
+        for item in data["questions"]:
+            if "question" not in item or item["question"] is None:
+                return "Test was not created - question is required", 400
+            elif "level" not in item or item["level"] is None:
+                return "Test was not created - level's question is required", 400
+            elif "url" not in item or item["url"] is None:
+                return "Test was not created - url's question is required", 400
+            elif "answers" not in item or item["answers"] is None:
+                return "Test was not created - answers' question are required", 400
+            for item_answer in item["answers"]:
+                if "answer" not in item_answer or item_answer["answer"] is None:
+                    return "Test was not created - answer is required", 400
+                elif "correct" not in item_answer or item_answer["correct"] is None:
+                    return "Test was not created - correctness' answer is required", 400                
+        ...                
+
+        for item in questions:
+            new_question = Question(question=item["question"], level=item["level"], url=item["url"], testId=new_test.id)
+            for item_answer in item["answers"]:
+                new_answer = Answer(answer=item_answer["answer"], correct=item_answer["correct"], questionId=new_question.id) #questionIdId=item_tech["id"]
+                new_question.answers.append(new_answer)
+                #print("    answer: ", new_answer)
+            new_test.questions.append(new_question)
+            #print("  question: ", new_question)    
+        #print("")
+        #print("done: ", new_test)
+        db.session.add(new_test)
+        db.session.commit()
+
+        test_created = Test.query.filter(Test.name == name).filter(Test.minLevel==minLevel).order_by(Test.createdAt.desc()).first()
+        return test_schema.dump(test_created), 201
+```
+
+Posteriormente se definen las rutas de los endpoints y su respectivo controller, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/app.py
+
+``` 
+api = Api(app)
+api.add_resource(CreateTest, '/tests' )
+api.add_resource(HealthCheck,'/tests/ping' )
+``` 
+
 
 
 ## Tácticas de arquitectura para favorecer la Disponibilidad
@@ -19,16 +120,74 @@ Para favorecer el atributo de facilidad de modificación, se diseñaron e implem
 - Enmascarar fallas: identificar y retirar componente defectuoso
 - Recuperación de fallos: reinicio de componente
 
-Para favorecer el atributo de disponibilidad se toma la decisión de implementar el estilo de arquitectura Microservicios y aprovechar las funcionalidades de Elastic Container Service para la detección de fallas, el retiro de componente(s) defectuoso(s) y su respectivo reinicio.
+Para favorecer el atributo de disponibilidad se implementa el estilo de arquitectura Microservicios para aprovechar las funcionalidades de Elastic Container Service para la detección de fallas, el retiro de componente(s) defectuoso(s) y su respectivo reinicio.
 
+En cada micro se implementa un endpoint para el health-check, por ejemplo:
 
-## Tácticas de arquitectura para favorecer la Escalabilidad
+https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_taker/view.py
+``` 
+class HealthCheck(Resource):
+    def get(self):
+        return "ok"
+``` 
 
-Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de los diferentes servicios.
+https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_taker/app.py
+``` 
+api = Api(app)
+api.add_resource(HealthCheck, '/tests-taker/ping')
+api.add_resource(PruebaInit, '/tests-taker/init/<candidatoId>/<pruebaId>')
+api.add_resource(PruebaNext, '/tests-taker/next/<candidatoId>/<pruebaId>')
+api.add_resource(PruebaDone, '/tests-taker/done/<candidatoId>/<pruebaId>')
+  
+``` 
 
-### Manejo de recursos compartidos - múltiples copias de computación
+Y luego, para cada micro, se configura la respectiva ruta de healt-check dentro del archivo de variables terraform, https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars:
 
-Para múltiples copias de computación, se definen para su respectivo aprovisionamiento en AWS, dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, dos zonas de disponibilidad dentro de la región `us-east-1`
+```
+  "pruebas-taker" = {
+    name             = "pruebas-taker"
+    ... 
+    alb_target_group = {
+      port              = 80
+      protocol          = "HTTP"
+      path_pattern      = ["/tests-taker*"]
+      health_check_path = "/tests-taker/ping"
+      priority          = 1
+    }
+    ...
+  }
+```
+
+La cual será configurada dentro del target group del Application Load Balancer: 
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/modules/alb/main.tf
+
+``` 
+#Dynamically create the alb target groups for app services
+resource "aws_alb_target_group" "alb_target_group" {
+  for_each = var.target_groups
+  name = "${lower(each.key)}-tg"
+  port = each.value.port
+  protocol = each.value.protocol
+  target_type = "ip"
+  vpc_id = var.vpc_id
+
+  health_check {
+    path = each.value.health_check_path
+    protocol = each.value.protocol
+  }
+}
+``` 
+
+Application Load Balancer:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/78d1d274-c437-4198-949d-3c0f65721f73)
+
+El target group se evidencia el estado saludable del servicio:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/39a2af04-03b5-4f8f-833f-70cf59329faa)
+
+Finalmente, a nivel de infraestructura, en el archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, se definen dos zonas de disponibilidad de la región `us-east-1`: 
 
 ```
 ## Application configurations
@@ -46,24 +205,19 @@ public_subnets     = ["10.10.50.0/24", "10.10.51.0/24"]
 private_subnets    = ["10.10.0.0/24", "10.10.1.0/24"]
 ```
 
-además de los parámetros de auto-scaling (capacidad mínima y máxima, además de la política de uso de memoria y cpu) : 
+
+## Tácticas de arquitectura para favorecer la Escalabilidad
+
+Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de los diferentes servicios.
+
+### Manejo de recursos compartidos - múltiples copias de computación
+
+Para múltiples copias de computación, se definen para su respectivo aprovisionamiento en AWS, dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, los parámetros de auto-scaling (capacidad mínima y máxima, además de la política de uso de memoria y cpu) : 
 
 ```
   "pruebas-taker" = {
     name             = "pruebas-taker"
-    is_public        = true
-    container_port   = 80
-    host_port        = 80
-    cpu              = 256
-    memory           = 512
-    desired_count    = 1
-    alb_target_group = {
-      port              = 80
-      protocol          = "HTTP"
-      path_pattern      = ["/tests-taker*"]
-      health_check_path = "/tests-taker/ping"
-      priority          = 1
-    }
+    ...
     auto_scaling = {
       max_capacity = 2
       min_capacity = 1
@@ -266,4 +420,18 @@ https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/modules/ecs
         ...
 ``` 
 
-Cesar, en este punto van los pantallazos y un párrafo de Aurora. 
+###  Implementación de Aurora en el cluster
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/29cdbddf-b0b5-4b37-b297-b383ebdcf844)
+
+Como estrategia para mejorar la disponibilidad y el desempeño de la base de datos se escogió Aurora. A este se le agregó una instancia de escritura mejorando las capacidades del cluster para atender las peticiones y beneficiar varios atributos que rigen nuestro proyecto. Si se incrementa la cantidad de usuarios concurrentes de la aplicación se pueden configurar más instancias que soporten la nueva carga.
+
+Los benerficios de usar varias instancias de base de datos son: 
+
+* Ajuste de escala para réplicas de lectura bajo demanda
+* Replicas dedicadas y optimizadas para operaciones de lectura 
+* El volumen del clúster se comparte entre todas las instancias en su clúster de base de datos Aurora PostgreSQL. Por lo tanto, no se necesita trabajo adicional para replicar una copia de los datos de cada réplica Aurora
+* Aurora PostgreSQL mejora la disponibilidad de lectura en el clúster de base de datos al atender continuamente las solicitudes de lectura cuando la instancia de base de datos del escritor se reinicia o cuando la réplica de Aurora no puede seguir el ritmo del tráfico de escritura.
+* Adicionalmente las instancias que se usan son Serverless v2 en la cuales la capacidad se ajusta automáticamente en función de la demanda de la aplicación.
+
+Tomado de: https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Replication.html#AuroraPostgreSQL.Replication.Replicas.SRO
