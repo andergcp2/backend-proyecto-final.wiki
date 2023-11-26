@@ -1,5 +1,11 @@
 # Documentación Técnica
 
+# Tabla de contenido
+1. [Tácticas de arquitectura para favorecer la Facilidad de modificación](#Tácticas de arquitectura para favorecer la Facilidad de modificación)
+2. [Tácticas de arquitectura para favorecer la Disponibilidad](#Tácticas de arquitectura para favorecer la Disponibilidad)
+3. [Tácticas de arquitectura para favorecer la Escalabilidad](#Tácticas de arquitectura para favorecer la Escalabilidad)
+4. [Tácticas de arquitectura para favorecer la Seguridad](#Tácticas de arquitectura para favorecer la Seguridad)
+
 A partir del diagrama de despliegue de los servicios de negocio y de infraestructura implementados en el proyecto, se procede con la revisión de los elementos de arquitetectura definidos en la visión.
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/22a01966-122d-42be-b759-b0f14985c44e)
