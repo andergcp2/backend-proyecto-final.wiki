@@ -225,7 +225,7 @@ def setupCache(self, fase):
         }
 ``` 
 
-Finalmente, para múltiples copias de datos, con el objetivo de implementar el patrón CQRS, se configura un cluster de instancias de bases de datos Amazon Aurora, incluyendo una réplica en modo Read Only. De esta manera, los micros candidatos-qry y pruebas-qry, utilizados en el proceso de presentación de la prueba, 
+Finalmente, para múltiples copias de datos, con el objetivo de implementar el patrón CQRS, se configura un cluster de instancias de bases de datos Amazon Aurora, incluyendo una réplica en modo Read Only. De esta manera, se optimizan las consultas de los micros candidatos-qry y pruebas-qry, utilizados en el proceso de presentación de la prueba, favoreciendo atributos relacionados al desempeño. 
 
 https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_qry/app.py
 ``` 
@@ -265,4 +265,4 @@ https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/modules/ecs
         ...
 ``` 
 
-Usando AWS AuroraDB para Queries y RDS para Commands. Busca optimizar la velocidad de las consultas y las operaciones de modificación, favoreciendo atributos relacionados al desempeño. Nos permite implementar y optimizar de manera independiente las responsabilidades de comandos y queries, una parte del equipo se puede hacer cargo del modelo de escritura mientras otros se dedican a la interfaz de usuario y al modelo de lectura.
+Cesar, en este punto van los pantallazos y un párrafo de Aurora. 
