@@ -2,44 +2,6 @@
 
 ## Principos DevOps en el proyecto
 
-### Integración Continua - Backend
-
-- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen el nuevo micro interviews, además de los ajustes al micro projects para la implementación de la asociación de candidatos a proyectos y la evaluación de desempeño: 
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cd7be0be-9d55-40cd-ad40-542181054b1f)
-
-- Se actualiza el servicio ECS de cada micro en el cluster ECS (infraestructura previamente creada con terraform): 
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/17ccfbb7-a339-4aab-80c6-389b0f46e2a6)
-
-- Además de las reglas del listener del Application Load Balancer:
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/3adc5c9f-07b6-43b9-bf83-8ae4cdf2e33d)
-
-- Y los respectivos logs CloudWatch para facilitar el monitoreo de eventos:
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6460dee4-3640-44e4-b2e3-cc4af54d0eb9)
-
-### Automatización - Infraestructura as code
-
-Se configura en terraform el nuevo micro interviews para crear los respectivos recursos de infraestructura de manera automatizada (repository, memory-policy, cpu-policy, autoscaling, ecs-task, ecs-service, target-group, listener rule):
-
-https://github.com/andergcp2/backend-proyecto-final/tree/main/aws-tf
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cf43db9a-73e0-43be-9d05-ce695a417ceb)
-
-Terraform se encarga de aprovisionar y administrar la infraestructura definida en los scripts para la nube que se requiera, AWS para el caso de nuestro proyecto, a partir del archivo de variables donde se definen los microservicios y sus características técnicas: 
-
-![tfvars](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bc83f53d-e468-4c98-bb1f-e3c866b556e1)
-
-- repositorios ECR 
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/ea7c810c-9ed0-4cfa-a311-d59629ff842d)
-
-- servicios ECS
-
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/14ad52cd-2716-474f-8eab-39d507d4ae66)
-
 ### Commits / Pull Requests
 
 - Backend Commits 
@@ -76,6 +38,8 @@ https://github.com/andergcp2/frontend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
 
 Se ejecutan pruebas unitarias, dentro del pipeline de integración y despliegue continuo, sobre los micros interviews y projects, con un coverage superior al 80%: 
 
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cd7be0be-9d55-40cd-ad40-542181054b1f)
+
 | Service        |
 |----------------|
 | ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/4e76365c-732d-432f-b642-9585657aa7df) |
@@ -89,3 +53,43 @@ Se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de 
 | Service        |
 |----------------|
 | ![companies-e2e-run](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96) |
+
+
+### Integración Continua - Backend
+
+- Ejecución del pipeline CI/CD para cada microservicio. Se incluyen el nuevo micro interviews, además de los ajustes al micro projects para la implementación de la asociación de candidatos a proyectos y la evaluación de desempeño: 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cd7be0be-9d55-40cd-ad40-542181054b1f)
+
+- Se actualiza el servicio ECS de cada micro en el cluster ECS (infraestructura previamente creada con terraform): 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/17ccfbb7-a339-4aab-80c6-389b0f46e2a6)
+
+- Además de las reglas del listener del Application Load Balancer:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/3adc5c9f-07b6-43b9-bf83-8ae4cdf2e33d)
+
+- Y los respectivos logs CloudWatch para facilitar el monitoreo de eventos:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6460dee4-3640-44e4-b2e3-cc4af54d0eb9)
+
+### Automatización - Infraestructura as code
+
+Se configura en terraform el nuevo micro interviews para crear los respectivos recursos de infraestructura de manera automatizada (repository, memory-policy, cpu-policy, autoscaling, ecs-task, ecs-service, target-group, listener rule):
+
+https://github.com/andergcp2/backend-proyecto-final/tree/main/aws-tf
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cf43db9a-73e0-43be-9d05-ce695a417ceb)
+
+Terraform se encarga de aprovisionar y administrar la infraestructura definida en los scripts para la nube que se requiera, AWS para el caso de nuestro proyecto, a partir del archivo de variables donde se definen los microservicios y sus características técnicas: 
+
+![tfvars](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bc83f53d-e468-4c98-bb1f-e3c866b556e1)
+
+- Repositorio ECR 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/ea7c810c-9ed0-4cfa-a311-d59629ff842d)
+
+- Servicio ECS
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/14ad52cd-2716-474f-8eab-39d507d4ae66)
+
