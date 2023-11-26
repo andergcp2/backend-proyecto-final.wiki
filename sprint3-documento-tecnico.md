@@ -78,19 +78,13 @@ resource "aws_alb_target_group" "alb_target_group" {
 }
 ``` 
 
+- Application Load Balancer 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/78d1d274-c437-4198-949d-3c0f65721f73)
 
-
+- Target group
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/39a2af04-03b5-4f8f-833f-70cf59329faa)
 
-
-## Tácticas de arquitectura para favorecer la Escalabilidad
-
-Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de los diferentes servicios.
-
-### Manejo de recursos compartidos - múltiples copias de computación
-
-Para múltiples copias de computación, se definen para su respectivo aprovisionamiento en AWS, dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, dos zonas de disponibilidad dentro de la región `us-east-1`
+Finalmente, a nivel de infraestructura, en el archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, se definen dos zonas de disponibilidad de la región `us-east-1`: 
 
 ```
 ## Application configurations
@@ -108,7 +102,14 @@ public_subnets     = ["10.10.50.0/24", "10.10.51.0/24"]
 private_subnets    = ["10.10.0.0/24", "10.10.1.0/24"]
 ```
 
-además de los parámetros de auto-scaling (capacidad mínima y máxima, además de la política de uso de memoria y cpu) : 
+
+## Tácticas de arquitectura para favorecer la Escalabilidad
+
+Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de los diferentes servicios.
+
+### Manejo de recursos compartidos - múltiples copias de computación
+
+Para múltiples copias de computación, se definen para su respectivo aprovisionamiento en AWS, dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, los parámetros de auto-scaling (capacidad mínima y máxima, además de la política de uso de memoria y cpu) : 
 
 ```
   "pruebas-taker" = {
