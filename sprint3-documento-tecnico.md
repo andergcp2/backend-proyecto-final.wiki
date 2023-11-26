@@ -8,9 +8,110 @@ A partir del diagrama de despliegue de los servicios de negocio y de infraestruc
 
 - Mantener una alta cohesión
 - Mantener un bajo acoplamiento
-- Reducir el tamaño de los módulos - Dividir módulos.
+- Reducir el tamaño de los módulos - dividir módulos.
 
-Para favorecer el atributo de facilidad de modificación, se diseñaron e implementaros componentes tipo microservicios, aplicando tácticas de componentes de de bajo tamaño, con única responsabilidad, bajo acoplamiento y alta cohesión, permitiendo que a futuro los cambios solicitados a futuro impacten solo los servicios requeridos, sin genear impacto en el resto de servicios del sistema. 
+Para favorecer el atributo de facilidad de modificación, se diseñaron e implementaron componentes tipo microservicios, aplicando tácticas de componentes de de bajo tamaño, con única responsabilidad, bajo acoplamiento y alta cohesión, permitiendo que a futuro los cambios solicitados a futuro impacten solo los servicios requeridos, sin genear impacto en el resto de servicios del sistema. 
+
+Para la implementción de cada micro, inicialmente se define el modelo del dominio de negocio, por ejemplo para la prueba, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/model.py: 
+ 
+``` 
+class Test(db.Model):
+    __tablename__ = "tests"
+    id = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(50))
+    numQuestions = db.Column(db.Integer)
+    minLevel = db.Column(db.Integer)
+    profiles = db.relationship('Profile', cascade='all, delete, delete-orphan') #, back_populates="test"
+    techSkills = db.relationship("TechnicalSkill", cascade='all, delete, delete-orphan')
+    questions = db.relationship("Question", cascade='all, delete, delete-orphan')
+    createdAt = db.Column(db.DateTime, nullable=False, default=datetime.utcnow)
+...
+class Question(db.Model):
+    __tablename__ = "tests_questions"
+    id = db.Column(db.Integer, primary_key=True)
+    testId = db.Column(db.Integer, db.ForeignKey('tests.id'))
+    question = db.Column(db.String(512))
+    level = db.Column(db.Integer)
+    url = db.Column(db.String(256))
+    answers = db.relationship("Answer", cascade='all, delete, delete-orphan') # , back_populates="question"
+    # test = db.relationship("Test", back_populates="questions")
+    # def __repr__(self):
+    #     return f'<Question "{self.testId, self.level, self.question, self.answers}">'
+
+class Answer(db.Model):
+    __tablename__ = "tests_answers"
+    id = db.Column(db.Integer, primary_key=True)
+    questionId = db.Column(db.Integer, db.ForeignKey('tests_questions.id'))
+    answer = db.Column(db.String(240))
+    correct = db.Column(db.Boolean, default=False)
+    # question = db.relationship("Question", back_populates="answers")
+    # def __repr__(self):
+    #     return f'<Answer "{self.questionId, self.answer, self.correct}">'
+``` 
+
+Luego se implementan los métodos de cada servicio a exponer, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/view.py
+
+```
+class CreateTest(Resource):
+
+    def post(self):
+        
+        filename = None
+        if 'file' not in request.files:
+            return "Test was not created - file missing", 400
+
+        file = request.files['file']
+        if file.filename == '':
+            return "Test was not created - no selected file", 400
+        ...
+
+        #data = request.get_json()
+        data = json.load(file)
+        name = type = numQuestions = minLEvel = profiles = techSkills = questions = None
+
+        ...
+
+        for item in data["questions"]:
+            if "question" not in item or item["question"] is None:
+                return "Test was not created - question is required", 400
+            elif "level" not in item or item["level"] is None:
+                return "Test was not created - level's question is required", 400
+            elif "url" not in item or item["url"] is None:
+                return "Test was not created - url's question is required", 400
+            elif "answers" not in item or item["answers"] is None:
+                return "Test was not created - answers' question are required", 400
+            for item_answer in item["answers"]:
+                if "answer" not in item_answer or item_answer["answer"] is None:
+                    return "Test was not created - answer is required", 400
+                elif "correct" not in item_answer or item_answer["correct"] is None:
+                    return "Test was not created - correctness' answer is required", 400                
+        ...                
+
+        for item in questions:
+            new_question = Question(question=item["question"], level=item["level"], url=item["url"], testId=new_test.id)
+            for item_answer in item["answers"]:
+                new_answer = Answer(answer=item_answer["answer"], correct=item_answer["correct"], questionId=new_question.id) #questionIdId=item_tech["id"]
+                new_question.answers.append(new_answer)
+                #print("    answer: ", new_answer)
+            new_test.questions.append(new_question)
+            #print("  question: ", new_question)    
+        #print("")
+        #print("done: ", new_test)
+        db.session.add(new_test)
+        db.session.commit()
+
+        test_created = Test.query.filter(Test.name == name).filter(Test.minLevel==minLevel).order_by(Test.createdAt.desc()).first()
+        return test_schema.dump(test_created), 201
+```
+
+Posteriormente se definen las rutas de los endpoints y su respectivo controller, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/app.py
+
+``` 
+api = Api(app)
+api.add_resource(CreateTest, '/tests' )
+api.add_resource(HealthCheck,'/tests/ping' )
+``` 
+
 
 
 ## Tácticas de arquitectura para favorecer la Disponibilidad
@@ -78,10 +179,12 @@ resource "aws_alb_target_group" "alb_target_group" {
 }
 ``` 
 
-- Application Load Balancer 
+Application Load Balancer:
+
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/78d1d274-c437-4198-949d-3c0f65721f73)
 
-- Target group
+El target group se evidencia el estado saludable del servicio:
+
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/39a2af04-03b5-4f8f-833f-70cf59329faa)
 
 Finalmente, a nivel de infraestructura, en el archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, se definen dos zonas de disponibilidad de la región `us-east-1`: 
