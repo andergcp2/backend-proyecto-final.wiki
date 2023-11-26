@@ -2,7 +2,7 @@
 
 A partir del diagrama de despliegue de los servicios de negocio y de infraestructura implementados en el proyecto, se procede con la revisión de los elementos de arquitetectura definidos en la visión.
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/99f1853d-29cf-4608-9d3f-b2d89bd620a8)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/22a01966-122d-42be-b759-b0f14985c44e)
 
 ## ...
 
@@ -30,3 +30,41 @@ Para favorecer el atributo de disponibilidad se toma la decisión de implementar
 - Manejo de recursos compartidos - múltiples copias de datos
 
 Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de ls diferentes servicios.
+
+Para múltiples copias de computación, se definen los parámetros de auto-scaling (capacidad mínima y máxima, además de la política de uso de memoria y cpu) dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, para su respectivo aprovisionamiento
+
+```
+  "pruebas-taker" = {
+    name             = "pruebas-taker"
+    is_public        = true
+    container_port   = 80
+    host_port        = 80
+    cpu              = 256
+    memory           = 512
+    desired_count    = 1
+    alb_target_group = {
+      port              = 80
+      protocol          = "HTTP"
+      path_pattern      = ["/tests-taker*"]
+      health_check_path = "/tests-taker/ping"
+      priority          = 1
+    }
+    auto_scaling = {
+      max_capacity = 2
+      min_capacity = 1
+      cpu          = {
+        target_value = 75
+      }
+      memory = {
+        target_value = 75
+      }
+    }
+  }
+```
+
+
+Patrón CQRS
+
+Usando AWS AuroraDB para Queries y RDS para Commands. Busca optimizar la velocidad de las consultas y las operaciones de modificación, favoreciendo atributos relacionados al desempeño.
+
+Nos permite implementar y optimizar de manera independiente las responsabilidades de comandos y queries, una parte del equipo se puede hacer cargo del modelo de escritura mientras otros se dedican a la interfaz de usuario y al modelo de lectura.
