@@ -19,7 +19,69 @@ Para favorecer el atributo de facilidad de modificación, se diseñaron e implem
 - Enmascarar fallas: identificar y retirar componente defectuoso
 - Recuperación de fallos: reinicio de componente
 
-Para favorecer el atributo de disponibilidad se toma la decisión de implementar el estilo de arquitectura Microservicios y aprovechar las funcionalidades de Elastic Container Service para la detección de fallas, el retiro de componente(s) defectuoso(s) y su respectivo reinicio.
+Para favorecer el atributo de disponibilidad se implementa el estilo de arquitectura Microservicios para aprovechar las funcionalidades de Elastic Container Service para la detección de fallas, el retiro de componente(s) defectuoso(s) y su respectivo reinicio.
+
+En cada micro se implementa un endpoint para el health-check, por ejemplo:
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_taker/view.py
+``` 
+class HealthCheck(Resource):
+    def get(self):
+        return "ok"
+``` 
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_taker/app.py
+``` 
+api = Api(app)
+api.add_resource(HealthCheck, '/tests-taker/ping')
+api.add_resource(PruebaInit, '/tests-taker/init/<candidatoId>/<pruebaId>')
+api.add_resource(PruebaNext, '/tests-taker/next/<candidatoId>/<pruebaId>')
+api.add_resource(PruebaDone, '/tests-taker/done/<candidatoId>/<pruebaId>')
+  
+``` 
+
+Y luego, para cada micro, se configura la respectiva ruta de healt-check dentro del archivo de variables terraform, https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars:
+
+```
+  "pruebas-taker" = {
+    name             = "pruebas-taker"
+    ... 
+    alb_target_group = {
+      port              = 80
+      protocol          = "HTTP"
+      path_pattern      = ["/tests-taker*"]
+      health_check_path = "/tests-taker/ping"
+      priority          = 1
+    }
+    ...
+  }
+```
+
+La cual será configurada dentro del target group del Application Load Balancer: 
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/modules/alb/main.tf
+
+``` 
+#Dynamically create the alb target groups for app services
+resource "aws_alb_target_group" "alb_target_group" {
+  for_each = var.target_groups
+  name = "${lower(each.key)}-tg"
+  port = each.value.port
+  protocol = each.value.protocol
+  target_type = "ip"
+  vpc_id = var.vpc_id
+
+  health_check {
+    path = each.value.health_check_path
+    protocol = each.value.protocol
+  }
+}
+``` 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/78d1d274-c437-4198-949d-3c0f65721f73)
+
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/39a2af04-03b5-4f8f-833f-70cf59329faa)
 
 
 ## Tácticas de arquitectura para favorecer la Escalabilidad
@@ -51,19 +113,7 @@ además de los parámetros de auto-scaling (capacidad mínima y máxima, además
 ```
   "pruebas-taker" = {
     name             = "pruebas-taker"
-    is_public        = true
-    container_port   = 80
-    host_port        = 80
-    cpu              = 256
-    memory           = 512
-    desired_count    = 1
-    alb_target_group = {
-      port              = 80
-      protocol          = "HTTP"
-      path_pattern      = ["/tests-taker*"]
-      health_check_path = "/tests-taker/ping"
-      priority          = 1
-    }
+    ...
     auto_scaling = {
       max_capacity = 2
       min_capacity = 1
@@ -281,7 +331,3 @@ Los benerficios de usar varias instancias de base de datos son:
 * Adicionalmente las instancias que se usan son Serverless v2 en la cuales la capacidad se ajusta automáticamente en función de la demanda de la aplicación.
 
 Tomado de: https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Replication.html#AuroraPostgreSQL.Replication.Replicas.SRO
-
-
-
-
