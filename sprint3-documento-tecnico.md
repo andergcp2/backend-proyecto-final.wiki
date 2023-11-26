@@ -1,16 +1,18 @@
 # Documentación Técnica
 
 # Tabla de contenido
-1. [Tácticas de arquitectura para favorecer la Facilidad de modificación](#Tácticas de arquitectura para favorecer la Facilidad de modificación)
-2. [Tácticas de arquitectura para favorecer la Disponibilidad](#Tácticas de arquitectura para favorecer la Disponibilidad)
-3. [Tácticas de arquitectura para favorecer la Escalabilidad](#Tácticas de arquitectura para favorecer la Escalabilidad)
-4. [Tácticas de arquitectura para favorecer la Seguridad](#Tácticas de arquitectura para favorecer la Seguridad)
+1. [Tácticas de arquitectura para favorecer la Facilidad de modificación](#id1)
+2. [Tácticas de arquitectura para favorecer la Disponibilidad](#id2)
+3. [Tácticas de arquitectura para favorecer la Escalabilidad](#id3)
+4. [Tácticas de arquitectura para favorecer la Seguridad](#id4)
+
+## Diagrama de arquitectura actualizado
 
 A partir del diagrama de despliegue de los servicios de negocio y de infraestructura implementados en el proyecto, se procede con la revisión de los elementos de arquitetectura definidos en la visión.
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/22a01966-122d-42be-b759-b0f14985c44e)
 
-## Tácticas de arquitectura para favorecer la Facilidad de modificación
+## Tácticas de arquitectura para favorecer la Facilidad de modificación<a name="id1"></a>
 
 - Mantener una alta cohesión
 - Mantener un bajo acoplamiento
@@ -359,7 +361,7 @@ Y los respectivos logs CloudWatch para facilitar el monitoreo de eventos:
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6460dee4-3640-44e4-b2e3-cc4af54d0eb9)
 
 
-## Tácticas de arquitectura para favorecer la Disponibilidad
+## Tácticas de arquitectura para favorecer la Disponibilidad <a name="id2"></a>
 
 - Detectar fallas: healthcheck
 - Enmascarar fallas: identificar y retirar componente defectuoso
@@ -451,7 +453,7 @@ private_subnets    = ["10.10.0.0/24", "10.10.1.0/24"]
 ```
 
 
-## Tácticas de arquitectura para favorecer la Escalabilidad
+## Tácticas de arquitectura para favorecer la Escalabilidad<a name="id3"></a>
 
 Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de los diferentes servicios.
 
@@ -681,7 +683,7 @@ Los benerficios de usar varias instancias de base de datos son:
 
 Tomado de: https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Replication.html#AuroraPostgreSQL.Replication.Replicas.SRO
 
-##  Tácticas de arquitectura para favorecer la Seguridad
+##  Tácticas de arquitectura para favorecer la Seguridad<a name="id4"></a>
 
 Cognito en conjunto con el Api Gateway se usaron para para proteger y administrar el acceso de los recursos de los clientes. La configuración se hizo de la siguiente manera,
 Creación de Cognito User Pool con terraform: https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/1-cognito.tf
