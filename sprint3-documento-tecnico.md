@@ -563,3 +563,190 @@ Los benerficios de usar varias instancias de base de datos son:
 * Adicionalmente las instancias que se usan son Serverless v2 en la cuales la capacidad se ajusta automáticamente en función de la demanda de la aplicación.
 
 Tomado de: https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Replication.html#AuroraPostgreSQL.Replication.Replicas.SRO
+
+# Tácticas para favorecer la Seguridad
+
+Cognito en conjunto con el Api Gateway se usaron para para proteger y administrar el acceso de los recursos de los clientes. La configuración se hizo de la siguiente manera,
+Creación de Cognito User Pool con terraform: https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/1-cognito.tf
+``` 
+resource "aws_cognito_user_pool" "mi_user_pool" {
+  name = "user-pool"
+  
+  password_policy {
+    minimum_length = 6
+  }
+
+  verification_message_template {
+    default_email_option = "CONFIRM_WITH_CODE"
+    email_subject = "Account Confirmation"
+    email_message = "Your confirmation code is {####}"
+  }
+
+  schema {
+    attribute_data_type      = "String"
+    developer_only_attribute = false
+    mutable                  = true
+    name                     = "email"
+    required                 = true
+
+    string_attribute_constraints {
+      min_length = 1
+      max_length = 256
+    }
+  }
+
+  lambda_config {
+    pre_sign_up    = aws_lambda_function.pre_sign_up.arn
+  }
+}
+
+resource "aws_cognito_user_pool_client" "mi_user_pool_client" {
+  name = "cognito-client"
+
+  user_pool_id = aws_cognito_user_pool.mi_user_pool.id
+  generate_secret = false
+  refresh_token_validity = 90
+  prevent_user_existence_errors = "ENABLED"
+  explicit_auth_flows = [
+    "ALLOW_REFRESH_TOKEN_AUTH",
+    "ALLOW_USER_PASSWORD_AUTH",
+    "ALLOW_ADMIN_USER_PASSWORD_AUTH"
+  ]
+  
+}
+``` 
+Consola de administración de Cognito
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/0beb61c9-f914-4f3a-b8a6-df701c769b8d)
+ 
+Para la creación de usuarios se creo un Lambda y se expuso desde el Api Gateway. Esta se comunicaba directamente con Cognito y permitía agregar nuevos usuarios y definir su Rol.
+https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/Lambda/login/index.js
+``` 
+const AWS = require('aws-sdk');
+const cognito = new AWS.CognitoIdentityServiceProvider();
+
+exports.handler = async (event, context) => {
+    const { username, password, email, groupName, idDb } = event;
+
+    if (!event || !event.username || !event.password || !event.email || !event.groupName || !event.idDb) {
+        console.error('Missing required input parameters');
+        throw new Error('Missing required input parameters');
+    }
+
+    const cognitoClientId = process.env.COGNITO_CLIENT_ID; // Retrieve Cognito Client ID from environment variable
+
+    // Sign up the user in Cognito
+    const signUpParams = {
+        ClientId: cognitoClientId,
+        Username: username,
+        Password: password,
+        UserAttributes: [
+            {
+                Name: 'email',
+                Value: email,
+            },
+            {
+                Name: 'custom:Role',
+                Value: groupName,
+            },
+            {
+                Name: 'custom:idDb', 
+                Value: idDb,
+            }
+        ],
+    };
+
+    try {
+        await cognito.signUp(signUpParams).promise();
+        console.log('User successfully signed up');
+    } catch (error) {
+        if (error.code === 'UsernameExistsException') {
+            console.error('Username already exists:', error);
+            throw new Error('User with this username already exists');
+        } else {
+            console.error('Error signing up:', error);
+            throw new Error('Sign-up failed');
+        }
+    }
+    return {
+        statusCode: 200,
+        body: JSON.stringify({ message: 'User signed up successfully' }),
+    };
+};
+``` 
+
+Para la obtención del token se generó una Lambda que obtenía de Cognito el JWT, este se provisionaba en las peticiones y eran verificadas por el Api Gateway y su integración con Cognito
+https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/Lambda/login/index.js
+``` 
+const AWS = require('aws-sdk');
+const cognito = new AWS.CognitoIdentityServiceProvider();
+
+exports.handler = async (event, context) => {
+  const params = {
+    AuthFlow: 'USER_PASSWORD_AUTH',
+    AuthParameters: {
+      USERNAME: event.username,
+      PASSWORD: event.password
+    },
+    ClientId: process.env.COGNITO_CLIENT_ID // Reemplaza con el ID de tu cliente de Cognito
+  };
+
+  try {
+    const response = await cognito.initiateAuth(params).promise();
+    return {
+      statusCode: 200,
+      body: JSON.stringify(response.AuthenticationResult)
+    };
+  } catch (error) {
+    return {
+      statusCode: 500,
+      body: JSON.stringify(error.message)
+    };
+  }
+};
+
+Api Gateway integración
+Se crea Api Gateway con el script de terraform: https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/2-apigtw.tf
+resource "aws_api_gateway_rest_api" "mi_api" {
+  name        = "Simple ABC (Terraform)"
+  description = "Mi API Gateway"
+}
+
+# Recurso de Rol IAM para el autorizador de Cognito
+resource "aws_iam_role" "mi_iam_role" {
+  name = "mi-iam-role"
+  assume_role_policy = jsonencode({
+    Version = "2012-10-17",
+    Statement = [
+      {
+        Action = "sts:AssumeRole",
+        Effect = "Allow",
+        Principal = {
+          Federated = "cognito-identity.amazonaws.com"
+        }
+      }
+    ]
+  })
+}
+
+resource "aws_api_gateway_authorizer" "mi_authorizer" {
+  name            = "mi-authorizer"
+  rest_api_id      = aws_api_gateway_rest_api.mi_api.id
+  type            = "COGNITO_USER_POOLS"
+  identity_source = "method.request.header.Authorization"
+  provider_arns   = [aws_cognito_user_pool.mi_user_pool.arn]
+  authorizer_credentials = aws_iam_role.mi_iam_role.arn
+}
+``` 
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/355384b9-c288-46c3-9da9-c615479ece34)
+
+Se agregó la instancia de Cognito para administrar la autorización 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/4ab28685-dc8e-4191-9203-47bc64eeb298)
+ 
+En el Api Gateway se crearon los recursos que queríamos exponer al app en Amplify, indicando cual debía ser protegido con Cognito. Estor recursos eran direccionados como proxy a los servicios expuestos por el Load Balancer.
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/c73ba5eb-556e-44ea-a2d8-707f98257610)
+
+ 
+
