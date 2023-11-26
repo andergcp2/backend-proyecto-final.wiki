@@ -1,56 +1,4 @@
 # Contenido
-[INTRODUCCION	3](#_toc151908679)
-
-[OBJETIVOS	3](#_toc151908680)
-
-[INICIO	3](#_toc151908681)
-
-[REGISTRO	4](#_toc151908682)
-
-[REGISTRO CANDIDATO	5](#_toc151908683)
-
-[Sección Información personal	5](#_toc151908684)
-
-[Sección Información Profesional	6](#_toc151908685)
-
-[Sección Información de cuenta	6](#_toc151908686)
-
-[REGISTRO DE EMPRESAS	8](#_toc151908687)
-
-[Sección Compañía	9](#_toc151908688)
-
-[Sección Representante legal	9](#_toc151908689)
-
-[INICIO DE SESION	12](#_toc151908690)
-
-[Formulario de inicio de sesión.	12](#_toc151908691)
-
-[Vinculo para crear una cuenta si no está registrado.	13](#_toc151908692)
-
-[PANEL DE CANDIDATO	14](#_toc151908693)
-
-[PANEL DE EMPRESA	15](#_toc151908694)
-
-[PROYECTOS	15](#_toc151908695)
-
-[CREAR PROYECTOS	15](#_toc151908696)
-
-[MIS PROYECTOS	18](#_toc151908697)
-
-[CANDIDATOS	19](#_toc151908698)
-
-[BUSQUEDA DE CANDIDATOS	19](#_toc151908699)
-
-[ENTREVISTAS	21](#_toc151908700)
-
-[ADMINISTRACION DE CANDIDATOS	24](#_toc151908701)
-
-
-
-
-
-
-
 
 
 # <a name="_toc151908679"></a>INTRODUCCION
@@ -64,24 +12,20 @@ Presentar al usuario una guía de funcionamiento y navegación del portal ABC Jo
 
 Para ingresar al portal de ABC Jobs diríjase a la siguiente URL: <https://develop.d26g72fqjv2yn8.amplifyapp.com/>
 
-
-
-
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.001.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.002.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.003.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.004.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.005.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.001.png)
 
 La página principal presenta los siguientes accesos:
 
 1. Menú superior con lista de selección que permite cambiar el idioma del sitio. Cabe resaltar, que el portal identifica de manera automática el idioma, por lo que se presentara en el respectivo.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.006.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.002.png)
 
 1. Menú de acceso al portal. En este caso se presentan dos botones, uno para registrarse como usuario de ABC Jobs y un acceso para ingresar al sitio como usuario del portal.
 
 # <a name="_toc151908682"></a>REGISTRO
-Al acceder al botón de registro ![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.007.png), el sistema lo llevará al sitio para el registro como Candidato o como Empresa. 
+Al acceder al botón de registro ![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.003.png), el sistema lo llevará al sitio para el registro como Candidato o como Empresa. 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.008.png)De acuerdo con su perfil, de clic en el enlace ![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.009.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.004.png)![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.005.png)De acuerdo con su perfil, de clic en el enlace 
 
 ## <a name="_toc151908683"></a>REGISTRO CANDIDATO
 Al acceder al enlace de Registro de Candidato, se presentará un formulario dividido en tres secciones:
@@ -90,13 +34,7 @@ Al acceder al enlace de Registro de Candidato, se presentará un formulario divi
 1. Información Profesional
 1. Información de cuenta
 
-
-
-
-
-
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.010.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.011.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.012.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.013.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.014.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.015.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.016.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.006.png)
 ### <a name="_toc151908684"></a>Sección Información personal
 
 Presenta campos propios de la identificación del candidato y datos de ubicación. 
@@ -112,9 +50,6 @@ Presenta campos propios de la identificación del candidato y datos de ubicació
 |Country|País de residencia del candidato|Sí|
 |City|Ciudad de residencia del candidato|Sí|
 |Address|Dirección de residencia del candidato|Sí|
-
-
-
 
 ### <a name="_toc151908685"></a>Sección Información Profesional
 
@@ -139,25 +74,25 @@ Permite registrar el usuario y contraseña con la cual el candidato podrá acced
 
 Al diligenciar los campos, el sistema le indicará la obligatoriedad de estos.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.017.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.007.png)
 
 En caso de no realizar el diligenciamiento de un campo obligatorio, el sistema le mostrará un mensaje de alerta sobre el requerimiento de este.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.018.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.008.png)
 
 Al finalizar el diligenciamiento de los campos y dar clic en el botón REGISTER, el sistema confirmará o no la creación del registro en la base de datos. 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.019.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.009.png)
 
 Si la creación es exitosa, el sistema confirmará su registro mediante un mensaje emergente y lo direccionará a la página de inicio de sesión de ABC Jobs.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.020.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.010.png)
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.021.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.011.png)
 
 En caso contrario, presentará un emergente indicando que no se pudo completar la acción y no cambiará de pantalla para que se realice la corrección respectiva.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.022.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.012.png)
 
 ## <a name="_toc151908687"></a>REGISTRO DE EMPRESAS
 Al acceder al vinculo de Registro de Empresas, el sistema presentará el formulario de creación de usuario para la empresa que se quiere vincular a ABC Jobs. El formulario está dividido en 2 secciones:
@@ -165,11 +100,7 @@ Al acceder al vinculo de Registro de Empresas, el sistema presentará el formula
 1. Compañía
 1. Representante legal.
 
-
-
-
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.023.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.024.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.025.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.026.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.027.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.013.png)
 ### <a name="_toc151908688"></a>Sección Compañía
 
 Corresponde a la información de identificación y contacto de la empresa. Los campos solicitados se describen a continuación: 
@@ -202,35 +133,28 @@ Corresponde a la información del representante legal y creación de cuenta de u
 
 Una vez se han diligenciado los campos requeridos para la creación de la empresa y se da clic en el botón REGISTER, el sistema creará el registro en la base de datos, presentará un mensaje de confirmación de la creación y lo direccionará a la pantalla de inicio de sesión al ABC Jobs
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.028.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.014.png)
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.029.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.015.png)
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.030.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.016.png)
 
 En caso de que no se pueda crear el registro, el sistema presentará un mensaje emergente indicando que no fue posible completar la solicitud y mantendrá al usuario en el formulario para permitir realizar los ajustes requeridos.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.031.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.017.png)
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.032.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.018.png)
 
 Importante tener presente, que el formulario evalúa la obligatoriedad y consistencia de los campos que se están ingresando al sistema.
 
-|![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.033.png)|![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.034.png)|
-| :-: | :-: |
-
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.019.png)
 # <a name="_toc151908690"></a>INICIO DE SESION
-Para acceder al sistema lo puede realizar desde la opción de ![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.035.png) de la página de inicio o desde el formulario que se presenta una vez se ha registrado como Candidato o Empresa.
+Para acceder al sistema lo puede realizar desde la opción de ![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.020.png) de la página de inicio o desde el formulario que se presenta una vez se ha registrado como Candidato o Empresa.
 
 La página de inicio de sesión presenta un formulario con las siguientes opciones: 
 
-
-
-
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.036.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.037.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.038.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.039.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.040.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.021.png)
 ### <a name="_toc151908691"></a>Formulario de inicio de sesión.
-
 Presenta un formulario para el acceso al sistema.
 
 |**Campos**|**Descripción**|**Obligatorio**|
@@ -238,24 +162,26 @@ Presenta un formulario para el acceso al sistema.
 |Username|Nombre con el que se registró el usuario para el acceso al sistema|Sí|
 |Password|Contraseña de acceso del usuario registrada en el formulario de creación|Sí|
 
-
 ### <a name="_toc151908692"></a>Vinculo para crear una cuenta si no está registrado.
-
-Este enlace lo direccionará al pantalla de Registro, presentando la opción de Registro como Candidato o Registro como Empresa.
+Este enlace lo direccionará a la pantalla de Registro, presentando la opción de Registro como Candidato o Registro como Empresa.
 
 El sistema evalúa la obligatoriedad de los campos
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.041.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.022.png)
 
 El sistema evalúa la existencia de los registros 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.042.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.023.png)
 
 Si los datos ingresados son correctos, el sistema direccionará al usuario a su respectivo panel de trabajo de acuerdo con su rol.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.043.png)
+Panel de Empresa
 
-![ref1]
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.024.png)
+
+Panel de candidato
+
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.025.png)
 
 # <a name="_toc151908693"></a>PANEL DE CANDIDATO
 Una vez se la identificado en el sistema como candidato, se presentará una pantalla con las siguientes secciones: 
@@ -264,37 +190,45 @@ Una vez se la identificado en el sistema como candidato, se presentará una pant
 1. Menú lateral izquierdo
 1. Panel central
 
-
-
-
-
-
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.045.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.046.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.047.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.048.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.049.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.050.png)![ref1]
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.026.png)
 #### *Botón Usuario:*
 Permite cambiar el idioma del sitio y cerrar sesión.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.051.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.027.png)
 
 #### *Menú lateral Izquierdo.*
 Presenta las funcionalidades habilitadas para el candidato
 #### *Panel Central.*
 Se presentará en esta sección el panel de trabajo de cada opción de menú previamente elegida. Para el caso de Candidatos, se encuentra actualmente activa la funcionalidad de Pruebas Técnicas.
+###
+### PRUEBAS TÉCNICAS
 
+Cuando el candidato accede a su dashboard, se presenta una funcionalidad de menú denominada Pruebas Técnicas, donde se presenta el listado de las pruebas asignadas para presentar.
+
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.028.png)
+
+Cuando el usuario da clic sobre alguno de los registros de la prueba, el sistema lo llevara al formulario de presentación de esta.
+
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.029.png)
+
+El sistema le informará al candidato el nivel de complejidad de la prueba a presentar, la cantidad de preguntas que encontrará y un botón COMENZAR para iniciar el examen.
+
+Cuando el usuario accede al examen, se presentará una a una las preguntas que se están evaluando. El sistema generara el set de preguntas de acuerdo con los resultados de la selección realizada.
+
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.030.png)
+
+Cuando se finalice la prueba, el sistema calculará el resultado e informará al candidato el resultado de esta.
+
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.031.png)
 # <a name="_toc151908694"></a>PANEL DE EMPRESA
 El panel de trabajo para los usuarios identificados como empresa cuenta con las siguientes opciones:
 
 1. Botón de perfil de usuario
 1. Menú lateral izquierdo
-1. ![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.052.png)Panel central de trabajo
+1. Panel central de trabajo
 
 
-
-
-
-
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.053.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.054.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.055.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.056.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.057.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.058.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.032.png)
 
 ## <a name="_toc151908695"></a>PROYECTOS
 La sección de Proyectos presenta para las empresas la posibilidad de:
@@ -302,7 +236,7 @@ La sección de Proyectos presenta para las empresas la posibilidad de:
 - Crear proyectos
 - Consultar los proyectos de la empresa
 
-![ref2]
+![ref1]
 ### <a name="_toc151908696"></a>CREAR PROYECTOS
 La funcionalidad de crear proyectos les permite a las empresas radicar el registro del proyecto al cual se quiere que ABC Jobs contribuyan en la consecución de recursos tecnológicos para el apoyo de este.
 
@@ -311,7 +245,7 @@ El sistema presenta un formulario dividido en 2 secciones así:
 1. Creación del proyecto
 1. Agregar Perfiles
 
-![ref3]
+![ref2]
 
 #### *Sección Crear proyecto*
 Presenta los campos relacionados con la identificación, tipo de proyecto, responsable y ubicación del proyecto.
@@ -329,7 +263,7 @@ Presenta los campos relacionados con la identificación, tipo de proyecto, respo
 |Address|Dirección de ubicación donde se desarrollará el proyecto|Sí|
 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.061.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.035.png)
 #### *Sección de Añadir perfil*
 Presenta un botón ADD PROFILE en donde se habilita un formulario con los siguientes campos requeridos para completar la creación del proyecto. 
 
@@ -340,20 +274,20 @@ Presenta un botón ADD PROFILE en donde se habilita un formulario con los siguie
 |Soft skills|Listado de habilidades blandas que se espera de candidato a seleccionar|Sí|
 |Tech skills|Listado de habilidades técnicas que se espera tenga el candidato a contratar|Sí|
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.062.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.036.png)
 
 Una vez se ha diligenciado los campos obligatorios y al dar clic e el botón Crear Project el sistema generará un mensaje indicando que se creó el registro de manera exitosa y lo direccionará al listado de proyectos de la empresa.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.063.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.037.png)
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.064.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.038.png)
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.065.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.039.png)
 ### <a name="_toc151908697"></a>MIS PROYECTOS
 
 Al acceder al menú de Mis proyectos, se mostrará una tabla con la información de los proyectos activos de la empresa. 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.066.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.040.png)
 ## <a name="_toc151908698"></a>CANDIDATOS
 Al ingresar a la funcionalidad de candidatos, se encuentran 3 opciones:
 
@@ -364,27 +298,27 @@ Al ingresar a la funcionalidad de candidatos, se encuentran 3 opciones:
 ### <a name="_toc151908699"></a>BUSQUEDA DE CANDIDATOS
 El sistema proporciona a las empresas la funcionalidad de buscar candidatos de acuerdo con unos criterios de selección.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.067.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.041.png)
 
 El formulario presenta formulario para seleccionar criterios de búsqueda tales como Rol, Habilidades blandas y habilidades técnicas.
 
 El resultado se presenta en la grilla de registros donde se muestra información de los candidatos que coinciden con las características seleccionadas.
 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.068.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.042.png)
 
 Para ver el detalle de los candidatos, el usuario puede dar clic sobre cualquier elemento de la grilla de resultados. Esto activará una ventana emergente donde se visualizará la información del candidato a consultar.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.069.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.043.png)
 #### *Asignación de candidato a un proyecto*
 
 Desde esta vista, la empresa puede seleccionar al candidato para participar en un proyecto. Para ello, se debe dar clic en alguno de los registros de la grilla y en la ventana modal seleccionar de la lista desplegable el proyecto al cual desea vincular al candidato.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.070.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.044.png)
 
 Una vez se ha confirmado la selección del candidato al proyecto el sistema confirmará la asociación del candidato al proyecto mediante un mensaje emergente.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.071.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.045.png)
 
 ### <a name="_toc151908700"></a>ENTREVISTAS
 
@@ -397,8 +331,7 @@ Al ingresar al panel de Entrevistas el usuario visualizará:
 
 
 
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.072.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.073.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.074.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.075.png)![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.076.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.046.png)
 #### *Crear entrevista*
 
 Al dar clic sobre el botón Crear Entrevista, el sistema presentará un formulario con los siguientes campos:
@@ -410,28 +343,28 @@ Al dar clic sobre el botón Crear Entrevista, el sistema presentará un formular
 |Interview Date|Fecha de agendamiento (Día / Hora)|Sí|
 |Interview Topic|Tipo de entrevista a realizar|Sí|
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.077.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.047.png)
 
 Al dar clic en el botón CREATE INTERVIEW el sistema evalúa la completitud de los campos y que el candidato seleccionado esté vinculado al proyecto. El sistema creará el registro en la BD y presentará un mensaje de confirmación de la acción.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.078.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.048.png)
 
 Una vez se ha finalización la acción, se retorna a la página de Entrevistas donde se presenta el registro generado con el estado de CREADA y un botón para generar la evaluación del proceso. 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.079.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.049.png)
 #### *Evaluar entrevista del candidato*
 
 Cuando se quiere generar la evaluación de la entrevista, el usuario deberá hacer clic en el botón SEND REVIEW, el cual abrirá una ventana para generar la evaluación.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.080.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.050.png)
 
 El formulario para la evaluación de entrevistas presenta la posibilidad de seleccionar entre 1 a 5 estrellas como calificación y de manera opcional un campo para diligenciar comentarios.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.081.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.051.png)
 
 Al darle clic en el botón SEND, el sistema retornará al usuario a la lista de Entrevistas asignadas y se presentará el nuevo resultado del registro.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.082.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.052.png)
 
 ### <a name="_toc151908701"></a>ADMINISTRACION DE CANDIDATOS
 
@@ -439,55 +372,47 @@ La opción de administración de candidatos permite al usuario de la empresa pod
 
 La vista de Administración de candidatos presenta la grilla de candidatos asignados a un proyecto, junto con un botón CALIFICAR.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.083.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.053.png)
 
 Al dar clic sobre el botón de CALIFICAR, se presentará un panel para registrar la calificación y comentarios asociados al candidato. 
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.084.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.054.png)
 
 La calificación se debe realizar seleccionando la cantidad de estrellas a otorgar al evaluado. Puede agregar comentarios a la valoración y finalmente dar clic en el botón CALIFICAR.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.085.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.055.png)
 
 Una vez se ha realizado el proceso de valoración, el sistema lo retornará a la pantalla principal de Gestión de candidatos presentando la actualización del registro con la calificación asignada.
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.086.png)
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.056.png)
+## PANEL DE ADMINISTRADOR ABC
 
+El administrador de ABC tiene la posibilidad de cargar como asignar pruebas a los candidatos.
+### ASIGNAR CANDIDATOS A PRUEBAS
 
+Para la asignación de candidatos a las pruebas, el sistema presenta un formulario con los campos Candidato y Test. Ambos corresponden a listas de selección para escoger los elementos a asociar.
 
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.057.png)
 
+Cuando se da clic en el botón ASSIGN TEST el sistema presentará un mensaje de confirmación de la asignación de la prueba.
 
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.058.png)
 
+### CARGUE BANCO DE PREGUNTAS
 
+Los administradores de ABC pueden configurar bancos de preguntas para las diferentes pruebas que deben realizar a los candidatos, según requerimiento de las empresas que quieren seleccionar personal para sus proyectos.
 
+En este caso, el sistema le habilita un formulario para realizar la carga de un archivo con extensión. JSON, en el cual se debe indicar el nombre de la prueba, el nivel, perfiles o roles a los que aplica, las habilidades técnicas que se está evaluando con esta prueba.
 
+Igualmente, el archivo debe contener las diferentes preguntas con sus respectivas respuestas e indicar la respuesta correcta para realizar el proceso de evaluación. 
 
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.059.png)
 
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.087.png)
+El sistema presenta un icono para cargar el archivo, este le permite buscar la localización del archivo y proceder con la selección del documento.
 
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.060.png)
 
-No cierra sesión
+![](Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.061.png)
 
-
-
-
-
-
-
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.088.png)
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.089.png)
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.090.png)
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.091.png)
-
-![](Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.092.png)
-
-
-
-
-[ref1]: Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.044.png
-[ref2]: Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.059.png
-[ref3]: Aspose.Words.1f3c78ca-35d2-41ef-a609-749de124ec27.060.png
+[ref1]: Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.033.png
+[ref2]: Aspose.Words.42d8ec70-ffee-4767-93a6-adaf2dc01d53.034.png
