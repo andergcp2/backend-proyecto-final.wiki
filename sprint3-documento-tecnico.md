@@ -266,4 +266,22 @@ https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/modules/ecs
         ...
 ``` 
 
-Cesar, en este punto van los pantallazos y un párrafo de Aurora. 
+###  Implementación de Aurora en el cluster
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/29cdbddf-b0b5-4b37-b297-b383ebdcf844)
+
+Como estrategia para mejorar la disponibilidad y el desempeño de la base de datos se escogió Aurora. A este se le agregó una instancia de escritura mejorando las capacidades del cluster para atender las peticiones y beneficiar varios atributos que rigen nuestro proyecto. Si se incrementa la cantidad de usuarios concurrentes de la aplicación se pueden configurar más instancias que soporten la nueva carga.
+
+Los benerficios de usar varias instancias de base de datos son: 
+
+* Ajuste de escala para réplicas de lectura bajo demanda
+* Replicas dedicadas y optimizadas para operaciones de lectura 
+* El volumen del clúster se comparte entre todas las instancias en su clúster de base de datos Aurora PostgreSQL. Por lo tanto, no se necesita trabajo adicional para replicar una copia de los datos de cada réplica Aurora
+* Aurora PostgreSQL mejora la disponibilidad de lectura en el clúster de base de datos al atender continuamente las solicitudes de lectura cuando la instancia de base de datos del escritor se reinicia o cuando la réplica de Aurora no puede seguir el ritmo del tráfico de escritura.
+* Adicionalmente las instancias que se usan son Serverless v2 en la cuales la capacidad se ajusta automáticamente en función de la demanda de la aplicación.
+
+Tomado de: https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Replication.html#AuroraPostgreSQL.Replication.Replicas.SRO
+
+
+
+
