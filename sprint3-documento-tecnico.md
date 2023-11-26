@@ -12,6 +12,223 @@ A partir del diagrama de despliegue de los servicios de negocio y de infraestruc
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/22a01966-122d-42be-b759-b0f14985c44e)
 
+## Frontend
+
+**Tecnología escogida para el desarrollo**
+
+Como tecnología para el desarrollo de la aplicación de Frontend se escogió NextJs. Esta decisión se basa en el conocimiento previo de este framework, su versatilidad, la capacidad de tener componentes del lado del cliente así como del lado del servidor y poder tener su propio servidor y capacidad de crear un api de ser necesario. 
+
+Adicionalmente, esta tecnología permite crear una PWA de forma sencilla, lo que hace que la aplicación web potencialmente pueda convertirse en una aplicación móvil híbrida. Con el uso de TWAs (Trusted Web Apps) podemos generar un proyecto móvil en Kotlin que sea un wrapper para la aplicación web, permitiendo su instalación como cualquier aplicación móvil.
+
+Lo anterior, favorece la facilidad de modificación de la aplicación web, ya que no es necesario administrar y desarrollar más de un proyecto para suplir las necesidades de web y móvil. Un cambio en el proyecto, una vez desplegado, es aplicado de inmediato en la aplicación móvil que se tenga instalada.
+
+**Aspectos generales de la aplicación**
+
+Como aspectos a destacar de la aplicación tenemos:
+
+- Se hace uso de componentes de la librería de Material UI, lo cuál permite incluir accesibilidad, una UI limpia y elegante con componentes *out-of-the-box* que permiten tener una mayor velocidad en el desarrollo
+- Incluye internacionalización, con soporte en los idiomas Inglés y Español. Además con la flexibilidad para incluir idiomas con modo de lectura LTR en poco tiempo.
+- Cache del lado del servidor de la aplicación, para ofrecer una mejor experiencia de usuario y una apariencia de menor latencia.
+
+**Uso de AWS Amplify** 
+
+Cómo servicio para el alojamiento y proceso de CI/CD se escogió Amplify de AWS. Este es un servicio que funciona como un PaaS, ofrece una plataforma para integración y despliegue continuo con mínima configuración. 
+
+Amplify se conectó al repositorio en Github para generar el proceso de integración continua.
+
+[imagen integracion continua amplify]
+
+Para el despliegue continuo de configuró a través de un archivo `.yml` los pasos del build de la aplicación:
+
+```yaml
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci
+    build:
+      commands:
+        - npm run build
+        - env | grep -e NEXT_PUBLIC_ >> .env.production
+        - env | grep -e NEXTAUTH_ >> .env.production
+  artifacts:
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - node_modules/**/*
+```
+
+[img configuracion build]
+
+Con esta configuración se tiene un proceso de CI/CD en mayor parte administrado por AWS. Lo que nos permitió enfocarnos en el desarrollo de las funcionalidades requeridas.
+
+[img despliegue continuo amplify]
+
+**Monitoreo**
+
+También se hace uso de herramientas de monitoreo de la aplicación, se revisaron las métricas y setearon alarmas para identificar errores que podríamos tener. También tuvimos acceso a log que permitieron identificar errores en la aplicación desplegada.
+
+[img metrics]
+
+[img alarms]
+
+[img access logs]
+
+[img cloudwatch]
+
+**Configuración de PWA y TWA**
+
+Para la configuración de la PWA (Progressive Web App) y TWA (Trusted Web App) se siguieron los lineamientos de Google para que una aplicación pueda ser una PWA. Esto es generar la metadata necesaria, poner públicos los ícono e imágenes en las diferentes resoluciones, entre otros requisitos. 
+
+*next.config.js*
+
+```yaml
+/** @type {import('next').NextConfig} */
+
+const withPWA = require("@ducanh2912/next-pwa").default({
+  dest: "public",
+});
+
+const nextConfig = withPWA({});
+
+module.exports = nextConfig;
+```
+
+Metadata in *src/app/[locale]/layout.tsx*
+
+```yaml
+const APP_NAME = 'ABC Jobs';
+const APP_DEFAULT_TITLE = 'ABC Criollos App';
+const APP_TITLE_TEMPLATE = '%s - ABC Criollos App';
+const APP_DESCRIPTION = 'ABC App created as the final project for the MISO Master Degree in the University of Los Andes';
+
+export const metadata: Metadata = {
+  title: {
+    default: APP_DEFAULT_TITLE,
+    template: APP_TITLE_TEMPLATE,
+  },
+  description: APP_DESCRIPTION,
+  applicationName: APP_NAME,
+  manifest: "/manifest.json",
+  appleWebApp: {
+    capable: true,
+    title: APP_DEFAULT_TITLE,
+    statusBarStyle: 'black-translucent',
+  },
+  formatDetection: {
+    telephone: false,
+  },
+  themeColor: 'black',
+  icons: {
+    icon: '/icon-512x512.png',
+    shortcut: '/icon-512x512.png',
+    apple: '/apple-icon-180.png',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: {
+      default: APP_DEFAULT_TITLE,
+      template: APP_TITLE_TEMPLATE,
+    },
+    description: APP_DESCRIPTION,
+  },
+  openGraph: {
+    title: {
+      default: APP_DEFAULT_TITLE,
+      template: APP_TITLE_TEMPLATE,
+    },
+    description: APP_DESCRIPTION,
+    siteName: APP_NAME,
+    locale: 'es_CO',
+    type: 'website',
+  },
+  viewport: {
+    width: 'device-width',
+    initialScale: 1,
+    maximumScale: 1,
+  },
+}
+```
+
+Esta configuración es necesaria, entre otras cosas porque permite la creación de *Service Workers* los cuales hacen posible *cachear* adecuadamente los recursos de un sitio web haciéndolos disponibles cuando el dispositivo del usuario está online. Esto es necesario para poder convertir la aplicación web en una aplicación móvil.
+
+También es necesario la configuración e inclusión de un archivo *manifest.json,* el cual contiene información relativa a la configuración de la aplicación móvil:
+
+```yaml
+{
+  "orientation": "landscape",
+  "theme_color": "#000000",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "name": "ABC Jobs",
+  "short_name": "ABC",
+  "description": "ABC App created as the final project for the MISO Master Degree in the University of Los Andes",
+  "icons": [
+    {
+      "src": "public/manifest-icon-192.maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "public/manifest-icon-192.maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "public/manifest-icon-512.maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "public/manifest-icon-512.maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "Takes you to the dashboard",
+      "icons": [
+        {
+          "src": "icon-96x96.png",
+          "type": "image/png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "dir": "ltr",
+  "lang": "es",
+  "prefer_related_applications": false
+}
+```
+
+Finalmente, para poder establecer una relación de *********confianza********* entre la aplicación web y la aplicación móvil, en la aplicación web se debe subir un archivo *assetlinks.json* en la carpeta *public/.well-known.* Este archivo incluye una relación que está firmada pon un *sha256 certificate* el cuál comparte con la app móvil
+
+```yaml
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.amplifyapp.d26g72fqjv2yn8.develop.twa",
+        "sha256_cert_fingerprints": ["72:EE..."]
+      }
+    }]
+```
+
+Finalmente, para la generación de APK a partir de la aplicación de NextJs se usó la herramienta PWABuilder.
+
 ## Tácticas de arquitectura para favorecer la Facilidad de modificación<a name="id1"></a>
 
 - Mantener una alta cohesión
