@@ -2,19 +2,19 @@
 
 ## Sprint Burndown Chart
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/65a55f37-6236-49ce-a549-32903be24c01)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/4f7f7da0-7455-450b-bdb0-566e85a58a0d)
 
 ## Velocity Time Chart 
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/a444efd9-33e5-42ec-940e-3c7bc9a99b05)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/80a7e62e-5a40-4270-b760-1c6aabd1fcbf)
 
 ## Business Value Chart 
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/1035a184-d9de-44a0-a6a2-3214287ddacc)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/c7ce74db-9b86-4f5e-bb83-505fb6ea55bc)
 
 ## Release Burndown Chart
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/6ae37218-8f5c-44a9-a343-98aaa57e80d0)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/95c76f38-bbba-4d1c-b0b5-73ca052beb9b)
 
 ## Code Coverage Chart
 
