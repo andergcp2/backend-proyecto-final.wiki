@@ -241,11 +241,122 @@ RUN pip install -r requirements.txt
 COPY . /app
 CMD [ "flask", "run", "--host=0.0.0.0", "--port=80" ]
 ``` 
-El pipeline CI/CD llama un workflow reutilizable por cada servicio que se requiera desplegar, previa creación de la respectiva infraestructura, utilizando terraform: 
+
+El pipeline CI/CD llama un workflow reutilizable por cada servicio que se requiera desplegar, previa creación de la respectiva infraestructura, utilizando terraform:
 
 https://github.com/andergcp2/backend-proyecto-final/blob/main/.github/workflows/dev.yml
 
+``` 
+name: Grupo-18 CI/CD Dev
+
+on:
+  push:
+    branches:
+      - develop
+  pull_request:
+    branches: 
+      - develop
+
+# check for run job based on file changes in GitHub Actions
+# https://how.wtf/run-workflow-step-or-job-based-on-file-changes-github-actions.html
+jobs:
+  projects:
+    uses: ./.github/workflows/test-build-deploy.yml
+    with:
+       microservice: projects
+       microservice-path: ./projects
+    secrets: inherit
+...
+``` 
+
+En el workflow reutilizable se ejecutan las pruebas unitarias del respectivo micro:
+
 https://github.com/andergcp2/backend-proyecto-final/blob/main/.github/workflows/test-build-deploy.yml
+
+``` 
+ unit-test:
+    name: unit tests
+    needs: changes
+    if: ${{ needs.changes.outputs.src == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Setup Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+    - name: Install dependencies
+      working-directory: ${{ inputs.microservice-path }} 
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    - name: Test with pytest
+      working-directory: ${{ inputs.microservice-path }} 
+      run: |
+        pip install pytest pytest-cov
+        pytest --cov=. -v -s --cov-fail-under=80
+``` 
+
+Además se construye la imagen, se carga al repositorio ECR y se actualiza el servicio en el cluster ECS: 
+
+``` 
+  build-image-deploy:
+    name: push image and update service
+    runs-on: ubuntu-latest
+    needs: unit-test
+    steps:
+    - uses: actions/checkout@v4
+    - name: Configurar Credenciales AWS
+      uses: aws-actions/configure-aws-credentials@v4
+      with:
+        aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+        aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        aws-region: ${{ env.AWS_REGION }}
+
+    - name: Iniciar sesión en AWS ECR
+      id: login-ecr
+      uses: aws-actions/amazon-ecr-login@v2
+
+    - name: Crear, etiquetar y enviar imágen a AWS ECR
+      working-directory: ${{ inputs.microservice-path }}    
+      env:
+        ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
+        ECR_REPOSITORY: ${{ inputs.microservice }}
+        IMAGE_TAG: latest
+      run: |
+        docker build -t $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG .
+        docker push $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
+
+    - name: Actualizar versión en ECS
+      run: |
+        aws ecs update-service --cluster ${{ env.ECS_CLUSTER }} --service ${{ inputs.microservice }}-service --task-definition ${{ inputs.microservice }}-task --force-new-deployment
+``` 
+
+Ejecución del pipeline: 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cd7be0be-9d55-40cd-ad40-542181054b1f)
+
+Se actualiza el repositorio ECR: 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/ea7c810c-9ed0-4cfa-a311-d59629ff842d)
+
+Se actualiza la definición de la tarea: 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a00841c6-6f20-4d81-b736-e07ec82f286a)
+
+Se actualiza el servicio ECS de cada micro en el cluster ECS (infraestructura previamente creada con terraform): 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/17ccfbb7-a339-4aab-80c6-389b0f46e2a6)
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/14ad52cd-2716-474f-8eab-39d507d4ae66)
+
+Además de las reglas del listener del Application Load Balancer:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/3adc5c9f-07b6-43b9-bf83-8ae4cdf2e33d)
+
+Y los respectivos logs CloudWatch para facilitar el monitoreo de eventos:
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/6460dee4-3640-44e4-b2e3-cc4af54d0eb9)
 
 
 ## Tácticas de arquitectura para favorecer la Disponibilidad
