@@ -31,7 +31,25 @@ Para favorecer el atributo de disponibilidad se toma la decisión de implementar
 
 Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de ls diferentes servicios.
 
-Para múltiples copias de computación, se definen los parámetros de auto-scaling (capacidad mínima y máxima, además de la política de uso de memoria y cpu) dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, para su respectivo aprovisionamiento
+Para múltiples copias de computación, se definen para su respectivo aprovisionamiento en AWS, dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, dos zonas de disponibilidad dentro de la región `us-east-1`
+
+```
+## Application configurations
+account      = 101526122836
+region       = "us-east-1"
+profile      = "default"
+app_name     = "abcjobs"
+env          = "dev"
+app_services = ["interviews", "pruebas-taker", "pruebas-qry", "pruebas-cmd", "candidatos-tests", "candidatos-qry", "candidatos-cmd", "collaborators", "companies", "projects"]
+
+#VPC configurations
+cidr               = "10.10.0.0/16"
+availability_zones = ["us-east-1a", "us-east-1b"]
+public_subnets     = ["10.10.50.0/24", "10.10.51.0/24"]
+private_subnets    = ["10.10.0.0/24", "10.10.1.0/24"]
+```
+
+además de los parámetros de auto-scaling (capacidad mínima y máxima, además de la política de uso de memoria y cpu) : 
 
 ```
   "pruebas-taker" = {
@@ -61,6 +79,8 @@ Para múltiples copias de computación, se definen los parámetros de auto-scali
     }
   }
 ```
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/1c0fd04d-b6bf-4ea0-8318-ad427d575b26)
+
 
 
 Patrón CQRS
