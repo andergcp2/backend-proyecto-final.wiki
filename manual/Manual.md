@@ -1,28 +1,4 @@
-﻿
-
-
-
-
-
-
-MANUAL DE USUARIO
-
-PORTAL ABC JOBS
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# <a name="_toc151908679"></a>INTRODUCCION
+﻿# <a name="_toc151908679"></a>INTRODUCCION
 
 El presente documento tiene como finalidad el dar a conocer de manera detallada la estructura y funcionamiento del portal para intermediación de contratación de servicios tecnológicos de ABC Jobs, de forma que cualquier usuario pueda interactuar de manera fácil e intuitiva sacando el máximo partido de esta.
 
