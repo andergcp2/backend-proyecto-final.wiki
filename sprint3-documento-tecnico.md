@@ -4,9 +4,7 @@ A partir del diagrama de despliegue de los servicios de negocio y de infraestruc
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/22a01966-122d-42be-b759-b0f14985c44e)
 
-## ...
-
-### Tácticas de arquitectura para favorecer la Facilidad de modificación
+## Tácticas de arquitectura para favorecer la Facilidad de modificación
 
 - Mantener una alta cohesión
 - Mantener un bajo acoplamiento
@@ -15,7 +13,7 @@ A partir del diagrama de despliegue de los servicios de negocio y de infraestruc
 Para favorecer el atributo de facilidad de modificación, se diseñaron e implementaros componentes tipo microservicios, aplicando tácticas de componentes de de bajo tamaño, con única responsabilidad, bajo acoplamiento y alta cohesión, permitiendo que a futuro los cambios solicitados a futuro impacten solo los servicios requeridos, sin genear impacto en el resto de servicios del sistema. 
 
 
-### Tácticas de arquitectura para favorecer la Disponibilidad
+## Tácticas de arquitectura para favorecer la Disponibilidad
 
 - Detectar fallas: healthcheck
 - Enmascarar fallas: identificar y retirar componente defectuoso
@@ -24,12 +22,11 @@ Para favorecer el atributo de facilidad de modificación, se diseñaron e implem
 Para favorecer el atributo de disponibilidad se toma la decisión de implementar el estilo de arquitectura Microservicios y aprovechar las funcionalidades de Elastic Container Service para la detección de fallas, el retiro de componente(s) defectuoso(s) y su respectivo reinicio.
 
 
-### Tácticas de arquitectura para favorecer la Escalabilidad
-
-- Manejo de recursos compartidos - múltiples copias de computación
-- Manejo de recursos compartidos - múltiples copias de datos
+## Tácticas de arquitectura para favorecer la Escalabilidad
 
 Para favorecer la escalabilidad, dentro de la táctica de manejo de recursos compartidos, se implementan múltiples copias de computación y múltiples copias de datos con el objetivo de crecer y decrecer horizontalmente de forma tal que permita atender la demanda de los diferentes servicios.
+
+### Manejo de recursos compartidos - múltiples copias de computación
 
 Para múltiples copias de computación, se definen para su respectivo aprovisionamiento en AWS, dentro del archivo de variables terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/terraform.tfvars, dos zonas de disponibilidad dentro de la región `us-east-1`
 
@@ -81,6 +78,8 @@ además de los parámetros de auto-scaling (capacidad mínima y máxima, además
 ```
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/1c0fd04d-b6bf-4ea0-8318-ad427d575b26)
 
+### Manejo de recursos compartidos - múltiples copias de datos - ElastiCache for Redis
+
 Para múltiples copias de datos, se define para su respectivo aprovisionamiento en AWS, dentro del archivo principal de terraform https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/main.tf, un Cluster ElastiCache for Redis: 
 
 ```
@@ -118,8 +117,8 @@ Nota: el paso de las variables de ambiente se realiza en el archivo principal de
 aws secretsmanager create-secret --name redis_host --secret-string abcjobs-redis-cluster.kneypx.0001.use1.cache.amazonaws.com
 aws secretsmanager create-secret --name redis_port --secret-string 6379
 ```
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/64a18fe7-c45c-42eb-998f-02c47b09ba0d)
 
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/64a18fe7-c45c-42eb-998f-02c47b09ba0d)
 
 https://github.com/andergcp2/backend-proyecto-final/blob/main/aws-tf/modules/ecs/main.tf
 
@@ -224,6 +223,8 @@ def setupCache(self, fase):
             'numQuestion': numQuestion, 
         }
 ``` 
+
+### Manejo de recursos compartidos - múltiples copias de datos - Amazon Aurora
 
 Finalmente, para múltiples copias de datos, con el objetivo de implementar el patrón CQRS, se configura un cluster de instancias de bases de datos Amazon Aurora, incluyendo una réplica en modo Read Only. De esta manera, se optimizan las consultas de los micros candidatos-qry y pruebas-qry, utilizados en el proceso de presentación de la prueba, favoreciendo atributos relacionados al desempeño. 
 
