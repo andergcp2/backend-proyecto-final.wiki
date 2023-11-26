@@ -564,7 +564,7 @@ Los benerficios de usar varias instancias de base de datos son:
 
 Tomado de: https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Replication.html#AuroraPostgreSQL.Replication.Replicas.SRO
 
-# Tácticas para favorecer la Seguridad
+##  Tácticas para favorecer la Seguridad
 
 Cognito en conjunto con el Api Gateway se usaron para para proteger y administrar el acceso de los recursos de los clientes. La configuración se hizo de la siguiente manera,
 Creación de Cognito User Pool con terraform: https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/1-cognito.tf
@@ -705,7 +705,7 @@ exports.handler = async (event, context) => {
   }
 };
 
-Api Gateway integración
+### Api Gateway integración
 Se crea Api Gateway con el script de terraform: https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/2-apigtw.tf
 resource "aws_api_gateway_rest_api" "mi_api" {
   name        = "Simple ABC (Terraform)"
