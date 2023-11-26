@@ -48,8 +48,8 @@ Se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de 
 
 | Service        |
 |----------------|
-| ![companies-e2e-run](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/08d4a099-b771-49f2-82e3-1e72fe943b96) |
-
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/5bb6ca12-b041-4019-9116-fa40f7bcf1e4) |
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/d6018696-c419-43ef-a951-365faae44e7e) |
 
 ### Integración Continua - Backend
 
@@ -71,15 +71,11 @@ Se ejecutan pruebas de sistema E2E para verificar el correcto funcionamiento de 
 
 ### Automatización - Infraestructura as code
 
-Se configura en terraform el nuevo micro interviews para crear los respectivos recursos de infraestructura de manera automatizada (repository, memory-policy, cpu-policy, autoscaling, ecs-task, ecs-service, target-group, listener rule):
+Se configura en terraform el nuevo micro interviews para crear los respectivos recursos de infraestructura de manera automatizada (repository, memory-policy, cpu-policy, autoscaling, cloudwatch-log, ecs-task, ecs-service, target-group, listener rule):
 
 https://github.com/andergcp2/backend-proyecto-final/tree/main/aws-tf
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cf43db9a-73e0-43be-9d05-ce695a417ceb)
-
-Terraform se encarga de aprovisionar y administrar la infraestructura definida en los scripts para la nube que se requiera, AWS para el caso de nuestro proyecto, a partir del archivo de variables donde se definen los microservicios y sus características técnicas: 
-
-![tfvars](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/bc83f53d-e468-4c98-bb1f-e3c866b556e1)
 
 - Repositorio ECR 
 
@@ -89,3 +85,6 @@ Terraform se encarga de aprovisionar y administrar la infraestructura definida e
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/14ad52cd-2716-474f-8eab-39d507d4ae66)
 
+- Tarea 
+
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/a00841c6-6f20-4d81-b736-e07ec82f286a)
