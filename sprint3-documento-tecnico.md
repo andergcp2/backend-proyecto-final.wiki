@@ -112,6 +112,129 @@ api.add_resource(CreateTest, '/tests' )
 api.add_resource(HealthCheck,'/tests/ping' )
 ``` 
 
+En este punto procedemos con las pruebas unitaras para cada flujo dentro de cada servicio, https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/tests/test_pruebas_cmd.py, utilizando la libreria faker para generar la data de la prueba: 
+
+``` 
+class PruebasCmd(TestCase):
+
+    def setUp(self):
+        self.client = app.test_client()
+        self.fake = Faker()
+        ...
+        numQuestions = self.fake.random_element(elements=(5, 10, 15, 20))
+
+        testProfiles = [
+            {"profile": name1 + self.fake.job()},
+            {"profile": name1 + self.fake.job()}
+        ]
+
+        testTechSkills = [
+            {"skill": self.fake.word(ext_word_list=skills1)}, 
+            {"skill": self.fake.word(ext_word_list=skills2)}
+        ]
+
+        testQuestions = []
+        for x in range(minLevel, 6): 
+            for y in range(numQuestions*3):
+                answers = []
+                for z in range(5):
+                    answers.append({"answer": name1 + self.fake.bs(), "correct": False})
+                answers[self.fake.random_int(0, 4)] = {"answer": name1 + name3 + " "+ self.fake.bs(), "correct": True}
+
+                question = {
+                    "question": name1 + name2 + self.fake.bs() +"?", 
+                    "level": x, 
+                    "url": self.fake.url(), 
+                    "answers": answers
+                }
+                testQuestions.append(question)
+
+        self.prueba = {
+            "name":  "Test "+ name1 + name2 + name3, 
+            "numQuestions": numQuestions, 
+            "minLevel": minLevel, 
+            "profiles": testProfiles, 
+            "techSkills": testTechSkills, 
+            "questions": testQuestions,
+        }
+        #self.prueba = copy.deepcopy(self.test)
+        
+        self.data = {}
+        self.endpoint = '/tests'
+        self.endpoint_health = '/tests/ping'
+    ... 
+    def test_health_check(self):
+        req_health = self.client.get(self.endpoint_health, headers={'Content-Type': 'application/json'})
+        self.assertEqual(req_health.status_code, 200)
+
+    def test_create_test_400_file_missing(self):
+        resp_create = self.client.post(self.endpoint, headers=self.headers_token, data=json.dumps(self.prueba)) 
+        data = json.loads(resp_create.get_data())
+        self.assertEqual(resp_create.status_code, 400)
+        self.assertEqual(data, "Test was not created - file missing")
+
+    def test_create_test_400_no_selected_file(self):
+        input_json = json.dumps({}, indent=4).encode("utf-8")        
+        self.data['file'] = FileStorage( stream=io.BytesIO(input_json), content_type="application/json", filename='') 
+        resp_create = self.client.post(self.endpoint, headers=self.headers_token, content_type='multipart/form-data', data=self.data) # follow_redirects=True
+        data = json.loads(resp_create.get_data())
+        self.assertEqual(resp_create.status_code, 400)
+        self.assertEqual(data, "Test was not created - no selected file")
+
+    ... 
+    def test_create_test_412_num_questions(self):
+        self.prueba["numQuestions"] = self.fake.country_code()
+        input_json = json.dumps(self.prueba, indent=4).encode("utf-8")
+        self.data['file'] = FileStorage( stream=io.BytesIO(input_json), content_type="application/json", filename="test.json", )
+        resp_create = self.client.post(self.endpoint, headers=self.headers_token, content_type='multipart/form-data', data=self.data) # follow_redirects=True
+        data = json.loads(resp_create.get_data())
+        self.assertEqual(resp_create.status_code, 412)
+        self.assertEqual(data, "Test was not created - number of questions is not valid")
+
+    def test_create_test_412_num_questions_greater_than_50(self):
+        self.prueba["numQuestions"] = self.fake.random_int(51, 99)
+        input_json = json.dumps(self.prueba, indent=4).encode("utf-8")
+        self.data['file'] = FileStorage( stream=io.BytesIO(input_json), content_type="application/json", filename="test.json", )
+        resp_create = self.client.post(self.endpoint, headers=self.headers_token, content_type='multipart/form-data', data=self.data) # follow_redirects=True
+        data = json.loads(resp_create.get_data())
+        self.assertEqual(resp_create.status_code, 412)
+        self.assertEqual(data, "Test was not created - number of questions is not valid")
+
+    def test_create_test_201(self):
+        # print()
+        # print(json.dumps(self.prueba, indent=4))
+        input_json = json.dumps(self.prueba, indent=4).encode("utf-8") #sort_keys=True, indent=4
+        self.data['file'] = FileStorage( stream=io.BytesIO(input_json), content_type="application/json", filename="test.json", )
+        resp_create = self.client.post(self.endpoint, headers=self.headers_token, content_type='multipart/form-data', data=self.data) # follow_redirects=True
+        data = json.loads(resp_create.get_data())
+        self.assertEqual(resp_create.status_code, 201)
+        self.assertEqual(data["name"], self.prueba["name"])
+        self.assertEqual(data["minLevel"], self.prueba["minLevel"])
+        self.assertEqual(data["numQuestions"], self.prueba["numQuestions"])
+``` 
+
+Una vez pasadas con éxito las pruebas unitarias y además de cumplir un coverage superior al 80%: 
+
+``` 
+cd ../pruebas_cmd
+python -m unittest tests/test_pruebas_cmd.py -v
+pipenv run pytest --cov=. -v -s --cov-fail-under=80
+``` 
+
+se genera el dockerfile que será utilizado por el pipeline para construir la imagen y cargarla al respectivo repositorio ECR del servicio: 
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/pruebas_cmd/Dockerfile
+``` 
+FROM python:3.11-alpine
+LABEL author="m.agonf@uniandes.edu.co"
+EXPOSE 80
+WORKDIR /app
+COPY requirements.txt /app
+RUN apk add --update curl
+RUN pip install -r requirements.txt
+COPY . /app
+CMD [ "flask", "run", "--host=0.0.0.0", "--port=80" ]
+``` 
 
 
 ## Tácticas de arquitectura para favorecer la Disponibilidad
