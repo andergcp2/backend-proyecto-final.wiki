@@ -235,6 +235,11 @@ RUN pip install -r requirements.txt
 COPY . /app
 CMD [ "flask", "run", "--host=0.0.0.0", "--port=80" ]
 ``` 
+El pipeline CI/CD llama un workflow reutilizable por cada servicio que se requiera desplegar, previa creación de la respectiva infraestructura, utilizando terraform: 
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/.github/workflows/dev.yml
+
+https://github.com/andergcp2/backend-proyecto-final/blob/main/.github/workflows/test-build-deploy.yml
 
 
 ## Tácticas de arquitectura para favorecer la Disponibilidad
