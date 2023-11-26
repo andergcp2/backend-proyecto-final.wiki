@@ -76,11 +76,11 @@ https://github.com/andergcp2/frontend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
 
 Se ejecutan pruebas unitarias, dentro del pipeline de integración y despliegue continuo, sobre los micros del backend (..., ...), con un coverage superior al 80%: 
 
-![pipeline-ci-cd](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/e760afeb-5a86-46f3-9ade-0cae2a5cc9c5)
-
 | Service        |
 |----------------|
-| ![candidatos-cmd](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/b7a584f7-9556-4617-b023-23d6d7115387) |
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/9d7b1467-c553-4d27-a4ba-ab4a4edf2d68) |
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/52897b6d-b0e6-4aec-ac40-f8daa0b09f8f) |
+| ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/442db096-bef6-4eb2-8aa3-2eed88d31496) |
 
 - Pruebas end-to-end
 
