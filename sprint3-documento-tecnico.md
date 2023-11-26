@@ -332,7 +332,7 @@ Además se construye la imagen, se carga al repositorio ECR y se actualiza el se
         aws ecs update-service --cluster ${{ env.ECS_CLUSTER }} --service ${{ inputs.microservice }}-service --task-definition ${{ inputs.microservice }}-task --force-new-deployment
 ``` 
 
-Ejecución del pipeline: 
+Una vez se actualice la rama feature en el repositorio del backend y se integren los cambios a la rama develop, se ejecuta el pipeline: 
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/cd7be0be-9d55-40cd-ad40-542181054b1f)
 
