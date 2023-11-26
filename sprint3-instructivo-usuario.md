@@ -1,27 +1,3 @@
-
-
-
-
-
-
-
-MANUAL DE USUARIO
-
-PORTAL ABC JOBS
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Contenido
 [INTRODUCCION	3](#_toc151908679)
 
