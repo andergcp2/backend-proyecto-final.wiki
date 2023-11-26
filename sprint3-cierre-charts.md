@@ -18,8 +18,11 @@
 
 ## Code Coverage Chart
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/c227bc11-73c1-4d78-add3-92bf47e630e0)
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/0825f52e-8f62-4c6d-9203-2e0dff652ed2)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/45000a53-6c03-446e-a33b-3e0bab82fbfa)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/a1972c97-e580-4aac-9918-51f98a526f23)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/adf30045-e135-4a2c-a98a-de3d0628dbfc)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/8249d696-e5f4-45d2-a0cd-8a11a3984dd8)
+
 
 | Service        |
 |----------------|
