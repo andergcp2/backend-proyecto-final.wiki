@@ -9,7 +9,6 @@
 * [Cierre - Devops](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-cierre-devops)
 * [Cierre - Retrospectiva](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-retrospectiva)
 * [Cierre - Instructivo Usuario](https://github.com/andergcp2/backend-proyecto-final/wiki/manual/)
-<!--https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-instructivo-usuario-->
 * [Cierre - Documentación Técnica](https://github.com/andergcp2/backend-proyecto-final/wiki/sprint3-documento-tecnico)
 ---------
 #### Sprint2
