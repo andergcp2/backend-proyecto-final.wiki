@@ -10,7 +10,7 @@
 
 ## Business Value Chart 
 
-![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/c7ce74db-9b86-4f5e-bb83-505fb6ea55bc)
+![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/97415e46-3370-48f5-8e9b-6fbb190367d9)
 
 ## Release Burndown Chart
 
