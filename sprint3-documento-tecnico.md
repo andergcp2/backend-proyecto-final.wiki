@@ -1,10 +1,11 @@
 # Documentación Técnica
 
 # Tabla de contenido
-1. [Tácticas de arquitectura para favorecer la Facilidad de modificación](#id1)
-2. [Tácticas de arquitectura para favorecer la Disponibilidad](#id2)
-3. [Tácticas de arquitectura para favorecer la Escalabilidad](#id3)
-4. [Tácticas de arquitectura para favorecer la Seguridad](#id4)
+1. [Implementación Front-end y App mobile - Amplify](#id0)
+2. [Tácticas de arquitectura para favorecer la Facilidad de modificación](#id1)
+3. [Tácticas de arquitectura para favorecer la Disponibilidad](#id2)
+4. [Tácticas de arquitectura para favorecer la Escalabilidad](#id3)
+5. [Tácticas de arquitectura para favorecer la Seguridad](#id4)
 
 ## Diagrama de arquitectura actualizado
 
@@ -12,7 +13,7 @@ A partir del diagrama de despliegue de los servicios de negocio y de infraestruc
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/98719877/22a01966-122d-42be-b759-b0f14985c44e)
 
-## Frontend
+## Implementación Front-end y App mobile - Amplify<a name="id0"></a>
 
 **Tecnología escogida para el desarrollo**
 
