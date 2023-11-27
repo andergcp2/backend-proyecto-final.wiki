@@ -20,13 +20,14 @@ https://github.com/andergcp2/backend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
 
 https://github.com/andergcp2/frontend-proyecto-final/commits/main
 
-...
+<img width="1430" alt="image" src="https://github.com/andergcp2/backend-proyecto-final/assets/98893623/ea32b8e0-ebaa-45a6-8989-428d78fc4b8d">
+
 
 - Frontend PRs
 
 https://github.com/andergcp2/frontend-proyecto-final/pulls?q=is%3Apr+is%3Aclosed
 
-...
+<img width="1430" alt="image" src="https://github.com/andergcp2/backend-proyecto-final/assets/98893623/4d3dc1a4-0bab-4135-b480-9d6444aec3ba">
 
 ### Ejecución plan de pruebas
 
