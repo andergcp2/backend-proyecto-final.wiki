@@ -36,7 +36,8 @@ Cómo servicio para el alojamiento y proceso de CI/CD se escogió Amplify de AWS
 
 Amplify se conectó al repositorio en Github para generar el proceso de integración continua.
 
-[imagen integracion continua amplify]
+![2 Integracion continua Amplify](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/d51c53b2-886d-483f-b6ce-8f5f4adafade)
+
 
 Para el despliegue continuo de configuró a través de un archivo `.yml` los pasos del build de la aplicación:
 
@@ -61,23 +62,34 @@ frontend:
       - node_modules/**/*
 ```
 
-[img configuracion build]
+![3 Configuracion build amplify](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/28ad5860-62fd-4db1-9c73-59e4b06d9b70)
+
 
 Con esta configuración se tiene un proceso de CI/CD en mayor parte administrado por AWS. Lo que nos permitió enfocarnos en el desarrollo de las funcionalidades requeridas.
 
-[img despliegue continuo amplify]
+![1 Despliegue continuo Amplify](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/8e2a94bd-74bc-4246-acde-db2d6ec4ac51)
+
 
 **Monitoreo**
 
 También se hace uso de herramientas de monitoreo de la aplicación, se revisaron las métricas y setearon alarmas para identificar errores que podríamos tener. También tuvimos acceso a log que permitieron identificar errores en la aplicación desplegada.
 
-[img metrics]
+Métricas: 
 
-[img alarms]
+![4 metrics](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/c5552eda-c26e-4f4d-a584-f60c7cf994ba)
 
-[img access logs]
+Alarmas:
 
-[img cloudwatch]
+![5 alarms](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/f9524fa3-98f0-4b61-9a66-60aff3680b5d)
+
+Logs de Acceso:
+
+![6 access logs](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/9464796d-3662-4399-90ea-c64714b85abe)
+
+Logs Cloudwatch:
+
+![7 logs cloudwatch](https://github.com/andergcp2/backend-proyecto-final/assets/98893623/df849dad-a325-40ad-bdc9-42db82fda74f)
+
 
 **Configuración de PWA y TWA**
 
