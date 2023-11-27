@@ -968,7 +968,7 @@ Consola de administración de Cognito
 
 ![image](https://github.com/andergcp2/backend-proyecto-final/assets/99229818/0beb61c9-f914-4f3a-b8a6-df701c769b8d)
  
-Para la creación de usuarios se creo un Lambda y se expuso desde el Api Gateway. Esta se comunicaba directamente con Cognito y permitía agregar nuevos usuarios y definir su Rol.
+Para la creación de usuarios se creo un Lambda y se expuso desde el Api Gateway. Esta se comunica directamente con Cognito permitiendo agregar nuevos usuarios y definir su Rol.
 https://github.com/andergcp2/backend-proyecto-final/blob/main/aws/terraform/Lambda/login/index.js
 ``` 
 const AWS = require('aws-sdk');
